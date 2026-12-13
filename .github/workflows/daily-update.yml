@@ -1,0 +1,286 @@
+name: 每日早7点更新 ETP-ALL 科研与临床试验
+
+on:
+  schedule:
+    # 每天北京时间 07:05 (UTC 23:05) 自动拉取 PubMed 与 ClinicalTrials.gov 最新进展并触发 Pages 更新
+    - cron: '5 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: daily-etp-update
+  cancel-in-progress: false
+
+jobs:
+  update-daily-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest PubMed papers & ClinicalTrials.gov studies
+        env:
+          # 可选：在仓库 Settings -> Secrets -> Actions 配置后自动用大模型润色中文要点
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          import re
+          import sys
+          import urllib.parse
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          USER_AGENT = "ETP-Care-Guide-Bot/1.0 (https://github.com/xunzhu-byte/etp-care-guide)"
+          SITE_URL = "https://xunzhu-byte.github.io/etp-care-guide/"
+
+          TOPIC_RULES = [
+              ("bcl2", "BCL-2 靶向联合", ["venetoclax", "bcl-2", "bcl2", "navitoclax", "lisaftoclax", "sonrotoclax"]),
+              ("cart", "CD7 / CD5 CAR-T", ["car-t", "car t", "cd7", "cd5", "base-edited", "be-car7", "ns7car", "chimeric antigen"]),
+              ("nucleoside", "奈拉滨与核苷类", ["nelarabine", "cladribine", "fludarabine", "clofarabine", "hyper-cvad", "hag"]),
+              ("immune", "PD-1 / 单抗免疫", ["pd-1", "pd-l1", "pembrolizumab", "nivolumab", "sintilimab", "tislelizumab", "daratumumab", "cd38", "checkpoint"]),
+              ("pathway", "表观与通路靶向", ["ruxolitinib", "jak", "chidamide", "azacitidine", "decitabine", "flt3", "menin", "homoharringtonine", "dasatinib"]),
+              ("transplant", "移植与 MRD 管理", ["transplant", "hsct", "allo-sct", "mrd", "minimal residual", "haploidentical"]),
+          ]
+
+          def http_get(url, timeout=25):
+              req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json,application/xml,*/*"})
+              with urllib.request.urlopen(req, timeout=timeout) as resp:
+                  return resp.read()
+
+          def classify_topics(text):
+              low = text.lower()
+              matched = [{"key": k, "label": lb} for k, lb, kws in TOPIC_RULES if any(w in low for w in kws)]
+              return matched[:3] if matched else [{"key": "general", "label": "ETP-ALL 前沿研究"}]
+
+          def build_cn_note(title, text, topics):
+              low = (title + " " + text).lower()
+              hints = []
+              if "etp" in low or "early t-cell precursor" in low:
+                  hints.append("直接聚焦早期T前体淋巴母（ETP-ALL）亚型")
+              if "venetoclax" in low or "bcl-2" in low:
+                  hints.append("涉及 BCL-2 抑制剂维奈克拉精准联合策略")
+              if "nelarabine" in low:
+                  hints.append("涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化")
+              if "cladribine" in low:
+                  hints.append("探讨克拉屈滨（Cladribine）强化或挽救方案")
+              if "pd-1" in low or "pd-l1" in low or "checkpoint" in low:
+                  hints.append("探索 PD-1/PD-L1 免疫检查点抑制剂联合增效与安全性管理")
+              if ("cd7" in low or "cd5" in low) and ("car" in low or "chimeric" in low):
+                  hints.append("推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植")
+              if "daratumumab" in low or "cd38" in low:
+                  hints.append("评估 CD38 单抗达雷妥尤单抗联合治疗的增效价值")
+              if "transplant" in low or "hsct" in low or "allo" in low:
+                  hints.append("关注异基因造血干细胞移植时机与长期无病生存获益")
+              if not hints:
+                  hints.append(f"围绕「{topics[0]['label']}」方向报告最新临床或分子机制进展")
+              return "；".join(hints[:3]) + "。点击标题可直达官方原文详情。"
+
+          def fetch_pubmed(days=120, retmax=10):
+              term = (
+                  '("early T-cell precursor"[Title/Abstract] OR "ETP-ALL"[Title/Abstract] '
+                  'OR ("T-cell acute lymphoblastic leukemia"[Title/Abstract] AND '
+                  '(venetoclax[Title/Abstract] OR nelarabine[Title/Abstract] OR cladribine[Title/Abstract] '
+                  'OR "CD7"[Title/Abstract] OR "PD-1"[Title/Abstract] OR daratumumab[Title/Abstract])))'
+              )
+              esearch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + urllib.parse.urlencode({
+                  "db": "pubmed", "term": term, "retmax": str(retmax),
+                  "reldate": str(days), "datetype": "pdat", "sort": "pub+date", "retmode": "json"
+              })
+              pmids = json.loads(http_get(esearch_url).decode("utf-8")).get("esearchresult", {}).get("idlist", [])
+              if not pmids:
+                  return []
+              efetch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?" + urllib.parse.urlencode({
+                  "db": "pubmed", "id": ",".join(pmids), "retmode": "xml"
+              })
+              root = ET.fromstring(http_get(efetch_url))
+              papers = []
+              for article in root.findall(".//PubmedArticle"):
+                  pmid = (article.findtext(".//MedlineCitation/PMID") or "").strip()
+                  t_el = article.find(".//Article/ArticleTitle")
+                  title = "".join(t_el.itertext()).strip() if t_el is not None else ""
+                  journal = (article.findtext(".//Article/Journal/ISOAbbreviation") or article.findtext(".//Article/Journal/Title") or "PubMed").strip()
+                  pd = article.find(".//Article/Journal/JournalIssue/PubDate")
+                  date_str = "-".join([p for p in [
+                      (pd.findtext("Year") if pd is not None else "") or "",
+                      (pd.findtext("Month") if pd is not None else "") or "",
+                      (pd.findtext("Day") if pd is not None else "") or "",
+                  ] if p]) or "最新上线"
+                  abs_parts = ["".join(a.itertext()).strip() for a in article.findall(".//Article/Abstract/AbstractText") if "".join(a.itertext()).strip()]
+                  abstract = " ".join(abs_parts)
+                  snippet = (abstract[:320] + "…") if len(abstract) > 320 else abstract
+                  authors = []
+                  for au in article.findall(".//Article/AuthorList/Author")[:3]:
+                      last = au.findtext("LastName") or ""
+                      init = au.findtext("Initials") or ""
+                      if last:
+                          authors.append(f"{last} {init}".strip())
+                  topics = classify_topics(title + " " + abstract)
+                  papers.append({
+                      "pmid": pmid, "title": title, "journal": journal, "pubDate": date_str,
+                      "authors": ", ".join(authors) + (" et al." if len(authors) == 3 else ""),
+                      "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+                      "topics": topics, "cnSummary": build_cn_note(title, abstract, topics),
+                      "abstractSnippet": snippet,
+                  })
+              return papers
+
+          def fetch_trials(limit=12):
+              params = urllib.parse.urlencode({
+                  "query.cond": '"Early T-cell Precursor" OR "T-cell Acute Lymphoblastic Leukemia" OR "T-ALL" OR "T-LBL"',
+                  "query.intr": "Venetoclax OR CD7 OR CD5 OR Nelarabine OR Cladribine OR PD-1 OR Daratumumab OR Ruxolitinib",
+                  "filter.overallStatus": "RECRUITING,NOT_YET_RECRUITING,ACTIVE_NOT_RECRUITING",
+                  "sort": "LastUpdatePostDate:desc", "pageSize": "25",
+              })
+              studies = json.loads(http_get(f"https://clinicaltrials.gov/api/v2/studies?{params}").decode("utf-8")).get("studies", [])
+              status_map = {"RECRUITING": "正在招募", "NOT_YET_RECRUITING": "即将招募", "ACTIVE_NOT_RECRUITING": "进行中(已停招)"}
+              t_kws = ["t-cell", "t cell", "t-all", "t-lbl", "etp", "early t", "cd7", "cd5", "nelarabine", "t-lymphoblastic", "lymphoblastic"]
+              trials = []
+              for st in studies:
+                  p = st.get("protocolSection", {})
+                  ident = p.get("identificationModule", {})
+                  smod = p.get("statusModule", {})
+                  dmod = p.get("designModule", {})
+                  amod = p.get("armsInterventionsModule", {})
+                  spmod = p.get("sponsorCollaboratorsModule", {})
+                  lmod = p.get("contactsLocationsModule", {})
+                  cmod = p.get("conditionsModule", {})
+                  nct = ident.get("nctId", "")
+                  title = ident.get("briefTitle") or ident.get("officialTitle") or ""
+                  conditions = cmod.get("conditions") or []
+                  raw_status = smod.get("overallStatus", "")
+                  last_update = (smod.get("lastUpdatePostDateStruct") or {}).get("date", "")
+                  phases = dmod.get("phases") or []
+                  interventions = [i.get("name", "") for i in (amod.get("interventions") or []) if i.get("name")][:4]
+                  sponsor = (spmod.get("leadSponsor") or {}).get("name", "")
+                  blob = (title + " " + " ".join(conditions) + " " + " ".join(interventions)).lower()
+                  if ("cd19" in blob or "b-cell" in blob or "b-all" in blob) and not any(
+                      k in blob for k in ["t-all", "t-lbl", "t-cell acute", "early t-cell", "etp", "cd7", "cd5", "nelarabine"]
+                  ):
+                      continue
+                  if not any(k in blob for k in t_kws):
+                      continue
+                  locs = lmod.get("locations") or []
+                  countries = sorted({loc.get("country", "") for loc in locs if loc.get("country")})
+                  has_china = any("china" in c.lower() for c in countries)
+                  china_cities = sorted({loc.get("city", "") for loc in locs if "china" in (loc.get("country", "")).lower() and loc.get("city")})[:4]
+                  topics = classify_topics(title + " " + " ".join(interventions))
+                  trials.append({
+                      "nctId": nct, "title": title, "status": raw_status,
+                      "statusCn": status_map.get(raw_status, raw_status),
+                      "phase": " / ".join(phases) if phases else "临床探索",
+                      "lastUpdate": last_update, "sponsor": sponsor,
+                      "interventions": interventions, "countries": countries[:5],
+                      "hasChina": has_china, "chinaCities": china_cities,
+                      "topics": topics, "cnSummary": build_cn_note(title, " ".join(interventions), topics),
+                      "url": f"https://clinicaltrials.gov/study/{nct}",
+                  })
+              trials.sort(key=lambda t: (not t["hasChina"], t["status"] != "RECRUITING", t["lastUpdate"]))
+              return trials[:limit]
+
+          def optional_llm_enrich(papers, trials):
+              api_key = os.getenv("LLM_API_KEY", "").strip()
+              if not api_key:
+                  return
+              base_url = os.getenv("LLM_BASE_URL", "https://api.deepseek.com/v1").rstrip("/")
+              model = os.getenv("LLM_MODEL", "deepseek-chat")
+              items = [{"id": f"pmid:{p['pmid']}", "title": p["title"], "text": p["abstractSnippet"][:240]} for p in papers[:6]]
+              items += [{"id": f"nct:{t['nctId']}", "title": t["title"], "text": ", ".join(t["interventions"])} for t in trials[:6]]
+              if not items:
+                  return
+              prompt = (
+                  "你是温暖严谨的血液科科普编辑。请为以下 ETP-ALL/T-ALL 论文与临床试验各写 1 句通俗中文患者解读（35-65字），"
+                  "严格返回 JSON 对象，键为输入 id，值为中文解读。\n" + json.dumps(items, ensure_ascii=False)
+              )
+              payload = json.dumps({"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.3, "response_format": {"type": "json_object"}}).encode("utf-8")
+              try:
+                  req = urllib.request.Request(f"{base_url}/chat/completions", data=payload, headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}, method="POST")
+                  with urllib.request.urlopen(req, timeout=45) as resp:
+                      content = json.loads(resp.read().decode("utf-8"))["choices"][0]["message"]["content"]
+                  mapping = json.loads(re.sub(r"^```json|```$", "", content.strip()))
+                  for p in papers:
+                      if f"pmid:{p['pmid']}" in mapping:
+                          p["cnSummary"] = mapping[f"pmid:{p['pmid']}"]
+                  for t in trials:
+                      if f"nct:{t['nctId']}" in mapping:
+                          t["cnSummary"] = mapping[f"nct:{t['nctId']}"]
+              except Exception as exc:
+                  print(f"[WARN] Optional LLM skipped: {exc}", file=sys.stderr)
+
+          def esc(s):
+              return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;").replace("'", "&apos;")
+
+          out_json = Path("data/daily-updates.json")
+          out_json.parent.mkdir(parents=True, exist_ok=True)
+          existing = json.loads(out_json.read_text(encoding="utf-8")) if out_json.exists() else {}
+
+          errors = []
+          try:
+              papers = fetch_pubmed()
+          except Exception as exc:
+              errors.append(str(exc))
+              papers = existing.get("papers", [])
+          try:
+              trials = fetch_trials()
+          except Exception as exc:
+              errors.append(str(exc))
+              trials = existing.get("trials", [])
+
+          if papers or trials:
+              optional_llm_enrich(papers, trials)
+
+          now_bj = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+          result = {
+              "updatedAtBeijing": now_bj.strftime("%Y-%m-%d %H:%M"),
+              "scheduleNote": "每天北京时间 07:05 自动同步 PubMed 与 ClinicalTrials.gov",
+              "sourceStatus": "live" if not errors else "partial-fallback",
+              "papers": papers,
+              "trials": trials,
+          }
+          out_json.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+
+          now_rfc = dt.datetime.now(dt.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+          rss_items = [
+              f"    <item><title>{esc('[科研] ' + p['title'])}</title><link>{esc(p['url'])}</link><description>{esc(p['journal'] + ' — ' + p['cnSummary'])}</description></item>"
+              for p in papers[:8]
+          ] + [
+              f"    <item><title>{esc('[临床试验 ' + t['nctId'] + '] ' + t['title'])}</title><link>{esc(t['url'])}</link><description>{esc(t['statusCn'] + ' — ' + t['cnSummary'])}</description></item>"
+              for t in trials[:8]
+          ]
+          rss = (
+              '<?xml version="1.0" encoding="UTF-8" ?>\n<rss version="2.0">\n  <channel>\n'
+              '    <title>晴光护航 · ETP-ALL 每日科研与临床试验追踪</title>\n'
+              f'    <link>{esc(SITE_URL)}</link>\n'
+              '    <description>每天北京时间 07:05 自动同步 PubMed 与 ClinicalTrials.gov 最新 ETP-ALL / T-ALL 科研进展与临床试验。</description>\n'
+              f'    <lastBuildDate>{now_rfc}</lastBuildDate>\n' + "\n".join(rss_items) + "\n  </channel>\n</rss>\n"
+          )
+          Path("feed.xml").write_text(rss, encoding="utf-8")
+          print(f"Synced {len(papers)} papers & {len(trials)} trials at {result['updatedAtBeijing']} BJT")
+          PY
+
+      - name: Commit updated data & trigger GitHub Pages rebuild
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "etp-care-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/daily-updates.json feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 每日早7点更新ETP-ALL科研与临床试验 ($(TZ=Asia/Shanghai date +%F))"
+            git pull --rebase origin main
+            git push
+          fi
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
