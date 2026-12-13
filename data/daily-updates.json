@@ -1,0 +1,530 @@
+{
+  "updatedAtBeijing": "2026-12-13 18:23",
+  "scheduleNote": "每天北京时间 07:05 自动同步 PubMed 与 ClinicalTrials.gov",
+  "sourceStatus": "live",
+  "papers": [
+    {
+      "pmid": "43171257",
+      "title": "Acute lymphoblastic leukemia in adolescents and young adults: improving outcomes beyond the use of pediatric regimens.",
+      "journal": "Hematology Am Soc Hematol Educ Program",
+      "pubDate": "2026-Dec-11",
+      "authors": "Valtis YK, Luskin MR, Park JH et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171257/",
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        },
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Acute lymphoblastic leukemia (ALL) is a leading cause of cancer mortality and morbidity among adolescents and young adults (AYAs). In the last decade, the treatment of AYAs with pediatric ALL regimens, which incorporate high doses of steroids and asparaginase, has contributed to significant improvements in cure rates. …"
+    },
+    {
+      "pmid": "43171184",
+      "title": "CD7 CAR-T therapy in T-cell acute leukemia/lymphoma: past, present and future.",
+      "journal": "Hematology Am Soc Hematol Educ Program",
+      "pubDate": "2026-Dec-11",
+      "authors": "Lu P",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171184/",
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        },
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "abstractSnippet": "CD7-targeted chimeric antigen receptor (CAR) T-cell therapy has demonstrated promising activity in relapsed or refractory T-cell acute lymphoblastic leukemia/lymphoma (T-ALL/LBL), an aggressive disease with poor outcomes. CD7 is expressed in more than 95% of cases, making it an attractive target; however, its expressio…"
+    },
+    {
+      "pmid": "43157865",
+      "title": "Nelarabine-Based Therapy in Relapsed/Refractory T-cell Lymphoblastic Malignancies: A Single-Center Case Series From Eastern India.",
+      "journal": "Cureus",
+      "pubDate": "2026-Dec",
+      "authors": "Kumar A, Bhattacharjee S, Bagchi B et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157865/",
+      "topics": [
+        {
+          "key": "nucleoside",
+          "label": "奈拉滨与核苷类"
+        },
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型；涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Relapsed or refractory T-cell acute lymphoblastic leukemia/lymphoblastic lymphoma (T-ALL/LBL) is associated with poor outcomes and limited salvage options. Nelarabine-based combination regimens such as NECTAR (nelarabine, cyclophosphamide, and etoposide) have demonstrated clinical activity in this setting, including th…"
+    },
+    {
+      "pmid": "43091774",
+      "title": "Targeting DNA Ligase III Addiction in T-Cell Acute Lymphoblastic Leukemia by the Natural Flavonoid Rhamnetin.",
+      "journal": "Int J Mol Sci",
+      "pubDate": "2026-Nov-12",
+      "authors": "Signorelli S, Juli G, Ascrizzi S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43091774/",
+      "topics": [
+        {
+          "key": "nucleoside",
+          "label": "奈拉滨与核苷类"
+        }
+      ],
+      "cnSummary": "涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化。点击标题可直达官方原文详情。",
+      "abstractSnippet": "T-cell acute lymphoblastic leukemia (T-ALL) is an aggressive malignancy with dismal outcomes in relapsed/refractory settings, where nelarabine remains the sole approved agent with limited frontline efficacy. Genomic instability in T-ALL is sustained by a rewired DNA repair network, yet the functional reliance on DNA Li…"
+    },
+    {
+      "pmid": "43042690",
+      "title": "A rapidly internalizing, tetravalent antibody-drug conjugate leads to high selectivity in T-ALL cell lines due to surface antigen depletion.",
+      "journal": "MAbs",
+      "pubDate": "2026-Dec",
+      "authors": "Abdellatif M, Rauschmayer M, Willier S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43042690/",
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "围绕「CD7 / CD5 CAR-T」方向报告最新临床或分子机制进展。点击标题可直达官方原文详情。",
+      "abstractSnippet": "A key concern with the use of antibody-drug conjugates (ADCs) is the presence of tumor-associated antigens (TAAs) on non-diseased tissue. While ADCs leverage the upregulation of TAAs on diseased cells to create the therapeutic window, basal expression on healthy cells underlies on-target, off-tumor side effects. Engine…"
+    },
+    {
+      "pmid": "43036295",
+      "title": "Early T-Cell Precursor Acute Lymphoblastic Leukemia Harboring a CEBPA Mutation in an Adult Patient.",
+      "journal": "Turk J Haematol",
+      "pubDate": "2026-Nov-16",
+      "authors": "Liu B, Li T, Long F et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43036295/",
+      "topics": [
+        {
+          "key": "general",
+          "label": "ETP-ALL 前沿研究"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
+      "abstractSnippet": ""
+    },
+    {
+      "pmid": "42974506",
+      "title": "Distinct cellular dynamics following CD19 and CD7 CAR-T therapies revealed by high-dimensional CyTOF analysis and impact on clinical outcomes.",
+      "journal": "J Transl Int Med",
+      "pubDate": "2026-Oct",
+      "authors": "Zhou Z, Ding Y, Liu Z et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42974506/",
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
+      "abstractSnippet": "CD7 and CD19 chimeric antigen receptor T-cell (CAR-T) therapies induce high remission in T-cell acute lymphoblastic leukemia; however, clinical outcomes of CD7 CAR-T therapy are less favorable compared with those of CD19 CAR-T therapy due to profound immune dysfunction, elevated infection, and non-relapse mortality (NR…"
+    },
+    {
+      "pmid": "42960313",
+      "title": "Chronic Myeloid Leukemia Progressing to Early T-Cell Precursor Lymphoblastic Blast Phase Following Treatment Default: An Integrated Morphologic, Immunophenotypic, Cytogenetic, and Molecular Case Report.",
+      "journal": "Cureus",
+      "pubDate": "2026-Sep",
+      "authors": "Cherukuru S, Prakashrao S, J S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42960313/",
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        },
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Chronic myeloid leukemia (CML) is a BCR::ABL1-positive myeloid neoplasm characterized by the Philadelphia chromosome resulting from t(9;22)(q34;q11.2). Although tyrosine kinase inhibitors (TKIs) have substantially improved outcomes in chronic-phase CML, progression to blast phase remains an important feature of advance…"
+    },
+    {
+      "pmid": "42942121",
+      "title": "Copy-Number Alterations and Copy-Neutral Loss of Heterozygosity in Adult T-ALL: A Descriptive Study in Relation to Day +70 MRD.",
+      "journal": "Int J Mol Sci",
+      "pubDate": "2026-Oct-21",
+      "authors": "Risinskaya N, Starchenko S, Abdulpatakhov A et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42942121/",
+      "topics": [
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "围绕「移植与 MRD 管理」方向报告最新临床或分子机制进展。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Chromosomal microarray analysis (CMA) detects copy-number alterations and copy-neutral loss of heterozygosity (cnLOH), but the CMA landscape of adult T-ALL has been described in few cohorts. Day +70 measurable residual disease (MRD) is a surrogate marker of early treatment response, available only after induction. Thir…"
+    },
+    {
+      "pmid": "42908440",
+      "title": "In vivo efficacy of the novel anti-microtubule inhibitor E7130 in preclinical models of early T-cell precursor acute lymphoblastic leukemia.",
+      "journal": "Haematologica",
+      "pubDate": "2026-Oct-22",
+      "authors": "Smith CM, Cofini D, Toscan CE et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42908440/",
+      "topics": [
+        {
+          "key": "general",
+          "label": "ETP-ALL 前沿研究"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Not available."
+    }
+  ],
+  "trials": [
+    {
+      "nctId": "NCT06874946",
+      "title": "Nanobody-Based Anti-CD5 CAR-T for Relapsed/Refractory T-ALL/NHL",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE1 / PHASE2",
+      "lastUpdate": "2026-05-07",
+      "sponsor": "Peking University People's Hospital",
+      "interventions": [
+        "CD5-targeted CAR-T cells"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Beijing"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT06874946"
+    },
+    {
+      "nctId": "NCT07159620",
+      "title": "Venetoclax Combined With Azacitidine, Chidamide, Vindesine, and Dexamethasone in Newly Diagnosed ETP-ALL Like Patients",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE2",
+      "lastUpdate": "2026-10-16",
+      "sponsor": "The First Affiliated Hospital of Soochow University",
+      "interventions": [
+        "VEN (Venetoclax)",
+        "Azacitidine (AZA)",
+        "Chidamide",
+        "vindesine"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Suzhou"
+      ],
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型；涉及 BCL-2 抑制剂维奈克拉精准联合策略。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT07159620"
+    },
+    {
+      "nctId": "NCT06420076",
+      "title": "Sequential CAR-T Cells Therapy for CD5/CD7 Positive T-cell Acute Lymphoblastic Leukemia and Lymphoblastic Lymphoma Using CD5/CD7-Specific CAR-T Cells",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE1 / PHASE2",
+      "lastUpdate": "2026-12-02",
+      "sponsor": "Essen Biotech",
+      "interventions": [
+        "CD5/CD7 CAR-T"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Beijing"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT06420076"
+    },
+    {
+      "nctId": "NCT07541755",
+      "title": "PD-1 Inhibitors +Venetoclax+CAG Regimens in R/R T-ALL",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "statusCn": "进行中(已停招)",
+      "phase": "PHASE3",
+      "lastUpdate": "2026-04-21",
+      "sponsor": "Fujian Medical University Union Hospital",
+      "interventions": [
+        "PD-1 Inhibitors"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Fuzhou"
+      ],
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "immune",
+          "label": "PD-1 / 单抗免疫"
+        }
+      ],
+      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略；探索 PD-1/PD-L1 免疫检查点抑制剂联合增效与安全性管理。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT07541755"
+    },
+    {
+      "nctId": "NCT07623681",
+      "title": "Single-arm, Open-label, Dose-escalating Phase I Clinical Study of PA3-17 Injection in Children and Adolescents With Relapsed/Refractory T-lymphoblastic Leukemia/Lymphoma",
+      "status": "NOT_YET_RECRUITING",
+      "statusCn": "即将招募",
+      "phase": "PHASE1",
+      "lastUpdate": "2026-06-03",
+      "sponsor": "PersonGen BioTherapeutics (Suzhou) Co., Ltd.",
+      "interventions": [
+        "T cell injection targeting CD7 chimeric antigen receptor"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Hefei"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT07623681"
+    },
+    {
+      "nctId": "NCT05995028",
+      "title": "Universal 4SCAR7U Targeting CD7-positive Malignancies",
+      "status": "NOT_YET_RECRUITING",
+      "statusCn": "即将招募",
+      "phase": "PHASE1",
+      "lastUpdate": "2026-11-02",
+      "sponsor": "Shenzhen Geno-Immune Medical Institute",
+      "interventions": [
+        "Universal CD7-specific CAR gene-engineered T cells"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Shenzhen"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT05995028"
+    },
+    {
+      "nctId": "NCT04033302",
+      "title": "Multi-CAR T Cell Therapy Targeting CD7-positive Malignancies",
+      "status": "NOT_YET_RECRUITING",
+      "statusCn": "即将招募",
+      "phase": "PHASE1 / PHASE2",
+      "lastUpdate": "2026-11-02",
+      "sponsor": "Shenzhen Geno-Immune Medical Institute",
+      "interventions": [
+        "CD7-specific CAR gene-engineered T cells"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Shenzhen"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT04033302"
+    },
+    {
+      "nctId": "NCT07220993",
+      "title": "Novel Unedited Allo Cell Therapy For High Risk T-Cell Malignancies Using CD7-Specific Car T Cells",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE1",
+      "lastUpdate": "2026-05-18",
+      "sponsor": "Baylor College of Medicine",
+      "interventions": [
+        "CD7.CAR/28zeta T Cells"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "hasChina": false,
+      "chinaCities": [],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT07220993"
+    },
+    {
+      "nctId": "NCT04972942",
+      "title": "Targeted Immunotherapy After Myeloablative TBI-Based Conditioning & AlloHCT in CAYA With High Risk T-Cell ALL & Lymphoma",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE1",
+      "lastUpdate": "2026-09-11",
+      "sponsor": "New York Medical College",
+      "interventions": [
+        "Daratumumab"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "hasChina": false,
+      "chinaCities": [],
+      "topics": [
+        {
+          "key": "immune",
+          "label": "PD-1 / 单抗免疫"
+        }
+      ],
+      "cnSummary": "评估 CD38 单抗达雷妥尤单抗联合治疗的增效价值；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT04972942"
+    },
+    {
+      "nctId": "NCT06561074",
+      "title": "A Phase 2 Study to Evaluate Efficacy of Calaspargase Pegol-mknl and Decitabine Combined With Venetoclax in Pediatric, Adolescent, and Young Adult Patients With Relapsed/Refractory T-cell Acute Lymphoblastic Leukemia (T-ALL) and T- Cell Lymphoblastic Lymphoma (T-LLy)",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE2",
+      "lastUpdate": "2026-09-18",
+      "sponsor": "M.D. Anderson Cancer Center",
+      "interventions": [
+        "Decitabine",
+        "Venetoclax",
+        "Calaspargase pegol-mknl"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "hasChina": false,
+      "chinaCities": [],
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        }
+      ],
+      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT06561074"
+    },
+    {
+      "nctId": "NCT00501826",
+      "title": "Combination Chemotherapy and Nelarabine in Treating Patients With T-cell Acute Lymphoblastic Leukemia or Lymphoblastic Lymphoma",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE2",
+      "lastUpdate": "2026-10-08",
+      "sponsor": "M.D. Anderson Cancer Center",
+      "interventions": [
+        "Cyclophosphamide",
+        "Cytarabine",
+        "Dexamethasone",
+        "Doxorubicin Hydrochloride"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "hasChina": false,
+      "chinaCities": [],
+      "topics": [
+        {
+          "key": "nucleoside",
+          "label": "奈拉滨与核苷类"
+        }
+      ],
+      "cnSummary": "涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT00501826"
+    },
+    {
+      "nctId": "NCT07356245",
+      "title": "Ruxolitinib Maintenance Post-Hematopoietic Stem Cell Transplant T-Cell Lymphoma",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE2",
+      "lastUpdate": "2026-10-27",
+      "sponsor": "Ohio State University Comprehensive Cancer Center",
+      "interventions": [
+        "Ruxolitinib",
+        "Positron emission tomography-computed tomography",
+        "Bone Marrow Biopsy",
+        "Biopsy Procedure"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "hasChina": false,
+      "chinaCities": [],
+      "topics": [
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        },
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT07356245"
+    }
+  ]
+}
