@@ -1,0 +1,4004 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-font="normal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>晴光护航 · ETP-ALL 化疗陪伴手册 — 科学护理、前沿每日追踪与悦读花园</title>
+  <meta name="description" content="专为早期T前体急性淋巴细胞白血病/淋巴母细胞淋巴瘤（ETP-ALL/LBL）治疗期患者及家属整理的专属护理指南、奈拉滨/克拉屈滨/PD-1药物原理、每日早7点自动更新的PubMed与ClinicalTrials前沿临床追踪，以及令人舒心的科学史与哲学史悦读花园。" />
+  <link rel="alternate" type="application/rss+xml" title="晴光护航 ETP-ALL 每日科研临床追踪 RSS" href="./feed.xml" />
+  <style>
+:root {
+  --bg: hsl(40, 38%, 97%);
+  --surface: hsl(0, 0%, 100%);
+  --surface-alt: hsl(156, 26%, 95%);
+  --surface-warm: hsl(36, 68%, 95%);
+  --border: hsl(38, 20%, 87%);
+  --border-soft: hsl(38, 20%, 92%);
+  --ink: hsl(164, 24%, 14%);
+  --ink-secondary: hsl(162, 12%, 30%);
+  --ink-muted: hsl(160, 10%, 44%);
+  --primary: hsl(166, 48%, 27%);
+  --primary-hover: hsl(166, 52%, 22%);
+  --primary-soft: hsl(162, 38%, 92%);
+  --primary-ink: hsl(0, 0%, 100%);
+  --accent: hsl(30, 74%, 44%);
+  --accent-soft: hsl(34, 78%, 93%);
+  --accent-ink: hsl(26, 70%, 26%);
+  --accent-border: hsl(34, 52%, 80%);
+  --info-bg: hsl(206, 56%, 94%);
+  --info-ink: hsl(208, 56%, 26%);
+  --info-border: hsl(206, 40%, 82%);
+  --safe-bg: hsl(150, 44%, 93%);
+  --safe-ink: hsl(152, 56%, 22%);
+  --safe-border: hsl(150, 36%, 78%);
+  --warn-bg: hsl(38, 86%, 93%);
+  --warn-ink: hsl(28, 76%, 28%);
+  --warn-border: hsl(36, 64%, 78%);
+  --danger-bg: hsl(4, 76%, 96%);
+  --danger-ink: hsl(4, 66%, 34%);
+  --danger-border: hsl(4, 58%, 82%);
+  --shadow: 0 10px 28px hsla(164, 26%, 16%, 0.06);
+  --shadow-sm: 0 4px 12px hsla(164, 26%, 16%, 0.04);
+  --radius: 16px;
+  --radius-sm: 11px;
+  --font-scale: 1;
+}
+
+html[data-theme="dark"] {
+  --bg: hsl(168, 18%, 9%);
+  --surface: hsl(168, 16%, 13%);
+  --surface-alt: hsl(166, 18%, 17%);
+  --surface-warm: hsl(32, 24%, 17%);
+  --border: hsl(166, 14%, 23%);
+  --border-soft: hsl(166, 14%, 19%);
+  --ink: hsl(42, 24%, 93%);
+  --ink-secondary: hsl(42, 14%, 80%);
+  --ink-muted: hsl(162, 10%, 66%);
+  --primary: hsl(162, 50%, 46%);
+  --primary-hover: hsl(162, 54%, 52%);
+  --primary-soft: hsl(164, 28%, 20%);
+  --primary-ink: hsl(168, 28%, 8%);
+  --accent: hsl(36, 80%, 60%);
+  --accent-soft: hsl(32, 32%, 20%);
+  --accent-ink: hsl(38, 86%, 76%);
+  --accent-border: hsl(34, 30%, 32%);
+  --info-bg: hsl(210, 32%, 20%);
+  --info-ink: hsl(204, 78%, 76%);
+  --info-border: hsl(210, 28%, 32%);
+  --safe-bg: hsl(154, 30%, 19%);
+  --safe-ink: hsl(150, 62%, 72%);
+  --safe-border: hsl(154, 28%, 30%);
+  --warn-bg: hsl(34, 36%, 20%);
+  --warn-ink: hsl(38, 86%, 74%);
+  --warn-border: hsl(34, 30%, 32%);
+  --danger-bg: hsl(4, 34%, 20%);
+  --danger-ink: hsl(6, 82%, 78%);
+  --danger-border: hsl(4, 34%, 34%);
+  --shadow: 0 14px 36px hsla(0, 0%, 0%, 0.36);
+  --shadow-sm: 0 6px 16px hsla(0, 0%, 0%, 0.24);
+}
+
+html[data-font="large"] {
+  --font-scale: 1.14;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: calc(16px * var(--font-scale));
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px 16px 56px;
+}
+
+/* Masthead */
+.masthead {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px 14px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+.masthead-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-mark {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.brand-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.brand-sub {
+  margin: 3px 0 0;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.badge-pill {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--primary);
+  background: var(--primary-soft);
+  border: 1px solid var(--border);
+  padding: 2px 9px;
+  border-radius: 6px;
+}
+
+.masthead-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 500;
+  padding: 7px 14px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.14s ease, opacity 0.14s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.btn:hover {
+  opacity: 0.92;
+  text-decoration: none;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--primary-ink);
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  opacity: 1;
+}
+
+.btn-warm {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  border-color: var(--accent-border);
+}
+
+.btn-ghost {
+  background: var(--surface-alt);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+.btn-danger-outline {
+  background: var(--danger-bg);
+  color: var(--danger-ink);
+  border-color: var(--danger-border);
+}
+
+.btn-sm {
+  font-size: 0.78rem;
+  padding: 5px 11px;
+  border-radius: 8px;
+}
+
+/* Navigation Tabs */
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-soft);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 6px;
+  padding-bottom: 2px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tab {
+  flex: 0 0 auto;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 7px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.tab:hover {
+  color: var(--ink);
+  background: var(--surface-alt);
+}
+
+.tab.active {
+  color: var(--primary-ink);
+  background: var(--primary);
+  font-weight: 600;
+}
+
+.nav-meta {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+/* Panels */
+.panel {
+  animation: fadeUp 0.22s ease;
+}
+
+.panel.hidden {
+  display: none;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Layouts */
+.grid-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(290px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.card-warm {
+  background: var(--surface-warm);
+  border-color: var(--accent-border);
+}
+
+.card-danger {
+  background: var(--danger-bg);
+  border-color: var(--danger-border);
+}
+
+.card-safe {
+  background: var(--safe-bg);
+  border-color: var(--safe-border);
+}
+
+.card-info {
+  background: var(--info-bg);
+  border-color: var(--info-border);
+}
+
+.card-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.card p {
+  margin: 0 0 10px;
+  color: var(--ink-secondary);
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.section-intro {
+  margin-bottom: 18px;
+}
+
+.section-intro h2 {
+  margin: 0 0 6px;
+  font-size: 1.24rem;
+}
+
+.section-intro p {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+}
+
+/* Warm Encouragement Banner */
+.encourage-hero {
+  background: linear-gradient(135deg, var(--surface-warm) 0%, var(--surface) 100%);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+
+.encourage-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  padding: 3px 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.encourage-quote {
+  font-size: 1.16rem;
+  font-weight: 600;
+  line-height: 1.75;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+
+.encourage-note {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  margin: 0 0 16px;
+}
+
+.encourage-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Emergency Strip / List */
+.alert-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.alert-list li {
+  background: var(--surface);
+  border: 1px solid var(--danger-border);
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+.alert-list strong {
+  color: var(--danger-ink);
+}
+
+/* Tags & Chips */
+.chip-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink-secondary);
+}
+
+.chip-safe {
+  background: var(--safe-bg);
+  color: var(--safe-ink);
+  border-color: var(--safe-border);
+}
+
+.chip-warn {
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+  border-color: var(--warn-border);
+}
+
+.chip-danger {
+  background: var(--danger-bg);
+  color: var(--danger-ink);
+  border-color: var(--danger-border);
+}
+
+.chip-info {
+  background: var(--info-bg);
+  color: var(--info-ink);
+  border-color: var(--info-border);
+}
+
+.chip-primary {
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-color: var(--border);
+}
+
+/* Clean Bullet Lists */
+.clean-list {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+}
+
+.clean-list li {
+  margin-bottom: 7px;
+}
+
+.clean-list li:last-child {
+  margin-bottom: 0;
+}
+
+.clean-list strong {
+  color: var(--ink);
+}
+
+/* Interactive ANC & PLT Calculator */
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  margin-bottom: 5px;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.92rem;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 12px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px hsla(166, 48%, 27%, 0.14);
+}
+
+.calc-result {
+  margin-top: 14px;
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+
+.calc-result.level-safe {
+  background: var(--safe-bg);
+  border-color: var(--safe-border);
+}
+
+.calc-result.level-warn {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+}
+
+.calc-result.level-danger {
+  background: var(--danger-bg);
+  border-color: var(--danger-border);
+}
+
+/* Daily Checklist */
+.checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 10px;
+}
+
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-soft);
+  background: var(--bg);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.check-item:hover {
+  border-color: var(--border);
+}
+
+.check-item.done {
+  background: var(--safe-bg);
+  border-color: var(--safe-border);
+}
+
+.check-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  accent-color: var(--primary);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.check-title {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--ink);
+  display: block;
+}
+
+.check-item.done .check-title {
+  text-decoration: line-through;
+  opacity: 0.78;
+}
+
+.check-sub {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  display: block;
+  margin-top: 2px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 99px;
+  background: var(--border-soft);
+  overflow: hidden;
+  margin: 8px 0 4px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 99px;
+  transition: width 0.25s ease;
+}
+
+/* Filter Bar */
+.filter-bar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.pill-btn {
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 99px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink-secondary);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pill-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.pill-btn.active {
+  background: var(--primary);
+  color: var(--primary-ink);
+  border-color: var(--primary);
+  font-weight: 600;
+}
+
+/* Drug & Research Cards */
+.drug-card,
+.trial-card,
+.food-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.drug-metaphor {
+  background: var(--surface-alt);
+  border-radius: var(--radius-sm);
+  padding: 10px 13px;
+  font-size: 0.9rem;
+  color: var(--ink);
+  border-left: 3px solid var(--primary);
+}
+
+.drug-caution {
+  background: var(--warn-bg);
+  border-radius: var(--radius-sm);
+  padding: 10px 13px;
+  font-size: 0.86rem;
+  color: var(--warn-ink);
+}
+
+.trial-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+}
+
+.trial-summary {
+  font-size: 0.91rem;
+  color: var(--ink-secondary);
+  margin: 0;
+}
+
+.trial-takeaway {
+  background: var(--surface-alt);
+  border-radius: var(--radius-sm);
+  padding: 10px 13px;
+  font-size: 0.88rem;
+  color: var(--ink);
+}
+
+/* Timeline Roadmap */
+.roadmap {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.roadmap-step {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  position: relative;
+}
+
+.step-num {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--primary-ink);
+  background: var(--primary);
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-bottom: 7px;
+}
+
+.roadmap-step h4 {
+  margin: 0 0 5px;
+  font-size: 0.94rem;
+}
+
+.roadmap-step p {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--ink-muted);
+}
+
+/* Meal Plan Switcher */
+.meal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.meal-slot {
+  background: var(--bg);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 13px 15px;
+}
+
+.meal-slot strong {
+  display: block;
+  color: var(--primary);
+  font-size: 0.88rem;
+  margin-bottom: 4px;
+}
+
+/* Breathing Exercise Widget */
+.breath-box {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+
+.breath-orb {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: var(--primary-soft);
+  border: 2px solid var(--primary);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--primary);
+  transition: transform 3.8s ease-in-out, background 0.6s ease;
+}
+
+.breath-orb.inhale {
+  transform: scale(1.18);
+  background: var(--safe-bg);
+}
+
+.breath-orb.hold {
+  transform: scale(1.18);
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.breath-orb.exhale {
+  transform: scale(0.92);
+  background: var(--info-bg);
+  border-color: var(--info-ink);
+  color: var(--info-ink);
+}
+
+/* Exercise Tier Matrix */
+.tier-card {
+  border-radius: var(--radius-sm);
+  padding: 15px 16px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.tier-card.tier-red {
+  background: var(--danger-bg);
+  border-color: var(--danger-border);
+}
+
+.tier-card.tier-amber {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+}
+
+.tier-card.tier-blue {
+  background: var(--info-bg);
+  border-color: var(--info-border);
+}
+
+.tier-card.tier-green {
+  background: var(--safe-bg);
+  border-color: var(--safe-border);
+}
+
+/* Letter Styling */
+.letter-paper {
+  background: var(--surface-warm);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  padding: 26px 28px;
+  line-height: 1.9;
+  color: var(--ink);
+}
+
+.letter-paper h3 {
+  font-size: 1.16rem;
+  margin-bottom: 14px;
+  color: var(--accent-ink);
+}
+
+.letter-paper p {
+  margin: 0 0 12px;
+  color: var(--ink-secondary);
+}
+
+.letter-sign {
+  text-align: right;
+  font-weight: 600;
+  color: var(--accent-ink);
+  margin-top: 16px;
+}
+
+/* Care Log */
+.log-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.log-entry {
+  background: var(--bg);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+
+.log-entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+/* Accordion / Details */
+details.faq-item {
+  background: var(--bg);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 12px 15px;
+}
+
+details.faq-item + details.faq-item {
+  margin-top: 10px;
+}
+
+details.faq-item summary {
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--ink);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+details.faq-item summary::after {
+  content: "+";
+  font-size: 1.1rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+details.faq-item[open] summary::after {
+  content: "−";
+}
+
+details.faq-item .faq-body {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-soft);
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+/* Footer Disclaimer */
+.disclaimer {
+  margin-top: 28px;
+  padding: 16px 20px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  line-height: 1.7;
+}
+
+.muted {
+  color: var(--ink-muted);
+  font-size: 0.86rem;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border-soft);
+  margin: 14px 0;
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: var(--ink);
+  color: var(--bg);
+  padding: 10px 18px;
+  border-radius: 99px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 999;
+  box-shadow: var(--shadow);
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Personalized Journey Banner */
+.journey-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.journey-step {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 13px 15px;
+}
+
+.journey-step.current {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+}
+
+.journey-step h4 {
+  margin: 6px 0 4px;
+  font-size: 0.94rem;
+}
+
+.journey-step p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+}
+
+/* Live Daily Update Strip */
+.live-strip {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.live-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+}
+
+/* Science & Philosophy Reading Garden */
+.reading-featured {
+  background: linear-gradient(135deg, var(--surface-warm) 0%, var(--surface) 100%);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  box-shadow: var(--shadow);
+  margin-bottom: 18px;
+}
+
+.reading-featured h3 {
+  font-size: 1.18rem;
+  margin: 8px 0 6px;
+  color: var(--ink);
+}
+
+.reading-body p {
+  margin: 0 0 10px;
+  color: var(--ink-secondary);
+  line-height: 1.85;
+}
+
+.reading-takeaway {
+  margin-top: 12px;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-alt);
+  border-left: 3px solid var(--accent);
+  font-size: 0.9rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.reading-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reading-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: var(--ink-secondary);
+}
+
+.china-badge {
+  background: var(--danger-bg);
+  color: var(--danger-ink);
+  border-color: var(--danger-border);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid-main,
+  .grid-2,
+  .grid-3,
+  .roadmap,
+  .journey-steps,
+  .calc-grid,
+  .meal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .shell {
+    padding: 12px 12px 44px;
+  }
+  .masthead {
+    padding: 16px 15px 12px;
+  }
+  .card,
+  .encourage-hero,
+  .letter-paper {
+    padding: 16px 16px;
+  }
+  .brand h1 {
+    font-size: 1.12rem;
+  }
+  .encourage-quote {
+    font-size: 1.04rem;
+  }
+  .breath-box {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media print {
+  .masthead-actions,
+  .nav-bar,
+  .filter-bar,
+  .btn,
+  .toast {
+    display: none !important;
+  }
+  .panel.hidden {
+    display: block !important;
+    margin-top: 24px;
+  }
+  body {
+    background: #fff;
+    color: #111;
+  }
+  .card,
+  .masthead {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <!-- Top Masthead -->
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M16 4V7.5M16 24.5V28M4 16H7.5M24.5 16H28M7.5 7.5L10 10M22 22L24.5 24.5M24.5 7.5L22 10M10 22L7.5 24.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title-row">
+              <h1>晴光护航 · ETP-ALL 化疗陪伴手册</h1>
+              <span class="badge-pill">给姐夫的专属护航站</span>
+            </div>
+            <p class="brand-sub">早期T前体淋巴母 · 每日早7点前沿更新 · 科学防感染 · 药物原理 · 科学史与哲学史悦读</p>
+          </div>
+        </div>
+        <div class="masthead-actions">
+          <a class="btn btn-ghost" href="./feed.xml" target="_blank" rel="noopener">RSS 订阅</a>
+          <button id="font-toggle" class="btn btn-ghost" type="button">护眼大字</button>
+          <button id="theme-toggle" class="btn btn-ghost" type="button">深色模式</button>
+          <button id="print-btn" class="btn btn-primary" type="button">打印 / 存PDF</button>
+        </div>
+      </div>
+
+      <nav class="nav-bar" aria-label="主导航">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="home" role="tab" aria-selected="true">首页与鼓励</button>
+          <button class="tab" data-tab="infection" role="tab" aria-selected="false">防感染指南</button>
+          <button class="tab" data-tab="diet" role="tab" aria-selected="false">合理饮食</button>
+          <button class="tab" data-tab="exercise" role="tab" aria-selected="false">休息与运动</button>
+          <button class="tab" data-tab="drugs" role="tab" aria-selected="false">药物原理库</button>
+          <button class="tab" data-tab="research" role="tab" aria-selected="false">前沿科研与临床</button>
+          <button class="tab" data-tab="reading" role="tab" aria-selected="false">科学哲学悦读</button>
+          <button class="tab" data-tab="support" role="tab" aria-selected="false">心灵驿站与记录</button>
+        </div>
+        <div class="nav-meta" id="nav-meta">每日早 07:05 自动更新</div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ==================== TAB 1: HOME ==================== -->
+      <section id="panel-home" class="panel">
+        <div class="grid-main">
+          <div class="stack">
+            <!-- Daily Warm Encouragement -->
+            <div class="encourage-hero">
+              <div class="encourage-label">☀ 今日份力量 · 写给正在勇敢闯关的姐夫</div>
+              <p id="encourage-quote" class="encourage-quote"></p>
+              <p id="encourage-note" class="encourage-note"></p>
+              <div class="encourage-actions">
+                <button id="next-quote-btn" class="btn btn-warm" type="button">换一句暖心话</button>
+                <button class="btn btn-primary quick-jump" data-jump="reading" type="button">读一则轻松的科学/哲学小故事</button>
+                <button id="go-letter-btn" class="btn btn-ghost" type="button">读《写给姐夫的一封信》</button>
+              </div>
+            </div>
+
+            <!-- Personalized Treatment Journey Card -->
+            <article class="card">
+              <div class="card-head">
+                <h2>🧭 姐夫的闯关足迹与当前护航重点</h2>
+                <span class="chip chip-primary">北大人民医院 · 精准破局阶段</span>
+              </div>
+              <p>
+                你已经极其勇敢地走过了前面几段硬仗，现在站在全国血液病最顶尖的<strong>北京大学人民医院</strong>（国家血液系统疾病临床医学研究中心、全球半相合移植“北京方案”发源地）。换组合不是推倒重来，而是顶级专家根据细胞脾气为你切换全新机制的精准武器：
+              </p>
+              <div class="journey-steps">
+                <div class="journey-step">
+                  <span class="chip chip-safe">已稳稳扛过</span>
+                  <h4>4 疗程 Hyper-CVAD</h4>
+                  <p>完成了高强度 A/B 交替经典强化洗礼，积累了宝贵的耐受与病灶反应资料。</p>
+                </div>
+                <div class="journey-step">
+                  <span class="chip chip-safe">已稳稳扛过</span>
+                  <h4>浙大特色 ETP 方案</h4>
+                  <p>针对 ETP-ALL 独特的髓系/凋亡特征完成精准探路与持续压制。</p>
+                </div>
+                <div class="journey-step current">
+                  <span class="chip chip-primary">当前核心阵地</span>
+                  <h4>北大人民医院：奈拉滨 + 克拉屈滨 + PD-1</h4>
+                  <p>T 细胞专攻核苷类 + 静止期细胞清扫 + 解除免疫刹车三路协同，向深度缓解和后续巩固冲刺！</p>
+                </div>
+              </div>
+
+              <div class="divider"></div>
+              <h3>当前方案最贴身的 3 个日常观察重点</h3>
+              <ul class="clean-list">
+                <li><strong>① 奈拉滨（Nelarabine）神经信号早报告：</strong>用药期及停药后 2 周内，留意是否出现明显嗜睡、手脚麻木突然加重、走路发飘或视物模糊，一有苗头立刻告诉管床医生。</li>
+                <li><strong>② PD-1 单抗免疫信号（irAEs）早识别：</strong>PD-1 松开免疫刹车后，如出现<strong>新发干咳/气短、腹泻次数明显增多、大片皮疹瘙痒或不明原因乏力水肿</strong>，及时反馈医生（早期处理非常可控）。</li>
+                <li><strong>③ 克拉屈滨 + 强化期防感染与病毒预防：</strong>淋巴细胞恢复较慢，严格遵医嘱吃齐防病毒（阿昔洛韦等）、防肺孢子菌（复方新诺明）与抗真菌药，并守好体温红线。</li>
+              </ul>
+            </article>
+
+            <!-- Understanding ETP-ALL Clearly & Gently -->
+            <article class="card">
+              <div class="card-head">
+                <h2>一图看懂：ETP-ALL 全程战略地图</h2>
+                <span class="chip chip-info">心中有图就不慌</span>
+              </div>
+              <p>
+                <strong>早期T前体淋巴母（ETP-ALL/LBL）</strong>细胞停留在极早期发育阶段，兼具 T 细胞和部分髓系/干细胞特征。过去老化疗工具少，但到了 2025–2026 年，我们手里的多维武器（奈拉滨、维奈克拉、PD-1 免疫联合、CD7/CD5 CAR-T 以及成熟的“北京方案”半相合移植）已经非常充实。
+              </p>
+              <div class="roadmap">
+                <div class="roadmap-step">
+                  <span class="step-num">第 1 步</span>
+                  <h4>强化诱导与探路</h4>
+                  <p>如 Hyper-CVAD / 浙大 ETP 方案，快速压低肿瘤负荷、摸清分子与基因特征。</p>
+                </div>
+                <div class="roadmap-step">
+                  <span class="step-num">第 2 步</span>
+                  <h4>精准破局降 MRD</h4>
+                  <p>采用奈拉滨 + 克拉屈滨 + PD-1 等错位协同机制，必要时评估 CD7/CD5 CAR-T 深度清零微小残留。</p>
+                </div>
+                <div class="roadmap-step">
+                  <span class="step-num">第 3 步</span>
+                  <h4>异基因移植巩固</h4>
+                  <p>在北大人民医院等顶尖移植中心，趁缓解窗口以“北京方案”半相合或全相合移植重建健康免疫。</p>
+                </div>
+                <div class="roadmap-step">
+                  <span class="step-num">第 4 步</span>
+                  <h4>康复与回归生活</h4>
+                  <p>移植后规律随访、逐步恢复饮食和体能，稳稳把平淡幸福的日子接回来。</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Small Wins Check-in -->
+            <article class="card">
+              <div class="card-head">
+                <h2>今日微光小胜利（点亮属于今天的勋章）</h2>
+                <span id="wins-counter" class="chip chip-safe">0 / 6</span>
+              </div>
+              <p class="muted">不用和别人比，治疗期每完成一件小小的好习惯，都是在为康复加分。</p>
+              <div id="small-wins-list" class="filter-pills" style="margin-top: 10px;"></div>
+            </article>
+          </div>
+
+          <!-- Right Sidebar: Red Flags + Breathing -->
+          <aside class="stack">
+            <div class="card card-danger">
+              <div class="card-head">
+                <h2>🚨 急救与早报红线：出现任一情况立刻找医生</h2>
+              </div>
+              <p style="font-size: 0.86rem; color: var(--danger-ink);">
+                治疗期宁可“多问医生一句”，绝不“在家/在床硬扛一晚”！
+              </p>
+              <ul class="alert-list">
+                <li><strong>发烧红线：</strong>单次体温 ≥ 38.3℃，或持续 ≥ 38.0℃ 超 1 小时。<strong>切勿自己先吃退烧药掩盖体温</strong>，须在黄金 1–2 小时内评估静脉广谱抗生素！</li>
+                <li><strong>奈拉滨神经信号：</strong>明显嗜睡难醒、手脚麻木加重、步态发飘不稳、视物重影或口齿不清。</li>
+                <li><strong>PD-1 免疫信号：</strong>新发干咳/活动气短胸闷、每日稀便明显增多伴腹痛、大片皮疹瘙痒或明显水肿。</li>
+                <li><strong>明显出血信号：</strong>鼻血/牙龈按压 15 分钟不止、血尿、黑便（柏油样）、皮肤大片新发瘀斑或突发剧烈头痛。</li>
+                <li><strong>导管异常：</strong>PICC 或输液港局部红肿热痛、渗液，或置管侧手臂明显肿胀。</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h2>🌬️ 1 分钟舒缓呼吸练习</h2>
+                <span class="chip chip-info">4-7-8 减压法</span>
+              </div>
+              <p class="muted">心慌、恶心、睡不着或等化验结果紧张时，跟着圆球慢慢呼吸几轮，能快速安抚紧绷的神经。</p>
+              <div class="breath-box" style="margin-top: 10px;">
+                <div id="breath-orb" class="breath-orb">准备</div>
+                <div>
+                  <div id="breath-instruction" style="font-weight: 600; font-size: 0.94rem;">点击开始：吸气 4 秒 → 屏息 7 秒 → 缓呼 8 秒</div>
+                  <div class="muted" id="breath-sub" style="margin-top: 3px;">放软肩膀，用鼻子轻吸，用嘴像吹蜡烛一样慢慢呼气。</div>
+                  <div style="margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap;">
+                    <button id="breath-toggle-btn" class="btn btn-primary btn-sm" type="button">开始呼吸练习</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card card-warm">
+              <div class="card-head">
+                <h2>✨ 心情小甜点：科学史与哲学史悦读</h2>
+              </div>
+              <p id="home-reading-preview" style="font-size: 0.89rem;"></p>
+              <div style="margin-top: 10px;">
+                <button class="btn btn-warm btn-sm quick-jump" data-jump="reading" type="button">进入悦读花园（14 篇轻松好文）→</button>
+              </div>
+            </div>
+
+            <div class="card card-safe">
+              <h3>快速导航：现在最想查什么？</h3>
+              <div class="filter-pills" style="margin-top: 10px;">
+                <button class="pill-btn quick-jump" data-jump="infection" type="button">测血象安全灯</button>
+                <button class="pill-btn quick-jump" data-jump="drugs" type="button">查奈拉滨 / 克拉屈滨 / PD-1</button>
+                <button class="pill-btn quick-jump" data-jump="research" type="button">看今日最新科研与临床</button>
+                <button class="pill-btn quick-jump" data-jump="diet" type="button">今日安全食谱</button>
+                <button class="pill-btn quick-jump" data-jump="support" type="button">记血象与问诊备忘</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: INFECTION PREVENTION ==================== -->
+      <section id="panel-infection" class="panel hidden">
+        <div class="section-intro">
+          <h2>🛡️ 化疗与免疫联合期防感染全指南：守住最核心的生命防线</h2>
+          <p>化疗后中性粒细胞与淋巴细胞会短暂下降，把日常防护细节和预防用药做到位，绝大多数感染都可以防住。</p>
+        </div>
+
+        <div class="grid-main">
+          <div class="stack">
+            <!-- Interactive ANC/PLT Calculator -->
+            <div class="card">
+              <div class="card-head">
+                <h2>血常规“安全防护灯”自测器</h2>
+                <span class="chip chip-primary">输入最新化验单</span>
+              </div>
+              <p class="muted">对照血常规化验单，输入<strong>中性粒细胞绝对值（ANC / NEUT#）</strong>与<strong>血小板（PLT）</strong>，自动生成今日防护与活动级别建议（单位均为 ×10⁹/L）。</p>
+              <div class="calc-grid">
+                <div class="field">
+                  <label for="anc-input">中性粒细胞绝对值 ANC (×10⁹/L)</label>
+                  <input id="anc-input" class="input" type="number" step="0.01" min="0" placeholder="例如：0.45 或 1.8" />
+                </div>
+                <div class="field">
+                  <label for="plt-input">血小板计数 PLT (×10⁹/L)</label>
+                  <input id="plt-input" class="input" type="number" step="1" min="0" placeholder="例如：35 或 120" />
+                </div>
+                <div class="field">
+                  <label for="temp-input">当前体温 (℃)</label>
+                  <input id="temp-input" class="input" type="number" step="0.1" min="35" max="42" placeholder="例如：36.6" />
+                </div>
+              </div>
+              <div style="margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap;">
+                <button id="calc-btn" class="btn btn-primary" type="button">生成今日防护建议</button>
+                <button id="calc-demo-low" class="btn btn-ghost btn-sm" type="button">示例：粒缺低谷 (ANC 0.3 / PLT 25)</button>
+                <button id="calc-demo-ok" class="btn btn-ghost btn-sm" type="button">示例：血象回升 (ANC 1.8 / PLT 95)</button>
+              </div>
+              <div id="calc-result" class="calc-result">
+                <strong>提示：</strong>输入最新血常规数值后点击“生成今日防护建议”。记住两个关键数字：<strong>ANC &lt; 0.5</strong> 进入重度粒缺高危防感染期；<strong>PLT &lt; 20</strong> 严格卧床防出血。
+              </div>
+            </div>
+
+            <!-- 6 Infection Prevention Zones -->
+            <div id="infection-zones" class="grid-2"></div>
+          </div>
+
+          <!-- Daily Checklist Sidebar -->
+          <aside class="stack">
+            <div class="card">
+              <div class="card-head">
+                <h2>✅ 每日防感染与体感 7 项打卡</h2>
+                <span id="checklist-progress-text" class="chip chip-safe">0 / 7</span>
+              </div>
+              <p class="muted">勾选状态按“今天日期”自动保存在本机，每天自动重置，方便姐夫和照顾者共同核对。</p>
+              <div class="progress-track">
+                <div id="checklist-progress-bar" class="progress-fill" style="width: 0%;"></div>
+              </div>
+              <div id="daily-checklist" class="checklist"></div>
+              <div style="margin-top: 12px; text-align: right;">
+                <button id="reset-checklist-btn" class="btn btn-ghost btn-sm" type="button">重置今日打卡</button>
+              </div>
+            </div>
+
+            <div class="card card-info">
+              <h3>小科普：为什么克拉屈滨期要特别盯紧“淋巴细胞”？</h3>
+              <p style="font-size: 0.88rem;">
+                除了大家常看的中性粒细胞（ANC，防细菌真菌主力），克拉屈滨/奈拉滨还会让<strong>淋巴细胞</strong>维持一段时间的低水平：
+              </p>
+              <ul class="clean-list" style="font-size: 0.86rem;">
+                <li><strong>防病毒：</strong>遵医嘱规律服阿昔洛韦/伐昔洛韦，预防带状疱疹或单纯疱疹复发；医院也会定期监测 CMV（巨细胞病毒）DNA。</li>
+                <li><strong>防肺孢子菌（PCP）：</strong>按医嘱每周定时服用复方新诺明（SMZ），切莫因为血象涨回来了就自己停掉。</li>
+                <li><strong>防细菌真菌：</strong>ANC &lt; 0.5 期间严守熟食、漱口、温水洗肛周与早晚测体温。</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 3: DIET & NUTRITION ==================== -->
+      <section id="panel-diet" class="panel hidden">
+        <div class="section-intro">
+          <h2>🥗 合理饮食与营养：既要吃得安全，也要补足战斗力</h2>
+          <p>化疗与免疫联合期“吃得好”不是盲目大补，而是<strong>卫生安全 + 优质高蛋白 + 避开药物冲突与胃肠雷区</strong>。</p>
+        </div>
+
+        <!-- Special PEG-Asp Warning Card -->
+        <div class="card card-warm" style="margin-bottom: 16px;">
+          <div class="card-head">
+            <h2>⭐ 用药期饮食特别提醒：PD-1 护肠胃 + 培门冬酶低脂红线</h2>
+            <span class="chip chip-warn">结合当前方案</span>
+          </div>
+          <ul class="clean-list">
+            <li><strong>当前奈拉滨 / 克拉屈滨 / PD-1 期：</strong>重点是<strong>“绝对卫生熟透 + 充足优质蛋白 + 温和护肠胃”</strong>。如果 PD-1 期间出现稀便次数增多，先暂停牛奶、油腻肉汤和生冷水果，改吃热米粥、嫩豆腐、蒸苹果并第一时间告知医生排查免疫性肠炎！同时<strong>切忌擅自服用灵芝孢子粉、偏方或所谓“增强免疫力保健品”</strong>，以免干扰免疫平衡或加重肝肾负担。</li>
+            <li><strong>如后续方案再次使用培门冬酶（门冬酰胺酶）：</strong>务必从用药前 1–2 天至停药后 2–4 周严格执行<strong>低脂清淡饮食</strong>（清蒸水煮、避开肥肉/油炸/坚果/蛋黄/浓肉汤），严防高甘油三酯与急性胰腺炎。</li>
+          </ul>
+        </div>
+
+        <!-- Interactive Traffic-Light Food Guide -->
+        <div class="filter-bar">
+          <div class="filter-row" style="justify-content: space-between;">
+            <strong style="font-size: 0.96rem;">🚦 治疗期食物红绿灯速查表</strong>
+            <input id="food-search" class="input" type="search" style="max-width: 300px;" placeholder="搜索食物（如：鸡蛋、鱼、西柚、牛奶…）" />
+          </div>
+          <div id="food-filter-pills" class="filter-pills">
+            <button class="pill-btn active" data-food-filter="all" type="button">全部食物</button>
+            <button class="pill-btn" data-food-filter="green" type="button">🟢 绿灯安全推荐</button>
+            <button class="pill-btn" data-food-filter="peg-safe" type="button">⭐ 严格低脂可选</button>
+            <button class="pill-btn" data-food-filter="warn" type="button">🟡 视血象慎食</button>
+            <button class="pill-btn" data-food-filter="red" type="button">🔴 红灯严禁避雷</button>
+          </div>
+        </div>
+        <div id="food-grid" class="grid-3" style="margin-bottom: 18px;"></div>
+
+        <!-- Meal Plans & Symptom Diet Tips -->
+        <div class="grid-main">
+          <div class="card">
+            <div class="card-head">
+              <h2>🍱 直接照抄：一日三餐参考食谱</h2>
+              <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+                <button class="btn btn-primary btn-sm meal-switch active" data-meal="normal" type="button">当前期高蛋白均衡日</button>
+                <button class="btn btn-ghost btn-sm meal-switch" data-meal="peg" type="button">培门冬酶严格低脂日</button>
+              </div>
+            </div>
+            <h3 id="meal-title" style="color: var(--primary); margin-top: 4px;"></h3>
+            <p id="meal-note" class="muted"></p>
+            <div id="meal-slots" class="meal-grid"></div>
+          </div>
+
+          <aside class="stack">
+            <div class="card">
+              <h3>治疗期 5 种不适的饮食妙招</h3>
+              <ul class="clean-list">
+                <li><strong>恶心没胃口：</strong>改“少食多餐”（每日 5–6 顿），食物晾到微温再吃，可含温姜片水或苏打饼干；实在吃不下固体食物时，请营养科开具规范医用全营养粉（ONS）。</li>
+                <li><strong>嘴里发苦/金属味：</strong>改用陶瓷或木筷瓷勺，饭前淡盐水漱口，适量用番茄或清炖萝卜提鲜。</li>
+                <li><strong>口腔溃疡吞咽痛：</strong>吃温凉软烂流食（蛋羹、豆腐脑、土豆泥、营养粉），避免酸辣咸烫和坚硬带刺食物。</li>
+                <li><strong>激素期血糖/水肿：</strong>地塞米松期间主食适当搭配杂粮软饭，控甜食甜饮，少盐多钾（熟菠菜、香蕉）。</li>
+                <li><strong>腹泻 vs 便秘：</strong>腹泻时吃白粥、蒸苹果并告知医生排查感染或 PD-1 肠炎；便秘时多喝温水、吃煮熟蔬菜并请医生开温和软便药。</li>
+              </ul>
+            </div>
+
+            <div class="card card-safe">
+              <h3>粒缺期食品安全“五句口诀”</h3>
+              <ol class="clean-list">
+                <li><strong>现做现吃</strong>：绝不吃隔夜菜和室温放超 2 小时的食物。</li>
+                <li><strong>中心熟透</strong>：肉、鱼、蛋、菜全部彻底加热煮熟。</li>
+                <li><strong>生熟分开</strong>：切生肉与切水果/熟食的菜板刀具彻底分开。</li>
+                <li><strong>水果削皮</strong>：选新鲜厚皮水果，流水洗净后现削皮现吃。</li>
+                <li><strong>净水直饮</strong>：只喝烧开的凉白开或正规密封瓶装水。</li>
+              </ol>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 4: REST & EXERCISE ==================== -->
+      <section id="panel-exercise" class="panel hidden">
+        <div class="section-intro">
+          <h2>🌿 科学休息与安全运动：保存体力，为下一阶段积蓄底气</h2>
+          <p>核心原则是：<strong>看血象与步态分级活动、听身体信号随时停</strong>，既防卧床血栓，又保护体力迎接后续巩固或移植。</p>
+        </div>
+
+        <div class="card" style="margin-bottom: 16px;">
+          <div class="card-head">
+            <h2>📊 血小板、血红蛋白与神经状态分级运动指南</h2>
+            <span class="chip chip-primary">按今日状态对号入座</span>
+          </div>
+          <div id="exercise-tiers" class="grid-2" style="margin-top: 10px;"></div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h2>😴 理解“癌因性疲乏”与高质量睡眠</h2>
+            <p>经历多疗程化疗与免疫治疗后，哪怕一整天卧床也会觉得很累，这叫<strong>癌因性疲乏</strong>，与贫血、免疫激活、细胞修复耗能有关，完全不是“意志力薄弱”。</p>
+            <ul class="clean-list">
+              <li><strong>顺应能量曲线：</strong>把洗澡、走廊散步、沟通病情安排在一天里精神最好的时段。</li>
+              <li><strong>白天小憩有讲究：</strong>困了放心睡，单次午睡尽量控制在 <strong>20–30 分钟</strong>，保护夜间深睡眠。</li>
+              <li><strong>睡前心理降噪：</strong>晚上 9 点后少刷让人紧张的病情帖子，改读「科学哲学悦读」里的一则趣味小故事，或做 3 轮 4-7-8 呼吸练习；连续失眠时大胆请医生开安全助眠药。</li>
+              <li><strong>防跌倒细节：</strong>尤其在用奈拉滨期间，夜间起夜一定先开小夜灯、坐床边 30 秒确认不晕再起身，穿防滑包跟鞋。</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2>💪 病房 / 居家 4 个零风险康复微动作</h2>
+            <ul class="clean-list">
+              <li><strong>① 床上踝泵运动（全阶段适用，极推荐）：</strong>平躺或半卧，双脚脚尖缓缓用力向上勾起停 3 秒，再向下绷直停 3 秒，接着轻绕脚踝。每次 10–15 次，每天 3–4 组，有效预防卧床下肢血栓。</li>
+              <li><strong>② 缩唇腹式呼吸：</strong>鼻子慢吸 4 秒让肚子微微鼓起，嘴唇微撅慢呼 6–8 秒。既能提升肺活量、防肺部感染，又能缓解焦虑。</li>
+              <li><strong>③ PICC 置管侧温柔握球操：</strong>手持软弹力球，用力握拳 5 秒后缓慢松开，每组 15–20 次，每天 2–3 组，预防导管相关血栓（置管侧严禁提重物 &gt; 2.5 kg 或剧烈甩臂）。</li>
+              <li><strong>④ 坐姿肩颈舒展（PLT ≥ 20 无头晕时）：</strong>坐稳椅背，双肩缓缓耸起停 2 秒再彻底沉肩放松，释放久坐输液后的肌肉酸胀。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 5: DRUGS MECHANISM ==================== -->
+      <section id="panel-drugs" class="panel hidden">
+        <div class="section-intro">
+          <h2>💊 化疗、靶向与免疫药物原理库（共 16 种 · 含姐夫当前与既往方案）</h2>
+          <p>把每一袋药的原理、协同逻辑和居家注意事项讲成大白话，看懂了，心里就有底。</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-row" style="justify-content: space-between;">
+            <div id="drug-filter-pills" class="filter-pills">
+              <button class="pill-btn active" data-drug-cat="all" type="button">全部药物 (16)</button>
+              <button class="pill-btn" data-drug-cat="current" type="button">★ 当前北大人民方案 (3)</button>
+              <button class="pill-btn" data-drug-cat="chemo" type="button">经典化疗与 Hyper-CVAD</button>
+              <button class="pill-btn" data-drug-cat="targeted" type="button">浙大 HHT / 靶向表观</button>
+              <button class="pill-btn" data-drug-cat="immune" type="button">免疫 / CAR-T / 移植</button>
+              <button class="pill-btn" data-drug-cat="cns" type="button">中枢神经防护</button>
+            </div>
+            <input id="drug-search" class="input" type="search" style="max-width: 280px;" placeholder="搜索药名（如：奈拉滨、PD-1、维奈克拉）" />
+          </div>
+        </div>
+
+        <div id="drug-grid" class="grid-2"></div>
+      </section>
+
+      <!-- ==================== TAB 6: RESEARCH & CLINICAL TRIALS ==================== -->
+      <section id="panel-research" class="panel hidden">
+        <div class="section-intro">
+          <h2>🔬 ETP-ALL 前沿科研与临床试验追踪（每日早 07:05 自动更新）</h2>
+          <p>通过 GitHub Actions 每天北京时间早上 07:05 自动连接 PubMed 与 ClinicalTrials.gov 官方数据库，同步全球与中国最新 ETP-ALL/T-ALL 论文及招募中临床试验。</p>
+        </div>
+
+        <!-- Daily Auto-Update Live Banner -->
+        <div class="live-strip">
+          <div class="live-status-row">
+            <span class="chip chip-safe" id="live-badge">⏰ 每日早 07:05 自动同步</span>
+            <span id="live-updated-at">最近同步：加载中…</span>
+            <span id="live-counts" class="mono muted"></span>
+          </div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <button class="btn btn-primary btn-sm research-mode-btn active" data-rmode="live" type="button">📡 每日自动追踪（PubMed + 全球/中国试验）</button>
+            <button class="btn btn-ghost btn-sm research-mode-btn" data-rmode="curated" type="button">📚 2024–2026 权威深度专题解读</button>
+          </div>
+        </div>
+
+        <!-- Mode A: Daily Auto-Updated Live Feed -->
+        <div id="research-live-view">
+          <div class="filter-bar">
+            <div class="filter-row" style="justify-content: space-between;">
+              <div id="live-sub-pills" class="filter-pills">
+                <button class="pill-btn active" data-live-sub="trials" type="button">🧪 实时临床试验（中国中心置顶）</button>
+                <button class="pill-btn" data-live-sub="papers" type="button">📄 PubMed 最新科研论文</button>
+                <button class="pill-btn" data-live-sub="china-only" type="button">🇨🇳 仅看中国参与试验</button>
+              </div>
+              <input id="live-search" class="input" type="search" style="max-width: 280px;" placeholder="检索关键词（如：CD7、PD-1、维奈克拉）" />
+            </div>
+          </div>
+          <div id="live-feed-grid" class="grid-2" style="margin-bottom: 18px;"></div>
+        </div>
+
+        <!-- Mode B: Curated Deep-Dive Milestones -->
+        <div id="research-curated-view" class="hidden">
+          <div class="filter-bar">
+            <div id="research-filter-pills" class="filter-pills">
+              <button class="pill-btn active" data-track="all" type="button">全部核心赛道</button>
+              <button class="pill-btn" data-track="immune" type="button">PD-1 / 单抗免疫</button>
+              <button class="pill-btn" data-track="nucleoside" type="button">奈拉滨与核苷类</button>
+              <button class="pill-btn" data-track="cart" type="button">CD7 / CD5 CAR-T</button>
+              <button class="pill-btn" data-track="bcl2" type="button">BCL-2 与浙大方案</button>
+              <button class="pill-btn" data-track="transplant" type="button">北京方案与 MRD 策略</button>
+            </div>
+          </div>
+          <div id="research-grid" class="grid-2" style="margin-bottom: 18px;"></div>
+        </div>
+
+        <!-- Practical Clinical Trial Guide for Families -->
+        <div class="grid-2">
+          <div class="card card-info">
+            <h2>🧭 家属实用指引：如何理性查询和评估临床试验？</h2>
+            <p>姐夫目前所在的<strong>北京大学人民医院</strong>本身就是全国最重要的血液病临床试验与移植研究中心之一。平时刷到新试验时，只需把 NCT 编号记下来，查房时请主管教授评估是否适合当下或下一阶段备选即可。</p>
+            <ul class="clean-list">
+              <li><strong>官方权威查询平台：</strong>
+                <br />• 国家药监局药物临床试验登记平台：<a href="http://www.chinadrugtrials.org.cn/" target="_blank" rel="noopener">chinadrugtrials.org.cn</a>
+                <br />• 中国临床试验注册中心（ChiCTR）：<a href="https://www.chictr.org.cn/" target="_blank" rel="noopener">chictr.org.cn</a>
+                <br />• 国际临床试验数据库：<a href="https://clinicaltrials.gov/search?cond=Early%20T-Cell%20Precursor%20Acute%20Lymphoblastic%20Leukemia" target="_blank" rel="noopener">ClinicalTrials.gov (ETP-ALL)</a>
+              </li>
+              <li><strong>国内 T-ALL / ETP-ALL 高水平研究中心：</strong>北京大学人民医院、中国医学科学院血液病医院（天津血研所）、苏州大学附属第一医院、浙江大学医学院附属第一医院、上海瑞金医院、北京陆道培医院、华中科技大学协和/同济医院等。</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2>📁 跨院交流或评估新试验，随身备齐的 5 份核心资料</h2>
+            <p class="muted">按时间倒序装入透明夹并拍照留存电子版，专家 5 分钟就能做出最精准判断：</p>
+            <ol class="clean-list">
+              <li><strong>初诊及近期骨髓形态学 + 流式免疫分型报告</strong>（明确 CD7、CD5、CD38、CD33 等表面靶点表达是否变化）。</li>
+              <li><strong>遗传学与分子报告</strong>（染色体核型、FISH、融合基因筛查及<strong>二代测序 NGS 基因突变报告</strong>）。</li>
+              <li><strong>完整既往治疗清单</strong>（4 程 Hyper-CVAD、浙大 ETP 方案、当前北大人民奈拉滨 + 克拉屈滨 + PD-1 的精确起止日期与剂量）。</li>
+              <li><strong>每次骨穿评估与 MRD（微小残留病）动态变化表</strong>。</li>
+              <li><strong>重要脏器功能与 HLA 配型记录</strong>（心超射血分数、肺部 CT、肝肾功能、亲缘半相合/骨髓库配型进展）。</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 7: SCIENCE & PHILOSOPHY READING GARDEN ==================== -->
+      <section id="panel-reading" class="panel hidden">
+        <div class="section-intro">
+          <h2>✨ 科学史与哲学史 · 悦读花园</h2>
+          <p>治疗间隙不想看沉重的医疗名词？来这里读两分钟妙趣横生、豁达明亮的科学史与哲学史小故事，给大脑松松绑、换换好心情。</p>
+        </div>
+
+        <!-- Featured Daily Reading -->
+        <article id="reading-featured-card" class="reading-featured"></article>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <div class="filter-row" style="justify-content: space-between;">
+            <div id="reading-filter-pills" class="filter-pills">
+              <button class="pill-btn active" data-read-cat="all" type="button">全部悦读 (14)</button>
+              <button class="pill-btn" data-read-cat="science" type="button">🔭 科学史趣闻 (7)</button>
+              <button class="pill-btn" data-read-cat="east" type="button">🌿 东方豁达哲学 (3)</button>
+              <button class="pill-btn" data-read-cat="west" type="button">🏛️ 西方治愈哲学 (4)</button>
+            </div>
+            <button id="random-reading-btn" class="btn btn-warm btn-sm" type="button">🎲 随机抽一篇轻松读</button>
+          </div>
+        </div>
+
+        <div id="reading-grid" class="grid-2"></div>
+      </section>
+
+      <!-- ==================== TAB 8: EMOTIONAL SUPPORT & CARE LOG ==================== -->
+      <section id="panel-support" class="panel hidden">
+        <div class="section-intro">
+          <h2>💛 心灵驿站与康复小记：你从不是孤军奋战</h2>
+          <p>写给姐夫的贴心话、针对当前阶段的安心问答，以及一个仅存在本机手机里的血象与问诊记录本。</p>
+        </div>
+
+        <div class="grid-main">
+          <div class="stack">
+            <!-- Heartfelt Letter to Brother-in-law -->
+            <article id="letter-section" class="letter-paper">
+              <h3>致一路勇敢闯关的姐夫：</h3>
+              <p>
+                从确诊到现在，你已经咬着牙稳稳扛过了 4 个疗程的 Hyper-CVAD，又一路去杭州做浙大方案，现在来到北京的北大人民医院继续战斗。光看这一路走过来的行程，换作任何人都会累、会委屈、会在夜深人静时心里打鼓——这些疲惫和情绪都太正常了，你完全不用强撑着说“我没事”。
+              </p>
+              <p>
+                做这个专属网页，是想让你和姐姐无论在病房还是在驻地，心里都能多一份踏实：不懂怎么防感染、不知道奈拉滨和 PD-1 要观察哪些细节、想知道全球和中国每天最新出了什么临床试验，翻开手机一目了然；看医疗信息看累了，就点开「科学哲学悦读」，读一读弗莱明的青霉素意外、费曼的旋转餐盘，或者苏东坡的定风波，让紧绷的神经舒展开来。
+              </p>
+              <p>
+                请你一定要相信两件事：第一，<strong>你现在正站在中国血液病治疗水平最高的地方</strong>，今天的奈拉滨 + 克拉屈滨 + PD-1 是全新机制的精准组合，而身后还有中国领跑全球的 CD7/CD5 CAR-T 和北大人民医院首创的“北京方案”移植托底，我们的好牌还有很多；第二，<strong>你从来不是一个人在扛</strong>，姐姐、我和全家人一直都在你身后稳稳撑着你。
+              </p>
+              <p>
+                这段时间，你唯一的工作就是安心休息、吃得下就多吃两口、不舒服随时告诉医生和我们，把今天这一天平平稳稳过舒服。别把明天的担子提前背到今天肩上——咱们一关一关打，等风浪彻底过去，阳光还长着呢，咱们一家人还要一起吃好多顿热乎乎的团圆饭！
+              </p>
+              <div class="letter-sign">永远站在你身后的家人 · 陪你一起等晴光</div>
+            </article>
+
+            <!-- FAQ Accordion -->
+            <div class="card">
+              <div class="card-head">
+                <h2>❓ 现阶段最常关心的 5 个核心问题</h2>
+                <span class="chip chip-primary">安心解惑</span>
+              </div>
+              <div id="faq-list"></div>
+            </div>
+
+            <!-- Caregiver Note -->
+            <div class="card card-safe">
+              <h3>🤝 也写给辛苦奔波陪护的姐姐与家人</h3>
+              <ul class="clean-list">
+                <li><strong>照顾者先别把自己耗空：</strong>从杭州一路奔波到北京真的非常辛苦，尽量在亲友间合理分工，照顾者每天也要留出喘口气、吃顿热饭、睡个整觉的时间。</li>
+                <li><strong>看懂“药物与奔波疲惫”：</strong>长期治疗与激素/免疫治疗都可能让人突然情绪低落或急躁，那是身体太累了，多给彼此一点耐心和拥抱。</li>
+                <li><strong>把问题攒进右侧备忘本：</strong>平时想到的问题随时记下来，查房见到教授时照着手机一条条问，既高效又踏实。</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Local Care & Question Log -->
+          <aside class="stack">
+            <div class="card">
+              <div class="card-head">
+                <h2>📝 血象 / 体温 / 问诊备忘本</h2>
+                <span class="chip chip-info">仅存本机 · 保护隐私</span>
+              </div>
+              <p class="muted">记录每次化验、奈拉滨/PD-1 体感观察或查房想问教授的问题，支持一键复制发给家人或医生。</p>
+              <form id="log-form" class="stack" style="margin-top: 12px; gap: 10px;">
+                <div class="grid-2" style="gap: 8px;">
+                  <div class="field">
+                    <label for="log-date">日期</label>
+                    <input id="log-date" class="input" type="date" />
+                  </div>
+                  <div class="field">
+                    <label for="log-temp">体温 (℃)</label>
+                    <input id="log-temp" class="input" type="text" placeholder="如 36.6" />
+                  </div>
+                </div>
+                <div class="grid-3" style="gap: 8px;">
+                  <div class="field">
+                    <label for="log-wbc">白细胞 WBC</label>
+                    <input id="log-wbc" class="input" type="text" placeholder="×10⁹/L" />
+                  </div>
+                  <div class="field">
+                    <label for="log-anc">中性粒 ANC</label>
+                    <input id="log-anc" class="input" type="text" placeholder="×10⁹/L" />
+                  </div>
+                  <div class="field">
+                    <label for="log-plt">血小板 PLT</label>
+                    <input id="log-plt" class="input" type="text" placeholder="×10⁹/L" />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="log-note">今日状态 / 神经与免疫体感 / 想问教授的问题</label>
+                  <textarea id="log-note" class="textarea" rows="3" placeholder="例如：今天体温正常，无干咳腹泻，手指略麻无加重；查房想问下教授本次疗程后什么时候复查骨穿 MRD？"></textarea>
+                </div>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                  <button class="btn btn-primary" type="submit">保存这条记录</button>
+                  <button id="copy-logs-btn" class="btn btn-ghost" type="button">一键复制全部记录</button>
+                </div>
+              </form>
+
+              <div class="divider"></div>
+              <div id="log-list" class="log-list"></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="disclaimer">
+      <strong>医学科普与安全声明：</strong>本手册依据《中国成人急性淋巴细胞白血病诊断与治疗指南（2024年版）》、《中国成人早期前体T细胞急性淋巴细胞白血病诊断与治疗专家共识》、CSCO/NCCN 诊疗共识及每日自动同步的 PubMed / ClinicalTrials.gov 公开学术与临床注册信息整理，仅供患者及家属科普学习与日常护理参考，<strong>不能替代北京大学人民医院主管血液科医师的个体化临床诊断与治疗决策</strong>。任何用药调整、不良反应处置及移植/临床试验决策，请务必第一时间遵从主治医师医嘱。
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+window.ETP_DAILY_FALLBACK = {
+  "updatedAtBeijing": "2026-12-09 01:57",
+  "scheduleNote": "每天北京时间 07:05 自动同步 PubMed 与 ClinicalTrials.gov",
+  "sourceStatus": "live",
+  "papers": [
+    {
+      "pmid": "43091774",
+      "title": "Targeting DNA Ligase III Addiction in T-Cell Acute Lymphoblastic Leukemia by the Natural Flavonoid Rhamnetin.",
+      "journal": "Int J Mol Sci",
+      "pubDate": "2026-Nov-12",
+      "authors": "Signorelli S, Juli G, Ascrizzi S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43091774/",
+      "topics": [
+        {
+          "key": "nucleoside",
+          "label": "奈拉滨与核苷类"
+        }
+      ],
+      "cnSummary": "涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化。点击原文可查看完整英文摘要与入组数据。",
+      "abstractSnippet": "T-cell acute lymphoblastic leukemia (T-ALL) is an aggressive malignancy with dismal outcomes in relapsed/refractory settings, where nelarabine remains the sole approved agent with limited frontline efficacy. Genomic instability in T-ALL is sustained by a rewired DNA repair network, yet the functional reliance on DNA Li…"
+    },
+    {
+      "pmid": "43086400",
+      "title": "Advancing chemogenomic strategies for functional precision medicine in relapsed-refractory T-ALL and ETP-ALL: the GIMEMA ALL2720 trial.",
+      "journal": "NPJ Precis Oncol",
+      "pubDate": "2026-Aug-12",
+      "authors": "Pagliaro L, Rosati R, Giaimo M et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086400/",
+      "topics": [
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型；关注异基因造血干细胞移植时机与长期无病生存获益。点击原文可查看完整英文摘要与入组数据。",
+      "abstractSnippet": "Despite the vast amount of cancer genomic data, linking mutations to drug efficacy remains challenging. National efforts integrating ex vivo drug response profiling (DRP) with clinical genomics are rare. To address this gap, we designed the GIMEMA ALL2720 trial (NCT04582487), a multicenter study evaluating a chemogenom…"
+    },
+    {
+      "pmid": "43042690",
+      "title": "A rapidly internalizing, tetravalent antibody-drug conjugate leads to high selectivity in T-ALL cell lines due to surface antigen depletion.",
+      "journal": "MAbs",
+      "pubDate": "2026-Dec",
+      "authors": "Abdellatif M, Rauschmayer M, Willier S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43042690/",
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "围绕「CD7 / CD5 CAR-T」方向报告最新临床或分子机制进展。点击原文可查看完整英文摘要与入组数据。",
+      "abstractSnippet": "A key concern with the use of antibody-drug conjugates (ADCs) is the presence of tumor-associated antigens (TAAs) on non-diseased tissue. While ADCs leverage the upregulation of TAAs on diseased cells to create the therapeutic window, basal expression on healthy cells underlies on-target, off-tumor side effects. Engine…"
+    },
+    {
+      "pmid": "43036295",
+      "title": "Early T-Cell Precursor Acute Lymphoblastic Leukemia Harboring a CEBPA Mutation in an Adult Patient.",
+      "journal": "Turk J Haematol",
+      "pubDate": "2026-Nov-16",
+      "authors": "Liu B, Li T, Long F et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43036295/",
+      "topics": [
+        {
+          "key": "general",
+          "label": "ETP-ALL 前沿研究"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击原文可查看完整英文摘要与入组数据。",
+      "abstractSnippet": ""
+    },
+    {
+      "pmid": "42974506",
+      "title": "Distinct cellular dynamics following CD19 and CD7 CAR-T therapies revealed by high-dimensional CyTOF analysis and impact on clinical outcomes.",
+      "journal": "J Transl Int Med",
+      "pubDate": "2026-Oct",
+      "authors": "Zhou Z, Ding Y, Liu Z et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42974506/",
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击原文可查看完整英文摘要与入组数据。",
+      "abstractSnippet": "CD7 and CD19 chimeric antigen receptor T-cell (CAR-T) therapies induce high remission in T-cell acute lymphoblastic leukemia; however, clinical outcomes of CD7 CAR-T therapy are less favorable compared with those of CD19 CAR-T therapy due to profound immune dysfunction, elevated infection, and non-relapse mortality (NR…"
+    },
+    {
+      "pmid": "42960313",
+      "title": "Chronic Myeloid Leukemia Progressing to Early T-Cell Precursor Lymphoblastic Blast Phase Following Treatment Default: An Integrated Morphologic, Immunophenotypic, Cytogenetic, and Molecular Case Report.",
+      "journal": "Cureus",
+      "pubDate": "2026-Sep",
+      "authors": "Cherukuru S, Prakashrao S, J S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42960313/",
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        },
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击原文可查看完整英文摘要与入组数据。",
+      "abstractSnippet": "Chronic myeloid leukemia (CML) is a BCR::ABL1-positive myeloid neoplasm characterized by the Philadelphia chromosome resulting from t(9;22)(q34;q11.2). Although tyrosine kinase inhibitors (TKIs) have substantially improved outcomes in chronic-phase CML, progression to blast phase remains an important feature of advance…"
+    },
+    {
+      "pmid": "42942121",
+      "title": "Copy-Number Alterations and Copy-Neutral Loss of Heterozygosity in Adult T-ALL: A Descriptive Study in Relation to Day +70 MRD.",
+      "journal": "Int J Mol Sci",
+      "pubDate": "2026-Oct-21",
+      "authors": "Risinskaya N, Starchenko S, Abdulpatakhov A et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42942121/",
+      "topics": [
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "围绕「移植与 MRD 管理」方向报告最新临床或分子机制进展。点击原文可查看完整英文摘要与入组数据。",
+      "abstractSnippet": "Chromosomal microarray analysis (CMA) detects copy-number alterations and copy-neutral loss of heterozygosity (cnLOH), but the CMA landscape of adult T-ALL has been described in few cohorts. Day +70 measurable residual disease (MRD) is a surrogate marker of early treatment response, available only after induction. Thir…"
+    },
+    {
+      "pmid": "42908440",
+      "title": "In vivo efficacy of the novel anti-microtubule inhibitor E7130 in preclinical models of early T-cell precursor acute lymphoblastic leukemia.",
+      "journal": "Haematologica",
+      "pubDate": "2026-Oct-22",
+      "authors": "Smith CM, Cofini D, Toscan CE et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42908440/",
+      "topics": [
+        {
+          "key": "general",
+          "label": "ETP-ALL 前沿研究"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击原文可查看完整英文摘要与入组数据。",
+      "abstractSnippet": "Not available."
+    },
+    {
+      "pmid": "42862428",
+      "title": "Understanding and clinical approach to early T-cell precursor acute lymphoblastic leukemia.",
+      "journal": "Blood Res",
+      "pubDate": "2026-Oct-12",
+      "authors": "Ju HY",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42862428/",
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        },
+        {
+          "key": "immune",
+          "label": "PD-1 / 单抗免疫"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型；涉及 BCL-2 抑制剂维奈克拉精准联合策略；评估 CD38 单抗达雷妥尤单抗联合化疗的增效价值。点击原文可查看完整英文摘要与入组数据。",
+      "abstractSnippet": "Early T-cell precursor acute lymphoblastic leukemia (ETP-ALL) is a distinct biological subtype of T-cell acute lymphoblastic leukemia (T-ALL) that was first described in 2009 based on a gene expression profile resembling that of early T-cell precursors in the thymus. ETP-ALL is characterized by an immature immunophenot…"
+    },
+    {
+      "pmid": "42845580",
+      "title": "Off-Target MAP2K7 Inhibition Drives the Antileukemic Activity of the PD-1/PD-L1 inhibitor ACS-69 in Pediatric T-ALL.",
+      "journal": "Res Sq",
+      "pubDate": "2026-Aug-14",
+      "authors": "Malmberg EJ, Bridges CS, Shai S et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42845580/",
+      "topics": [
+        {
+          "key": "immune",
+          "label": "PD-1 / 单抗免疫"
+        }
+      ],
+      "cnSummary": "探索 PD-1/PD-L1 免疫检查点抑制剂联合增效与安全性管理。点击原文可查看完整英文摘要与入组数据。",
+      "abstractSnippet": "T-cell acute lymphoblastic leukemia (T-ALL) remains a high-risk pediatric malignancy characterized by aggressive disease behavior and poor outcomes after relapse, underscoring the need for novel targeted therapies. Our group reported that aberrant activation of the MAP2K7-JNK signaling axis is implicated in T-ALL patho…"
+    }
+  ],
+  "trials": [
+    {
+      "nctId": "NCT06874946",
+      "title": "Nanobody-Based Anti-CD5 CAR-T for Relapsed/Refractory T-ALL/NHL",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE1 / PHASE2",
+      "lastUpdate": "2026-05-07",
+      "sponsor": "Peking University People's Hospital",
+      "interventions": [
+        "CD5-targeted CAR-T cells"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Beijing"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "围绕「CD7 / CD5 CAR-T」方向报告最新临床或分子机制进展。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT06874946"
+    },
+    {
+      "nctId": "NCT07159620",
+      "title": "Venetoclax Combined With Azacitidine, Chidamide, Vindesine, and Dexamethasone in Newly Diagnosed ETP-ALL Like Patients",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE2",
+      "lastUpdate": "2026-10-16",
+      "sponsor": "The First Affiliated Hospital of Soochow University",
+      "interventions": [
+        "VEN (Venetoclax)",
+        "Azacitidine (AZA)",
+        "Chidamide",
+        "vindesine"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Suzhou"
+      ],
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型；涉及 BCL-2 抑制剂维奈克拉精准联合策略。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT07159620"
+    },
+    {
+      "nctId": "NCT06420076",
+      "title": "Sequential CAR-T Cells Therapy for CD5/CD7 Positive T-cell Acute Lymphoblastic Leukemia and Lymphoblastic Lymphoma Using CD5/CD7-Specific CAR-T Cells",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE1 / PHASE2",
+      "lastUpdate": "2026-12-02",
+      "sponsor": "Essen Biotech",
+      "interventions": [
+        "CD5/CD7 CAR-T"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Beijing"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT06420076"
+    },
+    {
+      "nctId": "NCT07541755",
+      "title": "PD-1 Inhibitors +Venetoclax+CAG Regimens in R/R T-ALL",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "statusCn": "进行中(已停招)",
+      "phase": "PHASE3",
+      "lastUpdate": "2026-04-21",
+      "sponsor": "Fujian Medical University Union Hospital",
+      "interventions": [
+        "PD-1 Inhibitors"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Fuzhou"
+      ],
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "immune",
+          "label": "PD-1 / 单抗免疫"
+        }
+      ],
+      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略；探索 PD-1/PD-L1 免疫检查点抑制剂联合增效与安全性管理。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT07541755"
+    },
+    {
+      "nctId": "NCT07623681",
+      "title": "Single-arm, Open-label, Dose-escalating Phase I Clinical Study of PA3-17 Injection in Children and Adolescents With Relapsed/Refractory T-lymphoblastic Leukemia/Lymphoma",
+      "status": "NOT_YET_RECRUITING",
+      "statusCn": "即将招募",
+      "phase": "PHASE1",
+      "lastUpdate": "2026-06-03",
+      "sponsor": "PersonGen BioTherapeutics (Suzhou) Co., Ltd.",
+      "interventions": [
+        "T cell injection targeting CD7 chimeric antigen receptor"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Hefei"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT07623681"
+    },
+    {
+      "nctId": "NCT05995028",
+      "title": "Universal 4SCAR7U Targeting CD7-positive Malignancies",
+      "status": "NOT_YET_RECRUITING",
+      "statusCn": "即将招募",
+      "phase": "PHASE1",
+      "lastUpdate": "2026-11-02",
+      "sponsor": "Shenzhen Geno-Immune Medical Institute",
+      "interventions": [
+        "Universal CD7-specific CAR gene-engineered T cells"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Shenzhen"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT05995028"
+    },
+    {
+      "nctId": "NCT04033302",
+      "title": "Multi-CAR T Cell Therapy Targeting CD7-positive Malignancies",
+      "status": "NOT_YET_RECRUITING",
+      "statusCn": "即将招募",
+      "phase": "PHASE1 / PHASE2",
+      "lastUpdate": "2026-11-02",
+      "sponsor": "Shenzhen Geno-Immune Medical Institute",
+      "interventions": [
+        "CD7-specific CAR gene-engineered T cells"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Shenzhen"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT04033302"
+    },
+    {
+      "nctId": "NCT07220993",
+      "title": "Novel Unedited Allo Cell Therapy For High Risk T-Cell Malignancies Using CD7-Specific Car T Cells",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE1",
+      "lastUpdate": "2026-05-18",
+      "sponsor": "Baylor College of Medicine",
+      "interventions": [
+        "CD7.CAR/28zeta T Cells"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "hasChina": false,
+      "chinaCities": [],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植；关注异基因造血干细胞移植时机与长期无病生存获益。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT07220993"
+    },
+    {
+      "nctId": "NCT04972942",
+      "title": "Targeted Immunotherapy After Myeloablative TBI-Based Conditioning & AlloHCT in CAYA With High Risk T-Cell ALL & Lymphoma",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE1",
+      "lastUpdate": "2026-09-11",
+      "sponsor": "New York Medical College",
+      "interventions": [
+        "Daratumumab"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "hasChina": false,
+      "chinaCities": [],
+      "topics": [
+        {
+          "key": "immune",
+          "label": "PD-1 / 单抗免疫"
+        }
+      ],
+      "cnSummary": "评估 CD38 单抗达雷妥尤单抗联合化疗的增效价值；关注异基因造血干细胞移植时机与长期无病生存获益。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT04972942"
+    },
+    {
+      "nctId": "NCT06561074",
+      "title": "A Phase 2 Study to Evaluate Efficacy of Calaspargase Pegol-mknl and Decitabine Combined With Venetoclax in Pediatric, Adolescent, and Young Adult Patients With Relapsed/Refractory T-cell Acute Lymphoblastic Leukemia (T-ALL) and T- Cell Lymphoblastic Lymphoma (T-LLy)",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE2",
+      "lastUpdate": "2026-09-18",
+      "sponsor": "M.D. Anderson Cancer Center",
+      "interventions": [
+        "Decitabine",
+        "Venetoclax",
+        "Calaspargase pegol-mknl"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "hasChina": false,
+      "chinaCities": [],
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        }
+      ],
+      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT06561074"
+    },
+    {
+      "nctId": "NCT00501826",
+      "title": "Combination Chemotherapy and Nelarabine in Treating Patients With T-cell Acute Lymphoblastic Leukemia or Lymphoblastic Lymphoma",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE2",
+      "lastUpdate": "2026-10-08",
+      "sponsor": "M.D. Anderson Cancer Center",
+      "interventions": [
+        "Cyclophosphamide",
+        "Cytarabine",
+        "Dexamethasone",
+        "Doxorubicin Hydrochloride"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "hasChina": false,
+      "chinaCities": [],
+      "topics": [
+        {
+          "key": "nucleoside",
+          "label": "奈拉滨与核苷类"
+        }
+      ],
+      "cnSummary": "涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT00501826"
+    },
+    {
+      "nctId": "NCT07356245",
+      "title": "Ruxolitinib Maintenance Post-Hematopoietic Stem Cell Transplant T-Cell Lymphoma",
+      "status": "RECRUITING",
+      "statusCn": "正在招募",
+      "phase": "PHASE2",
+      "lastUpdate": "2026-10-27",
+      "sponsor": "Ohio State University Comprehensive Cancer Center",
+      "interventions": [
+        "Ruxolitinib",
+        "Positron emission tomography-computed tomography",
+        "Bone Marrow Biopsy",
+        "Biopsy Procedure"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "hasChina": false,
+      "chinaCities": [],
+      "topics": [
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        },
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "关注异基因造血干细胞移植时机与长期无病生存获益。点击原文可查看完整英文摘要与入组数据。",
+      "url": "https://clinicaltrials.gov/study/NCT07356245"
+    }
+  ]
+};
+  </script>
+  <script>
+window.ETP_DATA = {
+  updatedAt: "2026年12月",
+  encouragements: [
+    {
+      quote: "你已经稳稳扛过了 4 个疗程的 Hyper-CVAD 和浙大方案，现在来到了全国最顶尖的北大人民医院血液科。每一步都没有白走，每一关都在帮我们更接近终点。",
+      note: "给姐夫 · 换阵地、用新组合，正是顶级专家为你量身定制的破局节奏。"
+    },
+    {
+      quote: "化疗与免疫联合不是在消耗你，而是在帮身体一点点清场、唤醒自己的免疫卫士。你只需安心休息、好好吃饭，剩下的交给专家和家人。",
+      note: "每一个按时完成的疗程，都是在往康复稳稳迈进。"
+    },
+    {
+      quote: "今天哪怕只多喝了两口温水、好好漱了口、读了一则好玩的小故事、安稳睡了一觉，就已经是很了不起的胜利了。",
+      note: "康复是一场马拉松，不拼今天跑多快，只求每天稳稳走。"
+    },
+    {
+      quote: "血象低下去的那几天是最考验耐心的低谷，但请你记住：骨髓就像春天的土地，度过短暂的霜冻期，健康的新细胞一定会重新长出来。",
+      note: "粒细胞跌到谷底时，恰恰也是反弹开始倒计时的时候。"
+    },
+    {
+      quote: "现在的血液病医学比十年前进步了太多——奈拉滨、维奈克拉、PD-1 免疫联合、CD5/CD7 CAR-T、还有北大人民医院全球领先的半相合移植“北京方案”，我们手里的底牌越来越多。",
+      note: "科学站在你这边，全家人也站在你这边。"
+    },
+    {
+      quote: "难受、没胃口、睡不着、心里发闷，这些都很正常，不需要强装坚强。想吐槽就说出来，想休息就闭上眼，家人永远是你的后盾。",
+      note: "允许自己有脆弱的时刻，照顾好心情本身就是最好的良药。"
+    },
+    {
+      quote: "不要去上网乱搜冰冷的旧统计数字，那些大多是十几年前没有新药时的旧数据。你是一个活生生的人，不是百分比里的一个符号。",
+      note: "把专业判断交给主治教授，把注意力留给今天的汤、好书和阳光。"
+    },
+    {
+      quote: "塞涅卡曾说：“我们受苦于想象的，往往比受苦于现实的多得多。”今天的事今天过，明天的路明天走，把心放轻一点。",
+      note: "去「科学哲学悦读」翻一则有趣的小故事，给大脑放个短假吧。"
+    },
+    {
+      quote: "一次骨髓穿刺、一次腰穿、一袋化疗药，你都在稳稳扛过来。你比自己想象中更有韧性，等这一关闯过去，我们一起去晒太阳、吃顿热乎乎的好饭。",
+      note: "家人的爱和陪伴，每天都在给你悄悄充电。"
+    },
+    {
+      quote: "窗外的树每年都要经历落叶，才会在来年长出更茂盛的新芽。现在的休整和治疗，正是为了把未来的健康稳稳接回来。",
+      note: "愿今天身体轻一点，胃口好一点，夜晚睡得沉一点。"
+    }
+  ],
+
+  smallWins: [
+    "今天按时完成了口腔漱口",
+    "今天吃下了温热易消化的食物",
+    "今天喝够了温开水",
+    "今天读了一则科学/哲学小故事",
+    "今天监测了体温和体感",
+    "今天允许自己安心睡了一觉"
+  ],
+
+  dailyChecklist: [
+    {
+      id: "wash-hands",
+      title: "严格七步洗手法（流动水 + 洗手液 ≥ 20 秒）",
+      sub: "饭前、便后、摸完手机/门把手、接触探视者后必洗；随身备免洗消毒凝胶。"
+    },
+    {
+      id: "oral-care",
+      title: "餐后 30 分钟内及睡前漱口（生理盐水 / 医嘱碳酸氢钠液）",
+      sub: "使用超软毛牙刷轻刷；若血小板 < 20 或牙龈渗血，改用无菌海绵棒与漱口液。"
+    },
+    {
+      id: "perianal-care",
+      title: "每次排便后温水清洗肛周，保持干燥洁净",
+      sub: "严防便秘与用力排便；如有轻微不适，按医嘱温水坐浴，严禁测肛温或自行塞栓剂。"
+    },
+    {
+      id: "temp-check",
+      title: "定时测量体温并记录（早晚各 1 次；粒缺期每 4–6 小时）",
+      sub: "记住红线：单次 ≥ 38.3℃ 或持续 ≥ 38.0℃ 达 1 小时，立刻联系主管医生/急诊，切勿私自先吃退烧药！"
+    },
+    {
+      id: "neuro-pd1-check",
+      title: "每日 30 秒体感自查（奈拉滨神经信号 + PD-1 免疫信号）",
+      sub: "确认无明显嗜睡/步态不稳/手脚麻木加重，且无新发干咳气短、腹泻次数增多或大片皮疹瘙痒。"
+    },
+    {
+      id: "prophylaxis-meds",
+      title: "按医嘱吃齐防病毒 / 防肺孢子菌 / 防真菌预防用药",
+      sub: "克拉屈滨与强化化疗后淋巴细胞恢复较慢，阿昔洛韦、复方新诺明、抗真菌药务必遵医嘱坚持服用。"
+    },
+    {
+      id: "room-air-catheter",
+      title: "每日开窗通风 2 次 + 观察 PICC / 输液港贴膜干爽完好",
+      sub: "室内不放鲜花盆栽与加湿器积水；确认导管穿刺点无红肿渗液、贴膜无卷边。"
+    }
+  ],
+
+  infectionZones: [
+    {
+      badge: "当前重点",
+      badgeClass: "chip-danger",
+      title: "核苷类（克拉屈滨/奈拉滨）+ PD-1 期特别防护",
+      points: [
+        "<strong>防病毒与机会性感染：</strong>克拉屈滨、奈拉滨等核苷类似物对淋巴细胞清除较深且持续时间长，需特别预防<strong>带状疱疹、巨细胞病毒（CMV）、耶氏肺孢子菌（PCP）与真菌感染</strong>，务必严格按医嘱服用预防药。",
+        "<strong>区分感染与免疫反应：</strong>用过 PD-1 单抗后，如出现<strong>新发干咳、活动后气短、持续腹泻或皮疹</strong>，既要排查感染，也要请医生第一时间评估是否为免疫相关不良反应（irAEs），切勿自行买止咳药或止泻药硬扛。"
+      ]
+    },
+    {
+      badge: "第一防线",
+      badgeClass: "chip-primary",
+      title: "手卫生与呼吸道防护",
+      points: [
+        "<strong>洗手是最省钱也最有效的防感染手段</strong>：陪护家属在准备食物、扶患者起身、清理大小便前后也必须认真洗手。",
+        "<strong>科学戴口罩</strong>：去医院抽血、做检查或外出时，务必佩戴医用外科口罩或 N95 口罩，每 4 小时或潮湿后更换。",
+        "<strong>减少探视</strong>：粒缺期谢绝亲友面对面探视，尤其远离感冒、咳嗽、疱疹、近期接种过活疫苗的儿童或成人，多用视频电话联系。"
+      ]
+    },
+    {
+      badge: "极易忽视",
+      badgeClass: "chip-warn",
+      title: "口腔黏膜护理（防溃疡与鹅口疮）",
+      points: [
+        "化疗会暂时损伤快速更新的口腔黏膜，微小的破损就可能让口腔细菌入血。",
+        "<strong>每日自查</strong>：照镜子看舌苔、颊黏膜是否有发白膜状物（警惕念珠菌/鹅口疮）或红肿破溃，及早告知医生。",
+        "<strong>漱口配方</strong>：早晚及每次进食后用生理盐水漱口；遵医嘱交替使用 2%–5% 碳酸氢钠液或制霉菌素漱口液防真菌感染。"
+      ]
+    },
+    {
+      badge: "生命禁区",
+      badgeClass: "chip-danger",
+      title: "肛周与消化道防护（严防肛周感染）",
+      points: [
+        "粒缺期肛周感染进展极快，是白血病患者最需警惕的感染源之一。",
+        "<strong>三绝对禁止</strong>：绝不测肛温、绝不自行灌肠、绝不自行塞痔疮栓；严防大便干结擦破黏膜。",
+        "<strong>日常护肛</strong>：便后用流动温水轻柔冲洗，用干净软纸轻蘸吸干；若大便偏干，及早请医生开具乳果糖、聚乙二醇等温和软便药。"
+      ]
+    },
+    {
+      badge: "真菌警报",
+      badgeClass: "chip-warn",
+      title: "居家环境与防霉菌细节",
+      points: [
+        "<strong>移走鲜花与绿植</strong>：土壤和花瓶水里富含曲霉菌孢子，粒缺期吸入可能引发严重肺部真菌感染。",
+        "<strong>远离装修、灰尘与宠物排泄物</strong>：不靠近施工扬尘区域；空调滤网定期清洗；不要用积水加湿器；避免接触猫砂、鸟笼。",
+        "<strong>床品与毛巾</strong>：勤换洗枕套、被罩与纯棉内衣，最好阳光暴晒或烘干。"
+      ]
+    },
+    {
+      badge: "导管与药物",
+      badgeClass: "chip-info",
+      title: "PICC / 输液港与药物相互作用",
+      points: [
+        "<strong>防微小伤口</strong>：剃须用电动剃须刀（不用刀片）；剪指甲别剪太深防甲沟炎；皮肤干燥涂无香精保湿霜，切勿抓破皮肤。",
+        "<strong>导管维护</strong>：按护士要求每周定期冲管换膜；洗澡用防水套严密包裹，贴膜进水松脱立刻维护。",
+        "<strong>重要药检提醒</strong>：如方案同时含维奈克拉与唑类抗真菌药（泊沙康唑/伏立康唑），维奈克拉必须由医生精确减量，切勿自行按说明书服用。"
+      ]
+    }
+  ],
+
+  foods: [
+    {
+      name: "清蒸鲈鱼 / 鳕鱼 / 虾仁 / 去皮鸡胸肉",
+      category: "protein",
+      status: "green",
+      statusText: "绿灯推荐",
+      pegSafe: true,
+      detail: "高蛋白、极低脂肪、易消化，能帮骨髓和白细胞快速恢复。务必彻底蒸熟煮透，去刺防扎伤口腔。"
+    },
+    {
+      name: "蒸水蛋 / 鸡蛋白 / 嫩豆腐 / 脱脂或低脂巴氏奶",
+      category: "protein",
+      status: "green",
+      statusText: "绿灯推荐",
+      pegSafe: true,
+      detail: "口腔溃疡或没胃口时的绝佳蛋白来源。注意鸡蛋必须全熟（不吃溏心蛋）；培门冬酶期优先选鸡蛋白、嫩豆腐和脱脂奶。"
+    },
+    {
+      name: "现煮白粥 / 软烂面条 / 蒸山药 / 南瓜 / 土豆泥",
+      category: "staple",
+      status: "green",
+      statusText: "绿灯推荐",
+      pegSafe: true,
+      detail: "温和养胃、提供基础热量，几乎零脂肪负担。若正在使用地塞米松血糖偏高，可适当搭配燕麦、杂粮软饭控制升糖速度。"
+    },
+    {
+      name: "苹果 / 香蕉 / 橙子 / 猕猴桃（厚皮水果削皮吃）",
+      category: "produce",
+      status: "green",
+      statusText: "削皮可吃",
+      pegSafe: true,
+      detail: "粒缺期水果优先选“能削皮、新鲜无磕碰”的，流动水洗净后现削皮现吃；肠胃偏弱时可蒸苹果或煮梨水，更温和安全。"
+    },
+    {
+      name: "焯水煮熟的绿叶菜 / 西兰花 / 胡萝卜 / 冬瓜",
+      category: "produce",
+      status: "green",
+      statusText: "绿灯推荐",
+      pegSafe: true,
+      detail: "补充维生素与膳食纤维，预防长春新碱及止吐药引起的便秘。必须彻底炒熟或煮软，忌生吃蔬菜沙拉。"
+    },
+    {
+      name: "肥肉 / 猪蹄老火汤 / 油炸食品 / 坚果 / 奶油蛋糕",
+      category: "peg",
+      status: "red",
+      statusText: "门冬期严禁",
+      pegSafe: false,
+      detail: "【关键红线】使用培门冬酶 / 左旋门冬酰胺酶期间及停药后 2–4 周内，高脂饮食极易诱发高甘油三酯血症和急性胰腺炎！平时化疗胃肠偏弱时也宜少油清淡。"
+    },
+    {
+      name: "生鱼片 / 醉虾蟹 / 溏心蛋 / 凉拌菜 / 街边卤味",
+      category: "neutropenia",
+      status: "red",
+      statusText: "粒缺期严禁",
+      pegSafe: false,
+      detail: "未经充分高温杀菌的生冷食物和散装卤味极易携带沙门氏菌、李斯特菌等致病菌，在白细胞低下时可能引发严重胃肠炎甚至败血症。"
+    },
+    {
+      name: "隔夜饭菜 / 室温放置超 2 小时的熟食 / 未灭菌乳品",
+      category: "neutropenia",
+      status: "red",
+      statusText: "粒缺期严禁",
+      pegSafe: false,
+      detail: "冰箱并非无菌箱，粒缺期务必做到“每顿现做、吃多少做多少”，开封后的牛奶/营养液若未喝完不要留到下一顿。"
+    },
+    {
+      name: "西柚（葡萄柚）/ 柚子 / 杨桃 / 石榴 / 塞维利亚橙",
+      category: "interaction",
+      status: "red",
+      statusText: "药物冲突禁食",
+      pegSafe: false,
+      detail: "含有呋喃香豆素，强烈抑制肝脏 CYP3A4 代谢酶！若正在服用维奈克拉、伏立康唑、泊沙康唑或免疫抑制剂，食用会导致药物蓄积中毒，必须全程避开。"
+    },
+    {
+      name: "草莓 / 桑葚 / 蓝莓等难彻底清洗的薄皮浆果",
+      category: "neutropenia",
+      status: "warn",
+      statusText: "粒缺期慎食",
+      pegSafe: true,
+      detail: "表皮凹凸易藏细菌和霉菌且无法削皮。在中性粒细胞 < 1.0 期间建议暂避，待血象稳定恢复后再彻底清洗食用，或加热煮成果茶。"
+    },
+    {
+      name: "辛辣烧烤 / 过烫热饮 / 尖锐脆骨与坚硬饼干",
+      category: "produce",
+      status: "warn",
+      statusText: "护黏膜慎食",
+      pegSafe: true,
+      detail: "化疗期口腔和食管黏膜非常娇嫩，过烫（> 60℃）、辛辣、酸涩或坚硬带刺的食物易划伤黏膜，诱发疼痛性溃疡与出血。"
+    },
+    {
+      name: "不明成分中药偏方 / 灵芝孢子粉 / 免疫增强保健品",
+      category: "interaction",
+      status: "red",
+      statusText: "切勿擅服",
+      pegSafe: false,
+      detail: "很多草药和所谓“升白/增强免疫补品”会加重肝肾负担、干扰 PD-1 免疫平衡或血药浓度，甚至存在真菌污染风险。任何辅助品必须先给主治医生过目。"
+    }
+  ],
+
+  mealPlans: {
+    normal: {
+      title: "当前治疗期（奈拉滨/克拉屈滨/PD-1）· 高蛋白温热均衡餐",
+      note: "原则：少食多餐（每日 5–6 餐）、现做现吃、彻底熟透、优质蛋白充足；如用 PD-1 期间出现轻度腹泻，减少牛奶与油腻，多吃温软米粥与蒸苹果。",
+      slots: [
+        { time: "早餐", menu: "热小米粥 1 碗 + 全熟蒸蛋羹 1 份 + 少油清炒嫩菠菜 + 温热巴氏鲜奶半杯（腹泻时换豆浆/米汤）" },
+        { time: "上午加餐", menu: "削皮蒸苹果半个（或新鲜削皮香蕉半根）+ 医用肠内营养粉（如安素/全安素，遵医嘱）" },
+        { time: "午餐", menu: "软米饭 + 清蒸鲈鱼（去刺）+ 番茄炖豆腐 + 清炒西兰花" },
+        { time: "下午加餐", menu: "现煮银耳莲子汤（温热少糖）或 2 块松软蒸山药糕" },
+        { time: "晚餐", menu: "鸡蓉青菜软面条（鸡胸肉切细煮熟）+ 蒜蓉蒸冬瓜" },
+        { time: "睡前小点（按需）", menu: "若夜间饥饿或胃酸，可吃 2 片苏打饼干 + 温白开水，吃完务必漱口" }
+      ]
+    },
+    peg: {
+      title: "培门冬酶期间 · 严格清淡低脂护胰餐（如后续再用门冬酰胺酶时照此执行）",
+      note: "原则：每日脂肪摄入严格控制（烹调几乎不用油，避开肥肉、蛋黄、坚果、油炸、浓汤、全脂奶），持续至停药后 2–4 周并复查血脂正常。",
+      slots: [
+        { time: "早餐", menu: "白米粥 1 碗 + 蒸鸡蛋白（2 个蛋白、去蛋黄）+ 无油水焯嫩油麦菜" },
+        { time: "上午加餐", menu: "削皮苹果 / 梨块（现削）+ 脱脂牛奶 150 ml（或无脂藕粉）" },
+        { time: "午餐", menu: "软米饭 + 清蒸鳕鱼/龙利鱼（仅放姜葱少许盐，不淋热油）+ 水煮虾仁拌嫩豆腐 + 焯水胡萝卜丝" },
+        { time: "下午加餐", menu: "蒸南瓜块 2 块 + 温开水（少量多次饮水）" },
+        { time: "晚餐", menu: "西红柿鸡胸肉片汤面（鸡胸去皮水煮，不放油）+ 清煮冬瓜" },
+        { time: "重要提醒", menu: "若出现持续上腹部胀痛、向后背放射、明显恶心呕吐，立刻告知医生急查血淀粉酶与甘油三酯！" }
+      ]
+    }
+  },
+
+  drugs: [
+    {
+      name: "奈拉滨 ★当前核心",
+      en: "Nelarabine (Arranon)",
+      category: "current",
+      categoryLabel: "当前北大人民方案",
+      role: "目前国际指南针对 T-ALL / ETP-ALL 获批的专属核苷类似物，能高选择性地在 T 淋巴母细胞内富集杀伤。",
+      metaphor: "【通俗原理】专为 T 系白血病细胞打造的“精准制导鱼雷”！进入体内后转化为活性产物 ara-GTP，优先钻进 T 细胞里蓄积并彻底切断其 DNA 复制链。",
+      sideEffects: "神经系统不良反应（嗜睡、头晕、手脚发麻、步态不稳、视物模糊，极少数可致抽搐）、血细胞减少、轻度乏力或肌酸激酶升高。",
+      careTips: "【重中之重】用药期间及停药后 2 周内，一旦出现明显嗜睡叫不醒、手脚麻木突然加重、走路发飘或视力模糊，必须第一时间告诉管床医生！"
+    },
+    {
+      name: "克拉屈滨 ★当前核心",
+      en: "Cladribine (2-CdA)",
+      category: "current",
+      categoryLabel: "当前北大人民方案",
+      role: "强效嘌呤核苷类似物，写入《中国成人 ETP-ALL 诊疗专家共识》挽救/强化策略，对兼具干/髓系特征的异常淋巴细胞杀伤力极强。",
+      metaphor: "【通俗原理】很多化疗药只打“正在分裂”的癌细胞，而克拉屈滨是“全天候巡航特种兵”——不管坏细胞是在疯狂繁殖还是躲起来装睡（静止期），它都能精准破坏其 DNA 并诱导凋亡！",
+      sideEffects: "骨髓抑制、较深且持续时间较长的淋巴细胞减少（CD4/CD8 下降）、感染风险增加（尤其是病毒再激活与机会性感染）。",
+      careTips: "严格遵医嘱坚持服用抗病毒药（如阿昔洛韦）、防耶氏肺孢子菌药（复方新诺明）与抗真菌药；粒缺期严密防感染、勤测体温。"
+    },
+    {
+      name: "PD-1 单克隆抗体 ★当前核心",
+      en: "Anti-PD-1 mAb (信迪利 / 替雷利珠 / 帕博利珠等)",
+      category: "current",
+      categoryLabel: "当前北大人民方案",
+      role: "免疫检查点抑制剂。2026 年多中心Ⅱ期研究证实，PD-1 联合化疗有助于打破肿瘤免疫逃逸、提升复发难治 ALL 的 MRD 清除率。",
+      metaphor: "【通俗原理】癌细胞很狡猾，会在表面举起一块“别打我”的假通行证（PD-L1），踩住免疫 T 细胞的“刹车”（PD-1）。PD-1 单抗就像把脚从刹车上挪开，重新唤醒身体自身的免疫警察去围剿残余白血病细胞！",
+      sideEffects: "免疫相关不良反应（irAEs）：免疫性肺炎（干咳/气短）、免疫性肠炎（腹泻增多/腹痛）、皮疹瘙痒、甲状腺或肝酶波动、罕见免疫性心肌炎。",
+      careTips: "【专属观察】出现新发干咳胸闷、每天稀便明显增多、眼皮/下肢水肿或大片皮疹立刻告知医生（早期用激素很好控制）。另外，北大人民医院是全球移植权威中心，团队对 PD-1 后衔接异基因移植的洗脱期与 GVHD 预防极具经验，放心按教授计划推进。"
+    },
+    {
+      name: "Hyper-CVAD 交替强化方案（已完成 4 疗程）",
+      en: "Hyper-CVAD (A: CTX+VCR+DOX+Dex / B: HD-MTX+HD-Ara-C)",
+      category: "chemo",
+      categoryLabel: "既往完成方案",
+      role: "MD Anderson 经典成人高危 ALL 强化方案，A、B 方案交替攻击快速增殖与中枢庇护病灶。",
+      metaphor: "【通俗原理】“陆空联合作战”——A 方案用环磷酰胺、长春新碱、多柔比星、地塞米松正面强攻骨髓大部队；B 方案用大剂量甲氨蝶呤和阿糖胞苷穿透血脑屏障，清扫藏在隐蔽角落的残兵。",
+      sideEffects: "骨髓抑制、脱发、周围神经麻木（VCR）、心脏累积剂量监测（蒽环类）、口腔溃疡与水化碱化需求。",
+      careTips: "姐夫已经顺利完成 4 个疗程的强力洗礼，非常了不起！后续就医时请随身保留这 4 程的用药总结和心超复查报告，方便医生精准掌控蒽环类累积安全剂量。"
+    },
+    {
+      name: "高三尖杉酯碱（浙大 Ven+HAG 方案核心）",
+      en: "Homoharringtonine (HHT)",
+      category: "targeted",
+      categoryLabel: "浙大特色方案",
+      role: "中国原创经典抗白血病药，与维奈克拉、阿糖胞苷组成浙大一院特色 Ven+HAG 方案（写入全国 ETP-ALL 专家共识）。",
+      metaphor: "【通俗原理】精准卡住癌细胞的“蛋白质流水线”（核糖体），让白血病细胞造不出维系生存的关键抗凋亡蛋白（如 Mcl-1），正好补上维奈克拉单药可能漏掉的防御缺口，形成强力协同！",
+      sideEffects: "骨髓抑制、心率加快或轻度血压波动（静脉滴注速度宜慢）、轻度胃肠不适。",
+      careTips: "已用过浙大特色方案的病史和当时骨髓反应记录非常宝贵，可帮助北大人民医院团队判断细胞对髓系/凋亡通路的敏感特征。"
+    },
+    {
+      name: "维奈克拉（BCL-2 抑制剂）",
+      en: "Venetoclax (ABT-199)",
+      category: "targeted",
+      categoryLabel: "靶向与表观新药",
+      role: "ETP-ALL 极具代表性的精准突破药！ETP-ALL 细胞普遍高表达 BCL-2 蛋白，对维奈克拉高度敏感。",
+      metaphor: "【通俗原理】ETP-ALL 细胞身上披着一层叫 BCL-2 的“抗凋亡防弹衣”，让传统化疗有时打不动。维奈克拉能精准扒掉这层防弹衣，让癌细胞重新恢复凋亡敏感性！",
+      sideEffects: "中性粒细胞减少、肿瘤溶解综合征（TLS，启动爬坡期严密监测电解质与肾功能）、轻度胃肠不适。",
+      careTips: "随餐整片吞服；严禁吃西柚/柚子/杨桃；与泊沙康唑、伏立康唑等抗真菌药合用时，务必由医生精确减量！"
+    },
+    {
+      name: "糖皮质激素（地塞米松 / 泼尼松）",
+      en: "Dexamethasone / Prednisone",
+      category: "chemo",
+      categoryLabel: "经典化疗基石",
+      role: "诱导缓解与免疫反应管理的核心药物，地塞米松穿透中枢能力强。",
+      metaphor: "【通俗原理】既能直接给幼稚淋巴细胞按下“熄灯键”，也是处理 PD-1 免疫过激反应时的关键“冷静剂”。",
+      sideEffects: "血糖升高、胃口变大、面部水肿、晚上睡不着、情绪容易急躁、胃黏膜刺激、长期需防骨质疏松与感染。",
+      careTips: "尽量按医嘱早晨随餐服用减轻失眠和胃刺激；饮食适当控糖控盐；家人多理解激素导致的情绪波动，切勿自行突然停药。"
+    },
+    {
+      name: "培门冬酶 / 左旋门冬酰胺酶",
+      en: "Pegaspargase (PEG-Asp)",
+      category: "chemo",
+      categoryLabel: "经典化疗基石",
+      role: "T-ALL / ETP-ALL 儿童样强化方案的核心药物，显著提高深度缓解率。",
+      metaphor: "【通俗原理】“精准断粮战术”——白血病细胞自己造不出“门冬酰胺”，培门冬酶把血液里的门冬酰胺分解光，把癌细胞活活饿死，而正常细胞能自给自足安然无恙。",
+      sideEffects: "高甘油三酯血症、急性胰腺炎、凝血功能异常、肝功能升高、过敏反应。",
+      careTips: "用药期及停药后 2–4 周严格低脂清淡饮食；定期复查凝血、血脂、肝功能与淀粉酶。"
+    },
+    {
+      name: "长春新碱 / 长春地辛",
+      en: "Vincristine (VCR) / Vindesine (VDS)",
+      category: "chemo",
+      categoryLabel: "经典化疗基石",
+      role: "经典联合方案骨干，强效阻断细胞有丝分裂，且骨髓抑制相对较轻。",
+      metaphor: "【通俗原理】拆掉癌细胞分裂时搭的“微管脚手架”，让它分裂到一半卡死解体。",
+      sideEffects: "周围神经毒性（手指/脚趾发麻、踩棉花感）、便秘/肠麻痹、下颌酸痛、脱发。",
+      careTips: "严防便秘；穿防滑平底鞋防跌倒；若既往已有手脚麻木，在用奈拉滨期间更要主动告诉医生对比变化。"
+    },
+    {
+      name: "柔红霉素 / 去甲氧柔红霉素（蒽环类）",
+      en: "Daunorubicin (DNR) / Idarubicin (IDA)",
+      category: "chemo",
+      categoryLabel: "经典化疗基石",
+      role: "强力清除快速增殖白血病细胞的经典蒽环类药物。",
+      metaphor: "【通俗原理】像一把精准的“拉链卡扣”嵌进癌细胞 DNA 双螺旋，彻底锁死复制机器。",
+      sideEffects: "骨髓抑制、脱发、恶心、心脏累积毒性；输注后 1–2 天尿液可能暂时变红（药物本身颜色，不是血尿，不必惊慌！）。",
+      careTips: "定期复查心电图与心超；输液时若局部刺痛立刻呼唤护士防外渗。"
+    },
+    {
+      name: "阿糖胞苷 / 大剂量甲氨蝶呤（HD-MTX）",
+      en: "Cytarabine (Ara-C) / High-Dose Methotrexate",
+      category: "chemo",
+      categoryLabel: "经典化疗基石",
+      role: "巩固强化与中枢防护主力抗代谢药，深度清扫残留病灶。",
+      metaphor: "【通俗原理】“以假乱真的伪装砖块”——白血病细胞把它们当成真原料砌进 DNA，结果整栋楼直接塌方。",
+      sideEffects: "骨髓抑制、口腔溃疡、结膜炎（大剂量 Ara-C 需滴激素眼药水预防）、肝肾功能波动。",
+      careTips: "HD-MTX 严格配合水化碱化、测血药浓度与亚叶酸钙解救；加强饭后漱口防溃疡。"
+    },
+    {
+      name: "腰椎穿刺与鞘内注射（三联鞘注）",
+      en: "Intrathecal MTX + Ara-C + Dexamethasone",
+      category: "cns",
+      categoryLabel: "中枢神经防护",
+      role: "ETP-ALL 中枢神经系统浸润风险较经典 T-ALL 更高，规律鞘注是必须严守的关键防线。",
+      metaphor: "【通俗原理】大脑外面有严密的“血脑屏障”，腰穿鞘注就像派特种兵直接进入脑脊液巡逻清剿，不给坏细胞留避风港。",
+      sideEffects: "术后去枕平卧期间短暂腰酸、低颅压性头痛（躺平可缓解）。",
+      careTips: "腰穿后严格去枕平卧 4–6 小时、多喝温水，24 小时内穿刺点不沾水。"
+    },
+    {
+      name: "阿扎胞苷 / 西达本胺（表观遗传药物）",
+      en: "Azacitidine / Chidamide (HDACi)",
+      category: "targeted",
+      categoryLabel: "靶向与表观新药",
+      role: "针对 ETP-ALL 高发的 DNA 甲基化/组蛋白修饰突变，常与维奈克拉或化疗协同增敏。",
+      metaphor: "【通俗原理】用一把温柔的钥匙，把被癌细胞锁住的“正常抑癌基因开关”重新打开。",
+      sideEffects: "血细胞减少、注射部位轻微红肿、乏力、轻度胃肠反应。",
+      careTips: "皮下注射部位轮换、切忌用力揉搓；按期复查血常规。"
+    },
+    {
+      name: "达雷妥尤单抗（CD38 单抗）",
+      en: "Daratumumab (Anti-CD38 mAb)",
+      category: "immune",
+      categoryLabel: "免疫与细胞治疗",
+      role: "多数 ETP-ALL 表面持续高表达 CD38，国内外多项研究将其用于复发难治及清除 MRD。",
+      metaphor: "【通俗原理】给白血病细胞贴上“荧光靶标”，引导自身免疫系统精准围剿，且骨髓毒性温和。",
+      sideEffects: "首次输注/皮下注射相关反应（提前用药可预防）、干扰交叉配血。",
+      careTips: "用药前做血型抗体备案；日后需输血时务必告知血库“用过 CD38 单抗”。"
+    },
+    {
+      name: "CD7 / CD5 CAR-T 细胞免疫疗法",
+      en: "CD7 / CD5 CAR-T (Autologous / Donor / Universal)",
+      category: "immune",
+      categoryLabel: "免疫与细胞治疗",
+      role: "超过 95% 的 ETP-ALL 表达 CD7。北大人民医院及国内多家顶尖中心在 CD7/CD5 CAR-T 桥接异基因移植方面处于全球领跑位置，骨髓缓解率可达 90% 左右。",
+      metaphor: "【通俗原理】给免疫特种兵装上锁定 CD7/CD5 的精准 GPS 导航，回输后自动清零藏匿的微小残留病灶。",
+      sideEffects: "细胞因子释放综合征（CRS，可用托珠单抗成熟控制）、血细胞减少与长期免疫重建期防感染。",
+      careTips: "若需要更深度的 MRD 转阴来桥接异基因移植，可随时向北大人民医院主管教授了解本院及合作中心的 CD7/CD5 CAR-T 桥接评估。"
+    },
+    {
+      name: "异基因造血干细胞移植（“北京方案”半相合移植）",
+      en: "Allo-HSCT (Haploidentical / Matched Donor)",
+      category: "immune",
+      categoryLabel: "根治性巩固战略",
+      role: "国内外指南公认的 ETP-ALL 根治性巩固支柱！姐夫目前所在的北京大学人民医院正是全球半相合移植“北京方案”的发源地。",
+      metaphor: "【通俗原理】彻底更换一套崭新、健康的“造血与免疫防御系统”，让新免疫卫士长期巡逻、守住来之不易的缓解成果。",
+      sideEffects: "预处理期骨髓抑制、移植物抗宿主病（GVHD）、移植后免疫重建期防感染。",
+      careTips: "现在的每一步治疗，核心目标都是在尽可能安全的前提下把病灶压到最低（争取 CR / MRD 阴性），为顺利入仓铺平道路！"
+    }
+  ],
+
+  researchItems: [
+    {
+      id: "pd1-combo-2026",
+      track: "immune",
+      trackLabel: "PD-1 / 单抗免疫",
+      year: "2025–2026",
+      badge: "与当前方案高度相关",
+      badgeClass: "chip-danger",
+      title: "PD-1 免疫检查点抑制剂联合化疗/靶向在复发难治 ALL 中的突破进展",
+      source: "Leukemia Research (2026, PMID:41456496) · 中国 PD-1+Ven+CAG 研究 (NCT07541755)",
+      trialIds: ["PMID:41456496", "NCT07541755", "Blood Adv 2025"],
+      summary: "2026 年 1 月发表的多中心Ⅱ期随机对照临床试验证实，在复发难治 ALL 中，传统化疗或细胞疗法联合 PD-1/PD-L1 抑制剂可使 MRD 转阴率显著跃升（19.5%–27.8% vs 单纯化疗 3%），无进展生存期几乎翻倍且整体安全性可控；国内亦有 PD-1 联合维奈克拉+CAG 等多中心临床研究正在评估 R/R T-ALL 深度缓解价值。",
+      takeaway: "【对姐夫的意义】北大人民医院团队选择在奈拉滨/克拉屈滨基础上引入 PD-1，正是站在 2025–2026 国际免疫联合前沿的积极探索，旨在调动自身免疫突破化疗耐药瓶颈。"
+    },
+    {
+      id: "nelarabine-cladribine-2026",
+      track: "nucleoside",
+      trackLabel: "奈拉滨与核苷类",
+      year: "2025–2026",
+      badge: "T系专攻 · 临床实证",
+      badgeClass: "chip-primary",
+      title: "奈拉滨（Nelarabine）联合方案新进展与克拉屈滨强化挽救策略",
+      source: "MD Anderson (2026 Nel-Peg-Ven) · FDA (2026-01) · 《中国成人 ETP-ALL 专家共识》",
+      trialIds: ["Nel-Peg-Ven 2026", "中国 ETP-ALL 共识"],
+      summary: "奈拉滨是目前 NCCN 与中国指南认可的 T-ALL 专属核心药物；2026 年 1 月 FDA 批准更灵活的新剂型助力成人精准给药，MD Anderson 2026 年亦报道奈拉滨联合方案在多线难治 T-ALL 中实现 54% 客观缓解率。同时《中国成人 ETP-ALL 诊疗专家共识》明确指出，对于既往接受过 Hyper-CVAD 等方案的患者，含克拉屈滨或奈拉滨的强化联合方案是重要的挽救桥接利器。",
+      takeaway: "【对姐夫的意义】奈拉滨与克拉屈滨都属于针对 T 系/早期前体淋巴母细胞代谢弱点的精准核苷类武器，与既往 Hyper-CVAD 机制错位互补，有望打通新的缓解通道。"
+    },
+    {
+      id: "cd7-cart-china",
+      track: "cart",
+      trackLabel: "CD7 / CD5 CAR-T",
+      year: "2025–2026",
+      badge: "中国领跑 · 强力后盾",
+      badgeClass: "chip-safe",
+      title: "中国 CD7 / CD5 CAR-T Ⅱ期重磅数据：~90%–94% MRD 阴性缓解桥接移植",
+      source: "Blood (2025;146:2745) · 北大人民医院吕萌团队报告 · 陆道培 NS7CAR Ⅱ期",
+      trialIds: ["NCT04689659", "NCT04916860", "NCT06420076", "NCT06874946"],
+      summary: "CD7 在 >95% 的 ETP-ALL 中稳定表达。2025 年底《Blood》发表供者来源 CD7 CAR-T Ⅱ期结果，自然筛选自体 NS7CAR-T Ⅱ期在骨髓受累患者中更取得 94.4% 的 MRD 阴性完全缓解率。2026 年国内多家中心（含北京大学人民医院等）正积极推进 CD7、CD5 单靶点及 CD5/CD7 序贯 CAR-T 临床研究，帮助难治患者迅速清零残留并无缝桥接异基因移植。",
+      takeaway: "【对姐夫的意义】你所在的北京与北大人民医院正是全国 CD7/CD5 CAR-T 与半相合移植资源最集中的核心高地，无论本疗程进展如何，后面都握着非常硬核的细胞免疫王牌！"
+    },
+    {
+      id: "ven-zju-hag",
+      track: "bcl2",
+      trackLabel: "BCL-2 靶向联合",
+      year: "2025–2026",
+      badge: "精准增敏 · 双凋亡新药",
+      badgeClass: "chip-info",
+      title: "维奈克拉联合表观调控/HAG 与新一代 BCL-2/BCL-XL 双抑制探索",
+      source: "浙大一院 Ven+HAG (ChiCTR2100048966) · CMAR 2025 · NCT07159620 / NCT05192889",
+      trialIds: ["ChiCTR2100048966", "NCT07159620", "NCT05192889"],
+      summary: "ETP-ALL 因普遍高表达 BCL-2 而催生了浙大一院 Ven+HAG、维奈克拉+西达本胺+阿扎胞苷（NCT07159620 等国内招募中试验）等创新方案。针对单一 BCL-2 耐药情况，国际前沿正在临床测试 BCL-2 + BCL-XL 双通路抑制（如 Venetoclax + Navitoclax、LP-118）联合化疗，力图进一步突破耐药壁垒。",
+      takeaway: "【对姐夫的意义】分子医学对 ETP-ALL 耐药机制的理解越来越透彻，从单靶点向双通路与表观协同升级，治疗工具箱每年都在扩充。"
+    },
+    {
+      id: "be-car7-universal",
+      track: "cart",
+      trackLabel: "CD7 / CD5 CAR-T",
+      year: "2025–2026",
+      badge: "国际顶刊 · 现货通用",
+      badgeClass: "chip-info",
+      title: "碱基编辑通用型 BE-CAR7 与国产现货型 CTD402 / 4SCAR7U 临床推进",
+      source: "NEJM (2025/2026) · LeukO 2026 · TENACITY-01 · NCT05995028",
+      trialIds: ["NCT05397184", "NCT05995028", "TENACITY-01"],
+      summary: "三基因碱基编辑通用型 BE-CAR7 在 2026 年随访中实现 11/11 例极难治患者 28 天形态学缓解、7/11 例移植后持续缓解 3–36 个月。国产通用型 CD7 CAR-T（CTD402 等）累计治疗超百例并推进全球多中心研究，克服了多线化疗后自体 T 细胞数量偏少、制备困难的痛点。",
+      takeaway: "【对姐夫的意义】即便经历了多疗程化疗导致自身淋巴细胞偏低，“通用现货型”或“供者来源”CAR-T 也完全能绕过采血难题，随时可用！"
+    },
+    {
+      id: "daratumumab-hsct-beijing",
+      track: "transplant",
+      trackLabel: "移植与 MRD 管理",
+      year: "2024–2026",
+      badge: "根治路径 · 北京方案",
+      badgeClass: "chip-safe",
+      title: "CD38 单抗清除 MRD 联合异基因造血干细胞移植（“北京方案”）",
+      source: "DELPHINUS / NCT05289687 · 《中国成人 ETP-ALL 专家共识》 · CSCO 2026",
+      trialIds: ["NCT05289687", "NCT06253637", "中国成人ALL指南2024"],
+      summary: "最新临床试验（NCT05289687）专门探索 CD38 单抗达雷妥尤单抗清除化疗难治性 T-ALL 微小残留病（MRD）。国内外专家共识高度一致：ETP-ALL 一旦达到缓解（或深度降负荷），尽早实施异基因造血干细胞移植可显著扭转不良预后，使长期生存追平非 ETP-ALL；而北大人民医院首创的“北京方案”非体外去 T 单倍体相合移植已让几乎所有患者都能拥有合适供者。",
+      takeaway: "【对姐夫的意义】身处北大人民医院就是站在全国移植实力最强的起跑线上——稳扎稳打拿下一阶段缓解，后面的长期治愈之路非常清晰！"
+    }
+  ],
+
+  exerciseTiers: [
+    {
+      level: "tier-red",
+      badge: "静养保护级",
+      badgeClass: "chip-danger",
+      condition: "血小板 < 20×10⁹/L，或血红蛋白 < 60 g/L，或发热 ≥ 38.0℃，或奈拉滨期有明显头晕嗜睡",
+      allowed: [
+        "以卧床休息为主，起身做到“三个 30 秒”（醒后躺 30 秒 → 坐床边 30 秒 → 站立 30 秒）防体位性低血压跌倒。",
+        "可在床上轻柔做<strong>踝泵运动</strong>（勾脚尖、绷脚尖，每次 10–15 下）预防下肢深静脉血栓。",
+        "做 3–5 分钟轻柔的腹式深呼吸，放松肩颈、缓解紧张。"
+      ],
+      avoid: "禁止单独快速下床、弯腰提物、用力排便、任何负重训练；若奈拉滨期步态不稳务必有人搀扶防摔伤。"
+    },
+    {
+      level: "tier-amber",
+      badge: "温和过渡级",
+      badgeClass: "chip-warn",
+      condition: "血小板 20–50×10⁹/L，或血红蛋白 60–80 g/L，无发热及明显出血点、步态稳健",
+      allowed: [
+        "可在病房走廊或家中平坦地面<strong>慢速散步 5–10 分钟</strong>，分 2 次进行，有人陪伴更佳。",
+        "坐姿缓慢活动颈肩、手腕、脚踝，保持关节不僵硬。",
+        "PICC 置管侧手部可温和做“握力球/握拳松拳”练习促进静脉回流。"
+      ],
+      avoid: "避免剧烈甩臂、快走、爬楼梯、深蹲憋气动作及外出到人群密集场所。"
+    },
+    {
+      level: "tier-blue",
+      badge: "舒缓康复级",
+      badgeClass: "chip-info",
+      condition: "血小板 50–100×10⁹/L，血红蛋白 > 80 g/L，无发热，自我感觉尚可",
+      allowed: [
+        "每日累计 <strong>15–20 分钟室内或通风空旷处慢走</strong>（佩戴口罩、避开人流）。",
+        "温和拉伸、简化版八段锦（剔除大幅弯腰与憋气动作）或温和太极。",
+        "以“微微发热、呼吸平稳、能轻松说话”为度，运动后休息 15 分钟能恢复体力说明强度刚好。"
+      ],
+      avoid: "避免跑步、球类碰撞、提重物及大汗淋漓耗气；一旦心慌、胸闷、气短或头晕立即停下休息。"
+    },
+    {
+      level: "tier-green",
+      badge: "渐进强健级",
+      badgeClass: "chip-safe",
+      condition: "疗程间歇期血象恢复良好（PLT > 100，ANC > 1.5，Hb > 100）且经医生评估稳定",
+      allowed: [
+        "每日 20–30 分钟温和有氧步行，逐步重建心肺耐力与肌肉量（肌肉量与体能越好，对后续治疗或移植耐受力越强！）。",
+        "低阻力弹力带轻柔训练（避开 PICC 置管侧大力拉扯）。",
+        "规律作息 + 适度上午晒温和太阳 10–15 分钟（避开正午暴晒）。"
+      ],
+      avoid: "仍需避免去密闭健身房、公共泳池（有导管严禁游泳）及过度劳累熬夜。"
+    }
+  ],
+
+  readings: [
+    {
+      id: "fleming-penicillin",
+      category: "science",
+      categoryLabel: "科学史趣闻",
+      readTime: "约 2 分钟",
+      title: "弗莱明没洗培养皿的那个假期：改变世界的“发霉意外”",
+      figure: "亚历山大·弗莱明 · 1928",
+      body: [
+        "1928 年夏天，英国细菌学家弗莱明急着和家人去海边度假，顺手把一堆没来得及洗的葡萄球菌培养皿堆在实验室窗台角落。两周后他晒着太阳回来，准备清理这堆“乱摊子”，却在把一只发霉的培养皿扔进消毒水前多瞄了一眼。",
+        "奇怪的事发生了：那团毛茸茸的青绿色霉菌周围，竟然空出了一圈干干净净的透明光环——原本密密麻麻的细菌全都被这团“不速之客”清了个精光！弗莱明笑着嘀咕了一句科学史上最著名的台词：“That's funny（真有意思）。”青霉素就此诞生，从此把曾经致命的细菌感染变成了普通小事。",
+        "后来有人问他成功的秘诀，他幽默地说：“大概是那天我没太勤快洗碗，而且心情足够放松，才注意到这个小奇迹。”"
+      ],
+      takeaway: "💡 带走的小念头：人生和治病路上，好转机常常藏在意想不到的地方；保持松弛和好奇心，惊喜往往比焦虑先敲门。"
+    },
+    {
+      id: "feynman-plate",
+      category: "science",
+      categoryLabel: "科学史趣闻",
+      readTime: "约 2 分钟",
+      title: "费曼与食堂里旋转的餐盘：放下包袱，快乐就会自己跑回来",
+      figure: "理查德·费曼 · 诺贝尔物理学奖得主",
+      body: [
+        "二战结束后，年轻的天才物理学家费曼一度陷入严重的低谷与倦怠，觉得自己再也做不出像样的研究，天天盯着书桌发愁。有一天他想通了：“去他的宏大成就吧！从今天起我只做让自己觉得好玩的小事，图一乐就行。”",
+        "没过几天，他在康奈尔大学食堂吃饭，看到一个调皮的学生把印着校徽的餐盘抛到空中旋转。费曼一下子被逗乐了：他发现盘子一边自转、一边晃动，校徽的晃动速度似乎刚好是转速的两倍！他兴致勃勃跑回宿舍算了一下午，纯属玩耍，同事还笑他“不务正业”。",
+        "可就是顺着这个“旋转餐盘”的趣味方程一路玩下去，他轻轻松松推演出了量子电动力学的核心思路，最后捧走了诺贝尔物理学奖！"
+      ],
+      takeaway: "💡 带走的小念头：别总把“必须怎么怎么样”的沉重包袱压在肩上，允许自己只为了开心看两页闲书、听一首老歌，状态反而会越来越好。"
+    },
+    {
+      id: "darwin-sandwalk",
+      category: "science",
+      categoryLabel: "科学史趣闻",
+      readTime: "约 2 分钟",
+      title: "达尔文的“沙径散步法”与小石子计数器",
+      figure: "查尔斯·达尔文 · 19 世纪",
+      body: [
+        "很少有人知道，写下《物种起源》的达尔文，其实一生大部分时间都在和慢性病痛、胃部不适和极度疲乏打交道。他每天真正能精力充沛工作的时间，常常只有短短两三个小时。",
+        "那他是怎么保持好心态又做出伟大事业的？秘诀就在他家花园后一条被他称为“思考小径（Sandwalk）”的林荫小路上。每天只要身体允许，他就拄着手杖去慢慢走几圈。为了不费脑子数圈数，他在路边堆了一小堆鹅卵石，每慢悠悠走完一圈，就用拐杖轻轻踢开一颗小石子，走累了就坐在长椅上看松鼠和甲虫发呆。",
+        "达尔文告诉我们：哪怕身体暂时需要慢节奏，每天一点点温和的步调，依然能走出非常精彩的人生。"
+      ],
+      takeaway: "💡 带走的小念头：身体状态好时，像达尔文一样在走廊或阳光下慢悠悠走上几分钟，把疲惫交给脚步，把好心情留给自己。"
+    },
+    {
+      id: "hematology-miracle",
+      category: "science",
+      categoryLabel: "科学史趣闻",
+      readTime: "约 2 分钟",
+      title: "血液学 70 年奇迹史：人类怎样把“不可能”一步步变成治愈",
+      figure: "唐纳尔·托马斯 → 黄晓军 → CAR-T 时代",
+      body: [
+        "如果把时钟拨回 1957 年，当美国医生唐纳尔·托马斯第一次尝试骨髓移植时，几乎所有同行都摇头说这是天方夜谭。整整十年间他一次次碰壁，却始终没有放弃，直到发现人类白细胞抗原（HLA）配型密码，终于在 1969 年迎来长期无病生存的奇迹，并荣获 1990 年诺贝尔奖。",
+        "曾经，找不到全相合供者又卡住了无数家庭——直到北京大学人民医院黄晓军院士团队创造出震惊世界的“北京方案”，让父母、子女、兄弟姐妹都能成为半相合供者，“人人都有供者”变成现实！",
+        "紧接着，过去十年里，维奈克拉、奈拉滨、PD-1 免疫联合、CD5/CD7 CAR-T 如雨后春笋般涌现。站在 2026 年的今天，你身后站着的是整整七十年人类医学最顶尖的智慧结晶。"
+      ],
+      takeaway: "💡 带走的小念头：你此刻所在的医院与时代，拥有历史上前所未有的武器库——医学每天都在进步，希望比想象中更扎实。"
+    },
+    {
+      id: "mendel-peas",
+      category: "science",
+      categoryLabel: "科学史趣闻",
+      readTime: "约 2 分钟",
+      title: "孟德尔和 28,000 株豌豆：慢慢来，时间站在耐心这边",
+      figure: "格雷戈尔·孟德尔 · 1856–1863",
+      body: [
+        "遗传学之父孟德尔年轻时其实是个“考试常败将军”——两次考教师资格证都没过，生物科目居然拿了最低分！换作别人可能早就灰心丧气了，他却乐呵呵回到布吕恩修道院的小菜园里，安安静静种起了豌豆。",
+        "整整八年，他每天提着小镊子给豌豆花人工授粉，不慌不忙种了 28,000 多株豌豆，仔细数着圆粒、皱粒、高茎、矮茎，顺便还养蜜蜂、记天气，日子过得又踏实又充实。谁也没想到，这个慢悠悠的“园丁”，竟然在小小的豌豆荚里发现了掌控一切生命的基因定律。",
+        "大自然的规律从来不是一蹴而就的：春播、浇水、等待、发芽，只要方向对了，时间会默默替我们把一切酿熟。"
+      ],
+      takeaway: "💡 带走的小念头：不必催促自己明天就立刻满血复活，像种豌豆一样安安心心过好每个疗程，好结果正在土里悄悄发芽。"
+    },
+    {
+      id: "einstein-violin",
+      category: "science",
+      categoryLabel: "科学史趣闻",
+      readTime: "约 2 分钟",
+      title: "爱因斯坦的小提琴：脑子卡壳时，换个频道最灵验",
+      figure: "阿尔伯特·爱因斯坦 · 20 世纪",
+      body: [
+        "爱因斯坦有个从小到老的宝贝——一把被他起名叫“莉娜”的小提琴。每当相对论公式算得焦头烂额、或者生活里烦心事一大堆时，他绝不死磕，而是干脆放下笔，拉起莫扎特的小提琴奏鸣曲。",
+        "有一次他拉着拉着突然停下来大喊：“我明白了！”原来，当大脑从高度紧张的“焦虑模式”切换到欣赏音乐、看闲书、听相声的“放松模式”时，身体的副交感神经就会接管，紧绷的弦一松，整个人反而瞬间清爽通透。",
+        "科学家们都懂得给自己留一个“精神防空洞”：音乐、老电影、评书、棋局、科普小故事——哪怕每天只享受 15 分钟纯粹的愉悦，都是在给免疫系统悄悄加油。"
+      ],
+      takeaway: "💡 带走的小念头：今天输液或休息时，挑一首你最爱的老歌或一段相声听听吧，心情舒展就是最好的免疫调节剂！"
+    },
+    {
+      id: "qian-systems",
+      category: "science",
+      categoryLabel: "科学史趣闻",
+      readTime: "约 2 分钟",
+      title: "钱学森的“系统拆解法”：把天大的难事拆成小积木",
+      figure: "钱学森 · 系统工程学",
+      body: [
+        "发射一枚火箭需要几十万个精密零件协同工作，乍一看复杂得让人头皮发麻。钱学森先生把“系统工程”思想带回中国后，给出了一个非常让人安心的思路：再庞大的工程，只要拆解成一个个清晰的子模块、逐个击破、随时微调反馈，就没有过不去的坎。",
+        "其实应对 ETP-ALL 的全程治疗，也是一场标准的“精密系统工程”：医生团队负责药物协同与 MRD 动态导航子系统；姐夫负责吃饭、睡觉、漱口、好心态子系统；姐姐和家人负责后勤与陪伴子系统。",
+        "当你不需要一个人扛起“整个宇宙”，只需要把眼前今天这一块小积木稳稳拼好时，心里立刻就踏实了。"
+      ],
+      takeaway: "💡 带走的小念头：大目标交给专家和团队，今天你只需要专注拼好“这一顿温热饭、这一觉安稳觉”这两块小积木。"
+    },
+    {
+      id: "su-dongpo",
+      category: "east",
+      categoryLabel: "东方豁达哲学",
+      readTime: "约 2 分钟",
+      title: "苏东坡的“定风波”与美食清单：雨既然下了，不如听听雨声",
+      figure: "苏轼（苏东坡）· 北宋",
+      body: [
+        "宋代最会苦中作乐的灵魂，非苏东坡莫属。被贬黄州那年，他和朋友出门郊游，半路突然遇上一场瓢泼大雨，大家没带伞全都淋得像落汤鸡，个个愁眉苦脸。唯独苏东坡背着手慢慢走，一边淋雨一边吟出了千古名句：“莫听穿林打叶声，何妨吟啸且徐行。竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。”",
+        "更可爱的是，他每到一个偏远苦寒的地方，第一件事竟然是研究当地有什么好吃的：在黄州琢磨出“东坡肉”，在惠州每天乐滋滋吃荔枝，到了海南岛连烤生蚝都吃得津津有味，还写信叮嘱儿子千万别把生蚝有多好吃传回京城，怕朝廷大臣抢着来跟他作伴！",
+        "生活偶尔会下起突如其来的大雨，但我们永远可以保留一份“等雨停了去吃顿大餐”的盼头。"
+      ],
+      takeaway: "💡 带走的小念头：不如趁休息时，和姐姐一起列一张“康复后最想吃/最想去玩”的愿望清单，每一项都值得期待！"
+    },
+    {
+      id: "epicurus-garden",
+      category: "west",
+      categoryLabel: "西方治愈哲学",
+      readTime: "约 2 分钟",
+      title: "伊壁鸠鲁的“花园快乐法则”：顶级的幸福其实很简单",
+      figure: "伊壁鸠鲁 · 古希腊哲学家",
+      body: [
+        "很多人误以为古希腊哲学家伊壁鸠鲁提倡奢侈享乐，其实恰恰相反！他在雅典郊外买了一座朴素的小花园，种点青菜水果，每天和朋友聊天散步，过得比谁都快活。",
+        "伊壁鸠鲁总结过人类真正持久的快乐秘诀，只有三条：第一，有彼此关心、说得上话的亲友在身边；第二，身体少些折腾、内心少些无谓的胡思乱想（他称之为“灵魂的宁静”）；第三，懂得欣赏当下微小而真实的温暖——一碗热粥、午后窗台的一缕阳光、夜里盖好的一床柔软被子。",
+        "他甚至风趣地给朋友写信说：“给我寄一小块奶酪来吧，只要我想开派对，随时就能享受盛宴！”"
+      ],
+      takeaway: "💡 带走的小念头：幸福不需要等到遥远的未来，今天一口合胃口的热汤、家人在床边的一句闲聊，就已经是珍贵的“花园时刻”。"
+    },
+    {
+      id: "stoic-control",
+      category: "west",
+      categoryLabel: "西方治愈哲学",
+      readTime: "约 2 分钟",
+      title: "斯多葛学派的“控制二分法”：心里瞬间轻一半的魔法",
+      figure: "爱比克泰德 & 马可·奥勒留 · 古罗马",
+      body: [
+        "两千年前，古罗马哲学家爱比克泰德提出了一个被现代心理医生奉为神器的“控制二分法”：世界上的事只有两种——**我能控制的**，和**我暂时不能直接控制的**。",
+        "明天血常规具体涨到几、下次骨穿 MRD 什么时候彻底转阴、外面刮风还是下雨，这些不是我们着急就能改变的——把它们放进“交给专业医生和时间”的盒子里；而**我能控制的**很清晰：按时漱口、好好喝水、不舒服及时告诉医生、睡前做两组深呼吸、对家人笑一笑。",
+        "罗马皇帝马可·奥勒留每天晚上都会在日记《沉思录》里提醒自己：只把宝贵的精力花在能掌控的行动上，焦虑就会像退潮一样慢慢散去。"
+      ],
+      takeaway: "💡 带走的小念头：遇到胡思乱想时，轻轻问自己一句：“这件事现在归我管，还是归医生和时间管？”分清楚，心立刻就静了。"
+    },
+    {
+      id: "montaigne-today",
+      category: "west",
+      categoryLabel: "西方治愈哲学",
+      readTime: "约 2 分钟",
+      title: "蒙田书房梁柱上的慢哲学：过好今天就是最伟大的作品",
+      figure: "米歇尔·德·蒙田 · 法国文艺复兴",
+      body: [
+        "法国散文鼻祖蒙田晚年饱受肾结石折磨（在没有止痛药的 16 世纪简直痛不欲生），可他写出来的文字却像温暖的午后茶一样幽默通透。",
+        "他告诉读者，自己对付病痛有个绝招：绝不在不痛的时候提前为“下次会不会痛”发愁，也不在舒服的时候去翻旧账。“我这一生经历过无数可怕的灾难，只不过其中绝大多数从来没有真正发生过。”",
+        "蒙田说，世上最了不起的杰作，不是打赢哪场宏大战争，而是**安安静静、舒舒服服地把今天这一天过好**——吃得下就好好品尝，困了就香甜地睡，醒来就看看窗外的云。"
+      ],
+      takeaway: "💡 带走的小念头：不预支明天的烦恼，只享受此刻的安稳；此刻不疼、不烧、有人陪着，就是顶好的一天。"
+    },
+    {
+      id: "zhuangzi-tree",
+      category: "east",
+      categoryLabel: "东方豁达哲学",
+      readTime: "约 2 分钟",
+      title: "庄子的大树寓言与松弛感：允许自己慢下来，像大树一样呼吸",
+      figure: "庄子 · 战国",
+      body: [
+        "庄子特别擅长用幽默的小故事帮人卸下心理包袱。有一次朋友惠施抱怨自己院子里长了棵大樗树，树干弯弯曲曲，木匠嫌它做不了家具，说它“大而无用”。",
+        "庄子听完哈哈大笑：“这不正是最棒的事吗？正因为它不用去拼命赶工期、不用被斧头削成木板，才可以舒舒服服长在开阔的田野上，累了的人就在树荫下打个盹，谁也打扰不了它！”",
+        "我们平时总习惯像上了发条的时钟一样拼命往前赶，生病反而强行给了身体一段“合法休假”的时间。此时此刻，什么都不干、安安心心躺着养元气，不是浪费时间，而是像大树一样在安静扎根、积蓄生命力。"
+      ],
+      takeaway: "💡 带走的小念头：现在你拥有全宇宙最正当的“偷懒休假权”，心安理得地休息，就是最好的战斗方式。"
+    },
+    {
+      id: "wang-yangming",
+      category: "east",
+      categoryLabel: "东方豁达哲学",
+      readTime: "约 2 分钟",
+      title: "王阳明的“此心光明”：云朵会飘过，晴空一直在",
+      figure: "王阳明 · 明代",
+      body: [
+        "明代大哲学家王阳明年轻时身体一直偏弱（常年肺病咳嗽），人生还一度跌入谷底，被贬到荒无人烟的贵州龙场，连住的地方都没有，只能自己砍树搭茅棚、和随从一起生火做饭。",
+        "就是在那样艰难的境遇里，他反倒彻底把心放宽了：照顾生病的随从，给大伙儿唱歌、讲笑话、背古诗解闷，在一个静谧的深夜豁然开朗——外面的风风雨雨就像天上的浮云，来来去去变化不定，但人内心那片晴朗的天空，其实一直都在，谁也拿不走。",
+        "所以临终前，他只留下一句极其清亮的话：“此心光明，亦复何言。”"
+      ],
+      takeaway: "💡 带走的小念头：病痛和化疗只是暂时飘过天空的乌云，而你内心原本的从容、幽默和韧性，始终像晴空一样明亮。"
+    },
+    {
+      id: "russell-happiness",
+      category: "west",
+      categoryLabel: "西方治愈哲学",
+      readTime: "约 2 分钟",
+      title: "罗素《幸福之路》的小秘方：把镜头对准世界的小趣味",
+      figure: "伯特兰·罗素 · 诺贝尔文学奖得主",
+      body: [
+        "活到 97 岁的英国哲学家、数学家罗素，写过一本非常轻松好读的小书《幸福之路》。他在书里戳破了一个常见的烦恼陷阱：人越是把全部注意力像放大镜一样死死盯在“自己身上”和“担忧的事”上，心情就越容易发紧。",
+        "罗素的解药简单极了——**培养一点向外看的小趣味**！可以是看看纪录片里的深海企鹅、听一集有趣的近代历史播客、研究一下不同菜系的做法，或者和家人聊聊以前小时候干过的糗事。",
+        "哪怕每天只把注意力从病房和化验单上挪开半小时，去看看这个依然生机勃勃、好玩有趣的世界，心里的阳光就会瞬间透进来。"
+      ],
+      takeaway: "💡 带走的小念头：今天不妨点开一部轻松的纪录片或喜剧，或者和家人聊一件以前最好笑的往事，笑一笑十年少！"
+    }
+  ],
+
+  faqs: [
+    {
+      q: "已经做过 4 疗程 Hyper-CVAD 和浙大方案，现在到北大人民医院用奈拉滨 + 克拉屈滨 + PD-1，为什么会换方案？",
+      a: "早期T前体淋巴母（ETP-ALL）生物学特性比较狡猾，容易对部分传统一线化疗药物产生“耐药逃逸”，这是该亚型的客观特点，完全不是治疗白费了！前面的 4 程 Hyper-CVAD 和浙大方案已经帮团队探明了病灶的药物敏感性并持续压制了负荷。现在在北京大学人民医院改用「奈拉滨（T 系专攻）+ 克拉屈滨（兼打静止期细胞）+ PD-1（解除免疫刹车）」，属于机制全新的精准组合破局策略，目的是争取更深的缓解（MRD 下降/转阴），为后续巩固或异基因移植创造最佳条件。"
+    },
+    {
+      q: "用 PD-1 单抗之后，会不会影响以后在北大人民医院做骨髓移植？",
+      a: "这是非常专业的好问题！国际上确实关注 PD-1 后衔接异基因移植的“洗脱期”与移植物抗宿主病（GVHD）管理。但请完全放心：姐夫目前所在的北京大学人民医院是全球半相合移植“北京方案”的发源地，团队在 PD-1 免疫治疗桥接移植、精准安排洗脱窗口以及联合强化 GVHD 预防方面拥有极其丰富的实战经验。只要如实向移植团队交代每次 PD-1 用药日期，教授会无缝统筹好时间表。"
+    },
+    {
+      q: "奈拉滨和 PD-1 用药后，家属平时最需要盯紧哪几个信号？",
+      a: "记住“三类信号，早报医生”：① 奈拉滨神经信号：明显嗜睡、手脚麻木加重、走路不稳发飘、视物模糊；② PD-1 免疫信号：新发干咳或活动气短、每天大便明显变稀变多、大片皮疹瘙痒、明显水肿乏力；③ 粒缺感染红线：单次体温 ≥ 38.3℃ 或持续 ≥ 38.0℃ 超过 1 小时（绝不自己先吃退烧药硬扛，立刻找医生！）。"
+    },
+    {
+      q: "如果这个组合之后还需要更进一步把 MRD 清零，后面还有哪些先进武器？",
+      a: "底牌非常充足！包括但不限于：① 中国领跑全球的 CD7 CAR-T、CD5 CAR-T 以及 CD5/CD7 序贯 CAR-T（在骨髓受累复发难治 T-ALL/ETP-ALL 中临床缓解率达 90% 左右，北大人民医院与北京多家中心都有丰富临床研究）；② 通用现货型/供者来源 CD7 CAR-T（即使自身淋巴细胞偏低也能用）；③ CD38 单抗（达雷妥尤单抗）清除 MRD；④ 根据二代基因测序（NGS）匹配的 JAK/FLT3/双凋亡抑制剂等精准临床试验。"
+    },
+    {
+      q: "网页上的“每日早上 7 点更新”是怎么工作的？需要我们每天手动操作吗？",
+      a: "完全不需要手动操作！一旦发布到你的 GitHub 仓库并开启 GitHub Pages（选择 GitHub Actions 来源），内置的定时任务会在每天北京时间 07:05 自动连接美国国立医学图书馆 PubMed 和 ClinicalTrials.gov 官方数据库，自动拉取最新的 ETP-ALL/T-ALL 科研论文与临床试验（优先置顶中国中心招募项目）并自动更新网页上线。"
+    }
+  ]
+};
+
+  </script>
+  <script>
+(function () {
+  const DATA = window.ETP_DATA;
+  if (!DATA) return;
+
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+  const todayKey = () => {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  };
+
+  function escapeHtml(str) {
+    return String(str || "").replace(/[&<>"']/g, (m) => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    }[m]));
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = $("#toast");
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove("show"), 2500);
+  }
+
+  /* ==================== Theme & Large Font ==================== */
+  const htmlEl = document.documentElement;
+  const savedTheme = localStorage.getItem("etp_theme") || "light";
+  const savedFont = localStorage.getItem("etp_font") || "normal";
+
+  function applyTheme(theme) {
+    htmlEl.setAttribute("data-theme", theme);
+    localStorage.setItem("etp_theme", theme);
+    const btn = $("#theme-toggle");
+    if (btn) btn.textContent = theme === "dark" ? "浅色模式" : "深色模式";
+  }
+
+  function applyFont(font) {
+    htmlEl.setAttribute("data-font", font);
+    localStorage.setItem("etp_font", font);
+    const btn = $("#font-toggle");
+    if (btn) btn.textContent = font === "large" ? "标准字号" : "护眼大字";
+  }
+
+  applyTheme(savedTheme);
+  applyFont(savedFont);
+
+  $("#theme-toggle")?.addEventListener("click", () => {
+    applyTheme(htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark");
+  });
+
+  $("#font-toggle")?.addEventListener("click", () => {
+    const next = htmlEl.getAttribute("data-font") === "large" ? "normal" : "large";
+    applyFont(next);
+    showToast(next === "large" ? "已切换为护眼大字模式" : "已恢复标准字号");
+  });
+
+  $("#print-btn")?.addEventListener("click", () => window.print());
+
+  /* ==================== Tab Navigation ==================== */
+  const tabs = $$(".tab");
+  const panels = $$(".panel");
+
+  function switchTab(tabId) {
+    tabs.forEach((t) => {
+      const active = t.dataset.tab === tabId;
+      t.classList.toggle("active", active);
+      t.setAttribute("aria-selected", active ? "true" : "false");
+    });
+    panels.forEach((p) => {
+      p.classList.toggle("hidden", p.id !== `panel-${tabId}`);
+    });
+    if (history.replaceState) {
+      history.replaceState(null, "", `#${tabId}`);
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  tabs.forEach((t) => t.addEventListener("click", () => switchTab(t.dataset.tab)));
+  $$(".quick-jump").forEach((btn) => btn.addEventListener("click", () => switchTab(btn.dataset.jump)));
+  $("#go-letter-btn")?.addEventListener("click", () => switchTab("support"));
+
+  const initialHash = location.hash.replace("#", "");
+  if (initialHash && $(`#panel-${initialHash}`)) {
+    switchTab(initialHash);
+  }
+
+  /* ==================== Daily Encouragement ==================== */
+  let quoteIndex = new Date().getDate() % DATA.encouragements.length;
+  function renderQuote() {
+    const item = DATA.encouragements[quoteIndex];
+    $("#encourage-quote").textContent = `“${item.quote}”`;
+    $("#encourage-note").textContent = item.note;
+  }
+  renderQuote();
+
+  $("#next-quote-btn")?.addEventListener("click", () => {
+    quoteIndex = (quoteIndex + 1) % DATA.encouragements.length;
+    renderQuote();
+  });
+
+  /* Home Sidebar Reading Preview */
+  if (DATA.readings && DATA.readings.length) {
+    const todayRead = DATA.readings[new Date().getDate() % DATA.readings.length];
+    const previewEl = $("#home-reading-preview");
+    if (previewEl) {
+      previewEl.innerHTML = `<strong>今日推荐《${escapeHtml(todayRead.title)}》</strong><br /><span class="muted">${escapeHtml(todayRead.takeaway)}</span>`;
+    }
+  }
+
+  /* ==================== Small Wins ==================== */
+  const winsStorageKey = `etp_wins_${todayKey()}`;
+  let doneWins = JSON.parse(localStorage.getItem(winsStorageKey) || "[]");
+
+  function renderSmallWins() {
+    const wrap = $("#small-wins-list");
+    wrap.innerHTML = "";
+    DATA.smallWins.forEach((label, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      const isDone = doneWins.includes(idx);
+      btn.className = `pill-btn${isDone ? " active" : ""}`;
+      btn.textContent = `${isDone ? "✓ " : "○ "}${label}`;
+      btn.addEventListener("click", () => {
+        if (doneWins.includes(idx)) {
+          doneWins = doneWins.filter((x) => x !== idx);
+        } else {
+          doneWins.push(idx);
+          showToast("太棒了！为今天的你点亮一颗小星星 ✨");
+        }
+        localStorage.setItem(winsStorageKey, JSON.stringify(doneWins));
+        renderSmallWins();
+      });
+      wrap.appendChild(btn);
+    });
+    $("#wins-counter").textContent = `${doneWins.length} / ${DATA.smallWins.length}`;
+  }
+  renderSmallWins();
+
+  /* ==================== 4-7-8 Breathing Widget ==================== */
+  let breathRunning = false;
+  let breathTimeout = null;
+  let breathInterval = null;
+
+  function stopBreathing() {
+    breathRunning = false;
+    clearTimeout(breathTimeout);
+    clearInterval(breathInterval);
+    const orb = $("#breath-orb");
+    orb.className = "breath-orb";
+    orb.textContent = "准备";
+    $("#breath-instruction").textContent = "点击开始：吸气 4 秒 → 屏息 7 秒 → 缓呼 8 秒";
+    $("#breath-sub").textContent = "放软肩膀，用鼻子轻吸，用嘴像吹蜡烛一样慢慢呼气。";
+    $("#breath-toggle-btn").textContent = "开始呼吸练习";
+  }
+
+  function runBreathPhase(phaseIdx, cycle) {
+    if (!breathRunning) return;
+    const phases = [
+      { cls: "inhale", label: "轻吸气", sec: 4, text: `第 ${cycle} 轮 · 用鼻子缓慢吸气（4秒）`, sub: "感受胸口和腹部轻轻舒展开来" },
+      { cls: "hold", label: "轻屏息", sec: 7, text: `第 ${cycle} 轮 · 放松肩膀轻轻屏息（7秒）`, sub: "不必憋紧喉咙，保持松弛" },
+      { cls: "exhale", label: "慢慢呼", sec: 8, text: `第 ${cycle} 轮 · 像吹蜡烛一样缓缓呼气（8秒）`, sub: "把紧张和疲惫跟着这口气呼出去" }
+    ];
+    const p = phases[phaseIdx];
+    const orb = $("#breath-orb");
+    orb.className = `breath-orb ${p.cls}`;
+    $("#breath-instruction").textContent = p.text;
+    $("#breath-sub").textContent = p.sub;
+
+    let remain = p.sec;
+    orb.textContent = `${p.label} ${remain}s`;
+    clearInterval(breathInterval);
+    breathInterval = setInterval(() => {
+      remain -= 1;
+      if (remain > 0) orb.textContent = `${p.label} ${remain}s`;
+    }, 1000);
+
+    breathTimeout = setTimeout(() => {
+      clearInterval(breathInterval);
+      if (phaseIdx < 2) {
+        runBreathPhase(phaseIdx + 1, cycle);
+      } else if (cycle < 4) {
+        runBreathPhase(0, cycle + 1);
+      } else {
+        stopBreathing();
+        showToast("已完成 4 轮舒缓呼吸，希望你感觉更平静些 🌿");
+      }
+    }, p.sec * 1000);
+  }
+
+  $("#breath-toggle-btn")?.addEventListener("click", () => {
+    if (breathRunning) {
+      stopBreathing();
+    } else {
+      breathRunning = true;
+      $("#breath-toggle-btn").textContent = "停止练习";
+      runBreathPhase(0, 1);
+    }
+  });
+
+  /* ==================== ANC & PLT Safety Calculator ==================== */
+  function evaluateLabs() {
+    const ancRaw = $("#anc-input").value.trim();
+    const pltRaw = $("#plt-input").value.trim();
+    const tempRaw = $("#temp-input").value.trim();
+    const box = $("#calc-result");
+
+    if (!ancRaw && !pltRaw && !tempRaw) {
+      showToast("请先输入至少一项指标（ANC、血小板或体温）");
+      return;
+    }
+
+    const anc = ancRaw === "" ? null : parseFloat(ancRaw);
+    const plt = pltRaw === "" ? null : parseFloat(pltRaw);
+    const temp = tempRaw === "" ? null : parseFloat(tempRaw);
+
+    let level = "level-safe";
+    const lines = [];
+
+    if (temp !== null && temp >= 38.0) {
+      level = "level-danger";
+      lines.push(`<strong>🚨 体温红线提醒（${temp.toFixed(1)}℃）：</strong>${temp >= 38.3 ? "已达单次发热警戒线！" : "已达 ≥38.0℃ 警戒线，若持续 1 小时须立刻就医！"}如正处于粒细胞偏低期，<strong>请勿私自先吃退烧药硬扛</strong>，请立即联系主管医生或前往血液科急诊评估静脉广谱抗生素。`);
+    }
+
+    if (anc !== null) {
+      if (anc < 0.5) {
+        level = "level-danger";
+        lines.push(`<strong>🛡️ 感染防护等级：高危粒缺期（ANC = ${anc} ×10⁹/L）</strong>——谢绝外人探视、不外出到人群处；餐后严格漱口、便后温水洗肛周；每 4–6 小时测一次体温；坚持现做熟食、水果削皮；遵医嘱按时用防病毒/PCP/抗真菌预防药与升白针。`);
+      } else if (anc < 1.0) {
+        if (level !== "level-danger") level = "level-warn";
+        lines.push(`<strong>🛡️ 感染防护等级：中度警戒（ANC = ${anc} ×10⁹/L）</strong>——尽量减少外出与串门，去医院戴好外科/N95口罩，严格勤洗手、做好口腔与饮食卫生，早晚测体温。`);
+      } else if (anc < 1.5) {
+        if (level === "level-safe") level = "level-warn";
+        lines.push(`<strong>🛡️ 感染防护等级：轻度偏低（ANC = ${anc} ×10⁹/L）</strong>——常规防护即可：戴口罩避拥挤、现做熟透、保持手卫生与口腔清洁。`);
+      } else {
+        lines.push(`<strong>🛡️ 感染防护等级：相对平稳（ANC = ${anc} ×10⁹/L）</strong>——中性粒细胞处于较安全范围，继续保持良好卫生习惯并遵医嘱服完预防用药。`);
+      }
+    }
+
+    if (plt !== null) {
+      if (plt < 20) {
+        level = "level-danger";
+        lines.push(`<strong>🩸 出血防护与活动：严格卧床级（PLT = ${plt} ×10⁹/L）</strong>——严防跌倒磕碰、不用力排便、不抠鼻孔、改用软海绵棒/漱口液洁口；卧床仅可轻做床上踝泵运动；及时请医生评估是否需要输注血小板。`);
+      } else if (plt < 50) {
+        if (level !== "level-danger") level = "level-warn";
+        lines.push(`<strong>🩸 出血防护与活动：温和过渡级（PLT = ${plt} ×10⁹/L）</strong>——仅室内平地慢走 5–10 分钟与轻柔伸展，避免提重物与剧烈动作；刷牙用超软毛牙刷，观察皮肤有无新发出血点或瘀斑。`);
+      } else {
+        lines.push(`<strong>🩸 出血防护与活动：较安全（PLT = ${plt} ×10⁹/L）</strong>——在无发热、无奈拉滨头晕步态不稳时，可循序渐进室内慢走 15–20 分钟或温和拉伸。`);
+      }
+    }
+
+    box.className = `calc-result ${level}`;
+    box.innerHTML = lines.map((l) => `<p style="margin: 0 0 8px;">${l}</p>`).join("");
+  }
+
+  $("#calc-btn")?.addEventListener("click", evaluateLabs);
+  $("#calc-demo-low")?.addEventListener("click", () => {
+    $("#anc-input").value = "0.30";
+    $("#plt-input").value = "25";
+    $("#temp-input").value = "36.7";
+    evaluateLabs();
+  });
+  $("#calc-demo-ok")?.addEventListener("click", () => {
+    $("#anc-input").value = "1.80";
+    $("#plt-input").value = "95";
+    $("#temp-input").value = "36.5";
+    evaluateLabs();
+  });
+
+  /* ==================== Infection Zones & Daily Checklist ==================== */
+  const zonesWrap = $("#infection-zones");
+  DATA.infectionZones.forEach((z) => {
+    const card = document.createElement("article");
+    card.className = "card";
+    card.innerHTML = `
+      <div class="card-head">
+        <h3>${z.title}</h3>
+        <span class="chip ${z.badgeClass}">${z.badge}</span>
+      </div>
+      <ul class="clean-list">
+        ${z.points.map((pt) => `<li>${pt}</li>`).join("")}
+      </ul>
+    `;
+    zonesWrap.appendChild(card);
+  });
+
+  const checkStorageKey = `etp_check_${todayKey()}`;
+  let checkedIds = JSON.parse(localStorage.getItem(checkStorageKey) || "[]");
+
+  function renderChecklist() {
+    const list = $("#daily-checklist");
+    list.innerHTML = "";
+    DATA.dailyChecklist.forEach((item) => {
+      const done = checkedIds.includes(item.id);
+      const label = document.createElement("label");
+      label.className = `check-item${done ? " done" : ""}`;
+      label.innerHTML = `
+        <input type="checkbox" ${done ? "checked" : ""} />
+        <span>
+          <span class="check-title">${item.title}</span>
+          <span class="check-sub">${item.sub}</span>
+        </span>
+      `;
+      label.querySelector("input").addEventListener("change", (e) => {
+        if (e.target.checked) {
+          if (!checkedIds.includes(item.id)) checkedIds.push(item.id);
+        } else {
+          checkedIds = checkedIds.filter((x) => x !== item.id);
+        }
+        localStorage.setItem(checkStorageKey, JSON.stringify(checkedIds));
+        renderChecklist();
+      });
+      list.appendChild(label);
+    });
+
+    const total = DATA.dailyChecklist.length;
+    const count = checkedIds.length;
+    $("#checklist-progress-text").textContent = `${count} / ${total}`;
+    $("#checklist-progress-bar").style.width = `${Math.round((count / total) * 100)}%`;
+  }
+  renderChecklist();
+
+  $("#reset-checklist-btn")?.addEventListener("click", () => {
+    checkedIds = [];
+    localStorage.setItem(checkStorageKey, "[]");
+    renderChecklist();
+    showToast("已重置今日防感染打卡");
+  });
+
+  /* ==================== Diet Traffic Light & Meal Plans ==================== */
+  let foodFilter = "all";
+  let foodQuery = "";
+
+  function renderFoods() {
+    const grid = $("#food-grid");
+    const q = foodQuery.trim().toLowerCase();
+    const list = DATA.foods.filter((f) => {
+      if (foodFilter === "green" && f.status !== "green") return false;
+      if (foodFilter === "warn" && f.status !== "warn") return false;
+      if (foodFilter === "red" && f.status !== "red") return false;
+      if (foodFilter === "peg-safe" && !f.pegSafe) return false;
+      if (q && !(f.name.toLowerCase().includes(q) || f.detail.toLowerCase().includes(q))) return false;
+      return true;
+    });
+
+    if (!list.length) {
+      grid.innerHTML = `<div class="card"><p class="muted">没有找到匹配的食物，换个关键词试试看～</p></div>`;
+      return;
+    }
+
+    grid.innerHTML = list.map((f) => {
+      const chipCls = f.status === "green" ? "chip-safe" : f.status === "warn" ? "chip-warn" : "chip-danger";
+      const pegTag = f.pegSafe
+        ? `<span class="chip chip-primary">低脂温和</span>`
+        : `<span class="chip chip-danger">门冬/药物期避开</span>`;
+      return `
+        <article class="food-card">
+          <div class="chip-wrap">
+            <span class="chip ${chipCls}">${f.statusText}</span>
+            ${pegTag}
+          </div>
+          <h3 style="margin: 0; font-size: 0.96rem;">${f.name}</h3>
+          <p style="margin: 0; font-size: 0.87rem; color: var(--ink-secondary);">${f.detail}</p>
+        </article>
+      `;
+    }).join("");
+  }
+  renderFoods();
+
+  $$("#food-filter-pills .pill-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $$("#food-filter-pills .pill-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      foodFilter = btn.dataset.foodFilter;
+      renderFoods();
+    });
+  });
+
+  $("#food-search")?.addEventListener("input", (e) => {
+    foodQuery = e.target.value;
+    renderFoods();
+  });
+
+  function renderMealPlan(key) {
+    const plan = DATA.mealPlans[key];
+    $("#meal-title").textContent = plan.title;
+    $("#meal-note").textContent = plan.note;
+    $("#meal-slots").innerHTML = plan.slots.map((s) => `
+      <div class="meal-slot">
+        <strong>${s.time}</strong>
+        <div style="font-size: 0.88rem; color: var(--ink-secondary);">${s.menu}</div>
+      </div>
+    `).join("");
+
+    $$(".meal-switch").forEach((b) => {
+      const active = b.dataset.meal === key;
+      b.className = `btn btn-sm meal-switch ${active ? "btn-primary active" : "btn-ghost"}`;
+    });
+  }
+  renderMealPlan("normal");
+
+  $$(".meal-switch").forEach((btn) => {
+    btn.addEventListener("click", () => renderMealPlan(btn.dataset.meal));
+  });
+
+  /* ==================== Exercise Tiers ==================== */
+  $("#exercise-tiers").innerHTML = DATA.exerciseTiers.map((t) => `
+    <div class="tier-card ${t.level}">
+      <div class="card-head" style="margin-bottom: 8px;">
+        <span class="chip ${t.badgeClass}">${t.badge}</span>
+      </div>
+      <p style="font-size: 0.86rem; font-weight: 600; color: var(--ink); margin: 0 0 8px;">适用条件：${t.condition}</p>
+      <ul class="clean-list" style="font-size: 0.86rem;">
+        ${t.allowed.map((a) => `<li>${a}</li>`).join("")}
+      </ul>
+      <p style="font-size: 0.84rem; margin: 10px 0 0; padding-top: 8px; border-top: 1px dashed var(--border); color: var(--ink-secondary);">
+        <strong>⚠️ 需避免：</strong>${t.avoid}
+      </p>
+    </div>
+  `).join("");
+
+  /* ==================== Drug Mechanism Library ==================== */
+  let drugCat = "all";
+  let drugQuery = "";
+
+  function renderDrugs() {
+    const grid = $("#drug-grid");
+    const q = drugQuery.trim().toLowerCase();
+    const list = DATA.drugs.filter((d) => {
+      if (drugCat !== "all" && d.category !== drugCat) return false;
+      if (q && !(d.name.toLowerCase().includes(q) || d.en.toLowerCase().includes(q) || d.metaphor.toLowerCase().includes(q) || d.role.toLowerCase().includes(q))) {
+        return false;
+      }
+      return true;
+    });
+
+    if (!list.length) {
+      grid.innerHTML = `<div class="card"><p class="muted">没有找到匹配的药物，试试输入中文或英文关键词。</p></div>`;
+      return;
+    }
+
+    grid.innerHTML = list.map((d) => {
+      const catChip =
+        d.category === "current" ? "chip-danger" :
+        d.category === "targeted" ? "chip-warn" :
+        d.category === "immune" ? "chip-info" :
+        d.category === "cns" ? "chip-safe" : "chip-primary";
+      return `
+        <article class="drug-card">
+          <div class="card-head" style="margin-bottom: 0;">
+            <div>
+              <h3 style="margin: 0;">${d.name}</h3>
+              <div class="mono muted">${d.en}</div>
+            </div>
+            <span class="chip ${catChip}">${d.categoryLabel}</span>
+          </div>
+          <p style="margin: 0; font-size: 0.88rem; color: var(--ink-secondary);"><strong>临床定位：</strong>${d.role}</p>
+          <div class="drug-metaphor">${d.metaphor}</div>
+          <p style="margin: 0; font-size: 0.86rem; color: var(--ink-secondary);"><strong>常见副作用：</strong>${d.sideEffects}</p>
+          <div class="drug-caution"><strong>💡 居家与配合要点：</strong>${d.careTips}</div>
+        </article>
+      `;
+    }).join("");
+  }
+  renderDrugs();
+
+  $$("#drug-filter-pills .pill-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $$("#drug-filter-pills .pill-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      drugCat = btn.dataset.drugCat;
+      renderDrugs();
+    });
+  });
+
+  $("#drug-search")?.addEventListener("input", (e) => {
+    drugQuery = e.target.value;
+    renderDrugs();
+  });
+
+  /* ==================== Research & Live Daily Feed ==================== */
+  let dailyData = window.ETP_DAILY_FALLBACK || { updatedAtBeijing: "2026-12-09 07:05", papers: [], trials: [] };
+  let liveSub = "trials";
+  let liveQuery = "";
+  let researchTrack = "all";
+
+  function renderLiveFeed() {
+    const grid = $("#live-feed-grid");
+    const papers = dailyData.papers || [];
+    const trials = dailyData.trials || [];
+    const q = liveQuery.trim().toLowerCase();
+
+    $("#live-updated-at").textContent = `最近同步：${dailyData.updatedAtBeijing || "今日 07:05"}（北京时间）`;
+    $("#live-counts").textContent = `PubMed ${papers.length} 篇 · 临床试验 ${trials.length} 项`;
+    if ($("#nav-meta")) {
+      $("#nav-meta").textContent = `每日 07:05 自动更新 · 最近同步 ${dailyData.updatedAtBeijing || "今日"}`;
+    }
+
+    if (liveSub === "papers") {
+      const filtered = papers.filter((p) =>
+        !q || (p.title + " " + p.cnSummary + " " + p.journal).toLowerCase().includes(q)
+      );
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="card"><p class="muted">没有找到匹配的论文，换个关键词试试看。</p></div>`;
+        return;
+      }
+      grid.innerHTML = filtered.map((p) => `
+        <article class="trial-card">
+          <div class="trial-meta">
+            <span class="chip chip-info">PubMed</span>
+            ${(p.topics || []).map((t) => `<span class="chip chip-primary">${escapeHtml(t.label)}</span>`).join("")}
+            <span class="mono muted">${escapeHtml(p.pubDate)}</span>
+          </div>
+          <h3 style="margin: 0; font-size: 0.96rem; line-height: 1.45;">
+            <a href="${escapeHtml(p.url)}" target="_blank" rel="noopener">${escapeHtml(p.title)}</a>
+          </h3>
+          <div class="muted" style="font-size: 0.8rem;">${escapeHtml(p.journal)}${p.authors ? " · " + escapeHtml(p.authors) : ""} · PMID: ${escapeHtml(p.pmid)}</div>
+          <div class="trial-takeaway"><strong>中文要点：</strong>${escapeHtml(p.cnSummary)}</div>
+          ${p.abstractSnippet ? `<p class="muted" style="margin: 0; font-size: 0.8rem;">${escapeHtml(p.abstractSnippet)}</p>` : ""}
+        </article>
+      `).join("");
+      return;
+    }
+
+    const filteredTrials = trials.filter((t) => {
+      if (liveSub === "china-only" && !t.hasChina) return false;
+      if (q && !(t.title + " " + t.nctId + " " + t.cnSummary + " " + (t.interventions || []).join(" ")).toLowerCase().includes(q)) {
+        return false;
+      }
+      return true;
+    });
+
+    if (!filteredTrials.length) {
+      grid.innerHTML = `<div class="card"><p class="muted">没有找到匹配的临床试验，换个关键词或切换到“全部实时临床试验”查看。</p></div>`;
+      return;
+    }
+
+    grid.innerHTML = filteredTrials.map((t) => `
+      <article class="trial-card">
+        <div class="trial-meta">
+          ${t.hasChina ? `<span class="chip china-badge">🇨🇳 含中国中心${t.chinaCities && t.chinaCities.length ? " · " + escapeHtml(t.chinaCities.join("/")) : ""}</span>` : ""}
+          <span class="chip ${t.status === "RECRUITING" ? "chip-safe" : "chip-warn"}">${escapeHtml(t.statusCn)}</span>
+          <span class="chip mono">${escapeHtml(t.nctId)}</span>
+          <span class="chip">${escapeHtml(t.phase)}</span>
+        </div>
+        <h3 style="margin: 0; font-size: 0.96rem; line-height: 1.45;">
+          <a href="${escapeHtml(t.url)}" target="_blank" rel="noopener">${escapeHtml(t.title)}</a>
+        </h3>
+        <div class="muted" style="font-size: 0.8rem;">申办/中心：${escapeHtml(t.sponsor)} · 更新于 ${escapeHtml(t.lastUpdate)}</div>
+        ${t.interventions && t.interventions.length ? `<div class="chip-wrap">${t.interventions.map((iv) => `<span class="chip">${escapeHtml(iv)}</span>`).join("")}</div>` : ""}
+        <div class="trial-takeaway"><strong>核心解读：</strong>${escapeHtml(t.cnSummary)}</div>
+      </article>
+    `).join("");
+  }
+
+  function renderCuratedResearch() {
+    const grid = $("#research-grid");
+    const list = DATA.researchItems.filter((r) => researchTrack === "all" || r.track === researchTrack);
+    grid.innerHTML = list.map((r) => `
+      <article class="trial-card">
+        <div class="trial-meta">
+          <span class="chip ${r.badgeClass}">${r.badge}</span>
+          <span class="chip">${r.trackLabel}</span>
+          <span class="mono muted">${r.year}</span>
+        </div>
+        <h3 style="margin: 0; font-size: 1rem; line-height: 1.45;">${r.title}</h3>
+        <div class="muted" style="font-size: 0.8rem;">来源：${r.source}</div>
+        <div class="chip-wrap">
+          ${r.trialIds.map((id) => `<span class="chip mono">${id}</span>`).join("")}
+        </div>
+        <p class="trial-summary">${r.summary}</p>
+        <div class="trial-takeaway">${r.takeaway}</div>
+      </article>
+    `).join("");
+  }
+  renderCuratedResearch();
+
+  /* Try fetching fresh daily JSON when served over HTTP(S) */
+  fetch("./data/daily-updates.json", { cache: "no-store" })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((json) => {
+      if (json && ((json.papers && json.papers.length) || (json.trials && json.trials.length))) {
+        dailyData = json;
+      }
+      renderLiveFeed();
+    })
+    .catch(() => {
+      renderLiveFeed();
+    });
+
+  $$(".research-mode-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const mode = btn.dataset.rmode;
+      $$(".research-mode-btn").forEach((b) => {
+        const active = b.dataset.rmode === mode;
+        b.className = `btn btn-sm research-mode-btn ${active ? "btn-primary active" : "btn-ghost"}`;
+      });
+      $("#research-live-view").classList.toggle("hidden", mode !== "live");
+      $("#research-curated-view").classList.toggle("hidden", mode !== "curated");
+    });
+  });
+
+  $$("#live-sub-pills .pill-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $$("#live-sub-pills .pill-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      liveSub = btn.dataset.liveSub;
+      renderLiveFeed();
+    });
+  });
+
+  $("#live-search")?.addEventListener("input", (e) => {
+    liveQuery = e.target.value;
+    renderLiveFeed();
+  });
+
+  $$("#research-filter-pills .pill-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $$("#research-filter-pills .pill-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      researchTrack = btn.dataset.track;
+      renderCuratedResearch();
+    });
+  });
+
+  /* ==================== Science & Philosophy Reading Garden ==================== */
+  let featuredReadingIdx = new Date().getDate() % DATA.readings.length;
+  let readingCat = "all";
+
+  function renderFeaturedReading() {
+    const r = DATA.readings[featuredReadingIdx];
+    const card = $("#reading-featured-card");
+    if (!card || !r) return;
+    card.innerHTML = `
+      <div class="chip-wrap">
+        <span class="chip chip-warn">☀ 今日悦读推荐</span>
+        <span class="chip chip-primary">${escapeHtml(r.categoryLabel)}</span>
+        <span class="chip">${escapeHtml(r.readTime)}</span>
+      </div>
+      <h3>${escapeHtml(r.title)}</h3>
+      <div class="muted" style="margin-bottom: 12px;">${escapeHtml(r.figure)}</div>
+      <div class="reading-body">
+        ${r.body.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+      </div>
+      <div class="reading-takeaway">${escapeHtml(r.takeaway)}</div>
+      <div style="margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap;">
+        <button id="next-reading-btn" class="btn btn-warm btn-sm" type="button">换一篇轻松读</button>
+      </div>
+    `;
+    $("#next-reading-btn")?.addEventListener("click", () => {
+      featuredReadingIdx = (featuredReadingIdx + 1) % DATA.readings.length;
+      renderFeaturedReading();
+    });
+  }
+  renderFeaturedReading();
+
+  function renderReadings() {
+    const grid = $("#reading-grid");
+    const list = DATA.readings.filter((r) => readingCat === "all" || r.category === readingCat);
+    grid.innerHTML = list.map((r) => `
+      <article class="reading-card">
+        <div class="chip-wrap">
+          <span class="chip ${r.category === "science" ? "chip-info" : r.category === "east" ? "chip-safe" : "chip-warn"}">${escapeHtml(r.categoryLabel)}</span>
+          <span class="chip">${escapeHtml(r.readTime)}</span>
+        </div>
+        <h3 style="margin: 0; font-size: 1rem;">${escapeHtml(r.title)}</h3>
+        <div class="muted" style="font-size: 0.8rem;">${escapeHtml(r.figure)}</div>
+        ${r.body.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+        <div class="reading-takeaway">${escapeHtml(r.takeaway)}</div>
+      </article>
+    `).join("");
+  }
+  renderReadings();
+
+  $$("#reading-filter-pills .pill-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $$("#reading-filter-pills .pill-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      readingCat = btn.dataset.readCat;
+      renderReadings();
+    });
+  });
+
+  $("#random-reading-btn")?.addEventListener("click", () => {
+    let next = Math.floor(Math.random() * DATA.readings.length);
+    if (next === featuredReadingIdx) next = (next + 1) % DATA.readings.length;
+    featuredReadingIdx = next;
+    renderFeaturedReading();
+    $("#reading-featured-card").scrollIntoView({ behavior: "smooth", block: "center" });
+    showToast("为你换了一篇轻松有趣的小故事 ☕");
+  });
+
+  /* ==================== FAQ ==================== */
+  $("#faq-list").innerHTML = DATA.faqs.map((item, i) => `
+    <details class="faq-item"${i === 0 ? " open" : ""}>
+      <summary>${item.q}</summary>
+      <div class="faq-body">${item.a}</div>
+    </details>
+  `).join("");
+
+  /* ==================== Local Health & Question Log ==================== */
+  const logStorageKey = "etp_care_logs_v1";
+  let logs = JSON.parse(localStorage.getItem(logStorageKey) || "[]");
+  const dateInput = $("#log-date");
+  if (dateInput) dateInput.value = todayKey();
+
+  function renderLogs() {
+    const list = $("#log-list");
+    if (!logs.length) {
+      list.innerHTML = `<p class="muted" style="margin: 0;">还没有记录。可以把每次化验的 ANC、血小板、奈拉滨/PD-1 体感或查房想问教授的问题记在这里，方便随时翻看和发给家人。</p>`;
+      return;
+    }
+    list.innerHTML = logs.map((entry, idx) => `
+      <div class="log-entry">
+        <div class="log-entry-head">
+          <strong>${escapeHtml(entry.date)}${entry.temp ? ` · 体温 ${escapeHtml(entry.temp)}℃` : ""}</strong>
+          <button class="btn btn-ghost btn-sm delete-log-btn" data-idx="${idx}" type="button">删除</button>
+        </div>
+        <div class="chip-wrap" style="margin-bottom: 6px;">
+          ${entry.wbc ? `<span class="chip mono">WBC ${escapeHtml(entry.wbc)}</span>` : ""}
+          ${entry.anc ? `<span class="chip mono">ANC ${escapeHtml(entry.anc)}</span>` : ""}
+          ${entry.plt ? `<span class="chip mono">PLT ${escapeHtml(entry.plt)}</span>` : ""}
+        </div>
+        ${entry.note ? `<div style="font-size: 0.88rem; color: var(--ink-secondary); white-space: pre-wrap;">${escapeHtml(entry.note)}</div>` : ""}
+      </div>
+    `).join("");
+
+    $$(".delete-log-btn", list).forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const i = Number(btn.dataset.idx);
+        logs.splice(i, 1);
+        localStorage.setItem(logStorageKey, JSON.stringify(logs));
+        renderLogs();
+        showToast("已删除该条记录");
+      });
+    });
+  }
+  renderLogs();
+
+  $("#log-form")?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const entry = {
+      date: $("#log-date").value || todayKey(),
+      temp: $("#log-temp").value.trim(),
+      wbc: $("#log-wbc").value.trim(),
+      anc: $("#log-anc").value.trim(),
+      plt: $("#log-plt").value.trim(),
+      note: $("#log-note").value.trim()
+    };
+    if (!entry.temp && !entry.wbc && !entry.anc && !entry.plt && !entry.note) {
+      showToast("请至少填写一项血象、体温或备忘内容");
+      return;
+    }
+    logs.unshift(entry);
+    localStorage.setItem(logStorageKey, JSON.stringify(logs));
+    $("#log-temp").value = "";
+    $("#log-wbc").value = "";
+    $("#log-anc").value = "";
+    $("#log-plt").value = "";
+    $("#log-note").value = "";
+    renderLogs();
+    showToast("已保存到本机备忘本");
+  });
+
+  $("#copy-logs-btn")?.addEventListener("click", async () => {
+    if (!logs.length) {
+      showToast("当前还没有可复制的记录");
+      return;
+    }
+    const text = logs.map((e) => {
+      const labs = [
+        e.temp ? `体温 ${e.temp}℃` : "",
+        e.wbc ? `WBC ${e.wbc}` : "",
+        e.anc ? `ANC ${e.anc}` : "",
+        e.plt ? `PLT ${e.plt}` : ""
+      ].filter(Boolean).join(" | ");
+      return `【${e.date}】${labs ? " " + labs : ""}${e.note ? "\n备注：" + e.note : ""}`;
+    }).join("\n\n");
+
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast("已复制全部记录，可直接粘贴到微信发给家人或医生");
+    } catch {
+      showToast("复制失败，请手动选中记录复制");
+    }
+  });
+})();
+
+  </script>
+</body>
+</html>
