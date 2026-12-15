@@ -1,5 +1,5 @@
 {
-  "updatedAtBeijing": "2026-12-14 18:40",
+  "updatedAtBeijing": "2026-12-16 00:43",
   "scheduleNote": "每天北京时间 07:05 自动同步 PubMed 与 ClinicalTrials.gov",
   "sourceStatus": "live",
   "papers": [
@@ -332,33 +332,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07623681"
     },
     {
-      "nctId": "NCT05995028",
-      "title": "Universal 4SCAR7U Targeting CD7-positive Malignancies",
-      "status": "NOT_YET_RECRUITING",
-      "statusCn": "即将招募",
-      "phase": "PHASE1",
-      "lastUpdate": "2026-11-02",
-      "sponsor": "Shenzhen Geno-Immune Medical Institute",
-      "interventions": [
-        "Universal CD7-specific CAR gene-engineered T cells"
-      ],
-      "countries": [
-        "China"
-      ],
-      "hasChina": true,
-      "chinaCities": [
-        "Shenzhen"
-      ],
-      "topics": [
-        {
-          "key": "cart",
-          "label": "CD7 / CD5 CAR-T"
-        }
-      ],
-      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
-      "url": "https://clinicaltrials.gov/study/NCT05995028"
-    },
-    {
       "nctId": "NCT04033302",
       "title": "Multi-CAR T Cell Therapy Targeting CD7-positive Malignancies",
       "status": "NOT_YET_RECRUITING",
@@ -384,6 +357,33 @@
       ],
       "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT04033302"
+    },
+    {
+      "nctId": "NCT05995028",
+      "title": "Universal 4SCAR7U Targeting CD7-positive Malignancies",
+      "status": "NOT_YET_RECRUITING",
+      "statusCn": "即将招募",
+      "phase": "PHASE1",
+      "lastUpdate": "2026-11-02",
+      "sponsor": "Shenzhen Geno-Immune Medical Institute",
+      "interventions": [
+        "Universal CD7-specific CAR gene-engineered T cells"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Shenzhen"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT05995028"
     },
     {
       "nctId": "NCT07220993",
