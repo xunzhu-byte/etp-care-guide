@@ -1,8 +1,28 @@
 {
-  "updatedAtBeijing": "2026-12-18 10:09",
+  "updatedAtBeijing": "2026-12-19 10:00",
   "scheduleNote": "每天北京时间 07:05 自动同步 PubMed 与 ClinicalTrials.gov",
   "sourceStatus": "live",
   "papers": [
+    {
+      "pmid": "43206511",
+      "title": "Decitabine-induced CD38 upregulation augments daratumumab activity in xenograft T-cell acute lymphoblastic leukemia.",
+      "journal": "Leukemia",
+      "pubDate": "2026-Dec-17",
+      "authors": "Heymann J, Wurm AA, Thömke MP et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206511/",
+      "topics": [
+        {
+          "key": "immune",
+          "label": "PD-1 / 单抗免疫"
+        },
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        }
+      ],
+      "cnSummary": "评估 CD38 单抗达雷妥尤单抗联合治疗的增效价值。点击标题可直达官方原文详情。",
+      "abstractSnippet": ""
+    },
     {
       "pmid": "43171257",
       "title": "Acute lymphoblastic leukemia in adolescents and young adults: improving outcomes beyond the use of pediatric regimens.",
@@ -166,22 +186,6 @@
       ],
       "cnSummary": "围绕「移植与 MRD 管理」方向报告最新临床或分子机制进展。点击标题可直达官方原文详情。",
       "abstractSnippet": "Chromosomal microarray analysis (CMA) detects copy-number alterations and copy-neutral loss of heterozygosity (cnLOH), but the CMA landscape of adult T-ALL has been described in few cohorts. Day +70 measurable residual disease (MRD) is a surrogate marker of early treatment response, available only after induction. Thir…"
-    },
-    {
-      "pmid": "42908440",
-      "title": "In vivo efficacy of the novel anti-microtubule inhibitor E7130 in preclinical models of early T-cell precursor acute lymphoblastic leukemia.",
-      "journal": "Haematologica",
-      "pubDate": "2026-Oct-22",
-      "authors": "Smith CM, Cofini D, Toscan CE et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42908440/",
-      "topics": [
-        {
-          "key": "general",
-          "label": "ETP-ALL 前沿研究"
-        }
-      ],
-      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
-      "abstractSnippet": "Not available."
     }
   ],
   "trials": [
@@ -332,33 +336,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07623681"
     },
     {
-      "nctId": "NCT05995028",
-      "title": "Universal 4SCAR7U Targeting CD7-positive Malignancies",
-      "status": "NOT_YET_RECRUITING",
-      "statusCn": "即将招募",
-      "phase": "PHASE1",
-      "lastUpdate": "2026-11-02",
-      "sponsor": "Shenzhen Geno-Immune Medical Institute",
-      "interventions": [
-        "Universal CD7-specific CAR gene-engineered T cells"
-      ],
-      "countries": [
-        "China"
-      ],
-      "hasChina": true,
-      "chinaCities": [
-        "Shenzhen"
-      ],
-      "topics": [
-        {
-          "key": "cart",
-          "label": "CD7 / CD5 CAR-T"
-        }
-      ],
-      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
-      "url": "https://clinicaltrials.gov/study/NCT05995028"
-    },
-    {
       "nctId": "NCT04033302",
       "title": "Multi-CAR T Cell Therapy Targeting CD7-positive Malignancies",
       "status": "NOT_YET_RECRUITING",
@@ -384,6 +361,33 @@
       ],
       "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT04033302"
+    },
+    {
+      "nctId": "NCT05995028",
+      "title": "Universal 4SCAR7U Targeting CD7-positive Malignancies",
+      "status": "NOT_YET_RECRUITING",
+      "statusCn": "即将招募",
+      "phase": "PHASE1",
+      "lastUpdate": "2026-11-02",
+      "sponsor": "Shenzhen Geno-Immune Medical Institute",
+      "interventions": [
+        "Universal CD7-specific CAR gene-engineered T cells"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Shenzhen"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT05995028"
     },
     {
       "nctId": "NCT07220993",
