@@ -1,8 +1,24 @@
 {
-  "updatedAtBeijing": "2026-12-25 11:00",
+  "updatedAtBeijing": "2026-12-26 10:55",
   "scheduleNote": "每天北京时间 07:05 自动同步 PubMed 与 ClinicalTrials.gov",
   "sourceStatus": "live",
   "papers": [
+    {
+      "pmid": "43241330",
+      "title": "Treating a Young Adult Jehovah's Witness With Early T-Cell Precursor Acute Lymphoblastic Leukemia.",
+      "journal": "J Pediatr Hematol Oncol",
+      "pubDate": "2026-Dec-25",
+      "authors": "Ho CY, Hou MH, Yu TY et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241330/",
+      "topics": [
+        {
+          "key": "general",
+          "label": "ETP-ALL 前沿研究"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Acute lymphoblastic leukemia (ALL) treatment often requires blood transfusion, posing clinical challenges for Jehovah's Witness (JW) patients due to religious beliefs. A 19-year-old JW with early T-cell precursor ALL successfully completed pediatric-type chemotherapy without transfusions via hematopoietic growth factor…"
+    },
     {
       "pmid": "43206511",
       "title": "Decitabine-induced CD38 upregulation augments daratumumab activity in xenograft T-cell acute lymphoblastic leukemia.",
@@ -170,22 +186,6 @@
       ],
       "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
       "abstractSnippet": "Chronic myeloid leukemia (CML) is a BCR::ABL1-positive myeloid neoplasm characterized by the Philadelphia chromosome resulting from t(9;22)(q34;q11.2). Although tyrosine kinase inhibitors (TKIs) have substantially improved outcomes in chronic-phase CML, progression to blast phase remains an important feature of advance…"
-    },
-    {
-      "pmid": "42942121",
-      "title": "Copy-Number Alterations and Copy-Neutral Loss of Heterozygosity in Adult T-ALL: A Descriptive Study in Relation to Day +70 MRD.",
-      "journal": "Int J Mol Sci",
-      "pubDate": "2026-Oct-21",
-      "authors": "Risinskaya N, Starchenko S, Abdulpatakhov A et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42942121/",
-      "topics": [
-        {
-          "key": "transplant",
-          "label": "移植与 MRD 管理"
-        }
-      ],
-      "cnSummary": "围绕「移植与 MRD 管理」方向报告最新临床或分子机制进展。点击标题可直达官方原文详情。",
-      "abstractSnippet": "Chromosomal microarray analysis (CMA) detects copy-number alterations and copy-neutral loss of heterozygosity (cnLOH), but the CMA landscape of adult T-ALL has been described in few cohorts. Day +70 measurable residual disease (MRD) is a surrogate marker of early treatment response, available only after induction. Thir…"
     }
   ],
   "trials": [
