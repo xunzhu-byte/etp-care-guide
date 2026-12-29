@@ -1,8 +1,32 @@
 {
-  "updatedAtBeijing": "2026-12-28 10:46",
+  "updatedAtBeijing": "2026-12-29 12:37",
   "scheduleNote": "每天北京时间 07:05 自动同步 PubMed 与 ClinicalTrials.gov",
   "sourceStatus": "live",
   "papers": [
+    {
+      "pmid": "43247924",
+      "title": "Preclinical evaluation of combination chemo-cellular therapy using ex vivo expanded gamma delta T cells with azacitidine and venetoclax for T-cell acute lymphoblastic leukemia.",
+      "journal": "Front Immunol",
+      "pubDate": "2026",
+      "authors": "Schiaffino Bustamante AY, Branella GM, Skafida M et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43247924/",
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        },
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Relapsed/refractory (R/R) T-cell acute lymphoblastic leukemia (T-ALL) is associated with poor clinical outcomes, with many patients unable to achieve remission prior to hematopoietic stem cell transplantation (HSCT). Allogeneic gamma delta (γδ) T cells represent a promising cellular immunotherapy platform due to their …"
+    },
     {
       "pmid": "43241330",
       "title": "Treating a Young Adult Jehovah's Witness With Early T-Cell Precursor Acute Lymphoblastic Leukemia.",
@@ -166,26 +190,6 @@
       ],
       "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
       "abstractSnippet": "CD7 and CD19 chimeric antigen receptor T-cell (CAR-T) therapies induce high remission in T-cell acute lymphoblastic leukemia; however, clinical outcomes of CD7 CAR-T therapy are less favorable compared with those of CD19 CAR-T therapy due to profound immune dysfunction, elevated infection, and non-relapse mortality (NR…"
-    },
-    {
-      "pmid": "42960313",
-      "title": "Chronic Myeloid Leukemia Progressing to Early T-Cell Precursor Lymphoblastic Blast Phase Following Treatment Default: An Integrated Morphologic, Immunophenotypic, Cytogenetic, and Molecular Case Report.",
-      "journal": "Cureus",
-      "pubDate": "2026-Sep",
-      "authors": "Cherukuru S, Prakashrao S, J S et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42960313/",
-      "topics": [
-        {
-          "key": "cart",
-          "label": "CD7 / CD5 CAR-T"
-        },
-        {
-          "key": "pathway",
-          "label": "表观与通路靶向"
-        }
-      ],
-      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
-      "abstractSnippet": "Chronic myeloid leukemia (CML) is a BCR::ABL1-positive myeloid neoplasm characterized by the Philadelphia chromosome resulting from t(9;22)(q34;q11.2). Although tyrosine kinase inhibitors (TKIs) have substantially improved outcomes in chronic-phase CML, progression to blast phase remains an important feature of advance…"
     }
   ],
   "trials": [
