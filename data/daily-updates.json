@@ -1,8 +1,24 @@
 {
-  "updatedAtBeijing": "2026-12-29 12:37",
+  "updatedAtBeijing": "2026-12-30 11:28",
   "scheduleNote": "每天北京时间 07:05 自动同步 PubMed 与 ClinicalTrials.gov",
   "sourceStatus": "live",
   "papers": [
+    {
+      "pmid": "43252062",
+      "title": "An Unusual Cytogenetic Landscape in Early T-Cell Precursor Acute Lymphoblastic Leukemia/Lymphoma (ETP-ALL).",
+      "journal": "Case Rep Hematol",
+      "pubDate": "2026",
+      "authors": "Song SG, Gomez AS, Akhtar Z et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252062/",
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Early T-cell precursor acute lymphoblastic leukemia/lymphoma (ETP-ALL) is a high-risk leukemia subtype characterized by distinct immunophenotypic features and a high level of heterogeneous genomic mutational complexity. We report the case of a 26-year-old Hispanic male who presented with profound pancytopenia. Bone mar…"
+    },
     {
       "pmid": "43247924",
       "title": "Preclinical evaluation of combination chemo-cellular therapy using ex vivo expanded gamma delta T cells with azacitidine and venetoclax for T-cell acute lymphoblastic leukemia.",
@@ -174,22 +190,6 @@
       ],
       "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
       "abstractSnippet": ""
-    },
-    {
-      "pmid": "42974506",
-      "title": "Distinct cellular dynamics following CD19 and CD7 CAR-T therapies revealed by high-dimensional CyTOF analysis and impact on clinical outcomes.",
-      "journal": "J Transl Int Med",
-      "pubDate": "2026-Oct",
-      "authors": "Zhou Z, Ding Y, Liu Z et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42974506/",
-      "topics": [
-        {
-          "key": "cart",
-          "label": "CD7 / CD5 CAR-T"
-        }
-      ],
-      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
-      "abstractSnippet": "CD7 and CD19 chimeric antigen receptor T-cell (CAR-T) therapies induce high remission in T-cell acute lymphoblastic leukemia; however, clinical outcomes of CD7 CAR-T therapy are less favorable compared with those of CD19 CAR-T therapy due to profound immune dysfunction, elevated infection, and non-relapse mortality (NR…"
     }
   ],
   "trials": [
@@ -340,33 +340,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07623681"
     },
     {
-      "nctId": "NCT04033302",
-      "title": "Multi-CAR T Cell Therapy Targeting CD7-positive Malignancies",
-      "status": "NOT_YET_RECRUITING",
-      "statusCn": "即将招募",
-      "phase": "PHASE1 / PHASE2",
-      "lastUpdate": "2026-11-02",
-      "sponsor": "Shenzhen Geno-Immune Medical Institute",
-      "interventions": [
-        "CD7-specific CAR gene-engineered T cells"
-      ],
-      "countries": [
-        "China"
-      ],
-      "hasChina": true,
-      "chinaCities": [
-        "Shenzhen"
-      ],
-      "topics": [
-        {
-          "key": "cart",
-          "label": "CD7 / CD5 CAR-T"
-        }
-      ],
-      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
-      "url": "https://clinicaltrials.gov/study/NCT04033302"
-    },
-    {
       "nctId": "NCT05995028",
       "title": "Universal 4SCAR7U Targeting CD7-positive Malignancies",
       "status": "NOT_YET_RECRUITING",
@@ -392,6 +365,33 @@
       ],
       "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT05995028"
+    },
+    {
+      "nctId": "NCT04033302",
+      "title": "Multi-CAR T Cell Therapy Targeting CD7-positive Malignancies",
+      "status": "NOT_YET_RECRUITING",
+      "statusCn": "即将招募",
+      "phase": "PHASE1 / PHASE2",
+      "lastUpdate": "2026-11-02",
+      "sponsor": "Shenzhen Geno-Immune Medical Institute",
+      "interventions": [
+        "CD7-specific CAR gene-engineered T cells"
+      ],
+      "countries": [
+        "China"
+      ],
+      "hasChina": true,
+      "chinaCities": [
+        "Shenzhen"
+      ],
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
+      "url": "https://clinicaltrials.gov/study/NCT04033302"
     },
     {
       "nctId": "NCT07220993",
