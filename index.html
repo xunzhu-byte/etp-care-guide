@@ -277,12 +277,12 @@ a:hover {
 .tab {
   flex: 0 0 auto;
   font-family: inherit;
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 500;
   color: var(--ink-muted);
   background: transparent;
   border: 1px solid transparent;
-  padding: 7px 14px;
+  padding: 6px 11px;
   border-radius: 10px;
   cursor: pointer;
   transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
@@ -1192,6 +1192,190 @@ details.faq-item .faq-body {
   border-color: var(--danger-border);
 }
 
+/* ==================== Clinical Tracker & Transplant Decision ==================== */
+.profile-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.meta-tile {
+  background: var(--bg);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 11px 13px;
+}
+
+.meta-tile .meta-k {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  margin-bottom: 3px;
+}
+
+.meta-tile .meta-v {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.chart-wrap {
+  background: var(--bg);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 14px 12px 10px;
+  margin: 12px 0 14px;
+  overflow-x: auto;
+}
+
+.chart-wrap svg {
+  width: 100%;
+  min-width: 540px;
+  height: auto;
+  display: block;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+  margin-top: 8px;
+  padding: 0 4px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-swatch {
+  width: 14px;
+  height: 3px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.data-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  min-width: 680px;
+}
+
+.data-table th,
+.data-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-soft);
+  vertical-align: top;
+}
+
+.data-table th {
+  background: var(--surface-alt);
+  color: var(--ink);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table tr.highlight-row td {
+  background: var(--primary-soft);
+}
+
+.lab-grid-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+.lab-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: var(--bg);
+  border: 1px solid var(--border-soft);
+  font-size: 0.85rem;
+}
+
+.lab-name {
+  color: var(--ink-secondary);
+  font-weight: 500;
+}
+
+.lab-val {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 700;
+  color: var(--ink);
+  text-align: right;
+}
+
+.lab-val.flag-up {
+  color: var(--danger-ink);
+}
+
+.lab-val.flag-down {
+  color: var(--warn-ink);
+}
+
+.lab-val.flag-ok {
+  color: var(--safe-ink);
+}
+
+.center-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.center-card.center-pkuph {
+  border-top: 3px solid var(--primary);
+}
+
+.center-card.center-aerospace {
+  border-top: 3px solid var(--accent);
+}
+
+.pending-box {
+  background: var(--warn-bg);
+  border: 1px dashed var(--warn-border);
+  border-radius: var(--radius-sm);
+  padding: 13px 15px;
+  margin-top: 10px;
+}
+
+.action-date-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-bottom: 4px;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .grid-main,
@@ -1199,6 +1383,7 @@ details.faq-item .faq-body {
   .grid-3,
   .roadmap,
   .journey-steps,
+  .profile-meta-grid,
   .calc-grid,
   .meal-grid {
     grid-template-columns: 1fr;
@@ -1285,6 +1470,7 @@ details.faq-item .faq-body {
       <nav class="nav-bar" aria-label="主导航">
         <div class="tabs" role="tablist">
           <button class="tab active" data-tab="home" role="tab" aria-selected="true">首页与鼓励</button>
+          <button class="tab" data-tab="tracker" role="tab" aria-selected="false">病情追踪与移植决策</button>
           <button class="tab" data-tab="infection" role="tab" aria-selected="false">防感染指南</button>
           <button class="tab" data-tab="diet" role="tab" aria-selected="false">合理饮食</button>
           <button class="tab" data-tab="exercise" role="tab" aria-selected="false">休息与运动</button>
@@ -1293,7 +1479,7 @@ details.faq-item .faq-body {
           <button class="tab" data-tab="reading" role="tab" aria-selected="false">科学哲学悦读</button>
           <button class="tab" data-tab="support" role="tab" aria-selected="false">心灵驿站与记录</button>
         </div>
-        <div class="nav-meta" id="nav-meta">每日早 07:05 自动更新</div>
+        <div class="nav-meta" id="nav-meta">病历更新至 2026-12-31（第二阶段治疗中）· 科研每日自动同步</div>
       </nav>
     </header>
 
@@ -1304,51 +1490,55 @@ details.faq-item .faq-body {
           <div class="stack">
             <!-- Daily Warm Encouragement -->
             <div class="encourage-hero">
-              <div class="encourage-label">☀ 今日份力量 · 写给正在勇敢闯关的姐夫</div>
+              <div class="encourage-label">☀ 今日份力量 · 写给正在勇敢进行第二阶段治疗的郭福森（姐夫）</div>
               <p id="encourage-quote" class="encourage-quote"></p>
               <p id="encourage-note" class="encourage-note"></p>
               <div class="encourage-actions">
                 <button id="next-quote-btn" class="btn btn-warm" type="button">换一句暖心话</button>
-                <button class="btn btn-primary quick-jump" data-jump="reading" type="button">读一则轻松的科学/哲学小故事</button>
-                <button id="go-letter-btn" class="btn btn-ghost" type="button">读《写给姐夫的一封信》</button>
+                <button class="btn btn-primary quick-jump" data-jump="tracker" type="button">📋 查看 12-31 病情追踪与双中心移植决策</button>
+                <button class="btn btn-ghost quick-jump" data-jump="reading" type="button">读科学/哲学小故事</button>
+                <button id="go-letter-btn" class="btn btn-ghost" type="button">读一封信</button>
               </div>
             </div>
 
             <!-- Personalized Treatment Journey Card -->
             <article class="card">
               <div class="card-head">
-                <h2>🧭 姐夫的闯关足迹与当前护航重点</h2>
-                <span class="chip chip-primary">北大人民医院 · 精准破局阶段</span>
+                <h2>🧭 闯关足迹与当前护航重点（更新至 2026-12-31）</h2>
+                <span class="chip chip-primary">第二阶段治疗进行中 · 乘胜追击冲 CR</span>
               </div>
               <p>
-                你已经极其勇敢地走过了前面几段硬仗，现在站在全国血液病最顶尖的<strong>北京大学人民医院</strong>（国家血液系统疾病临床医学研究中心、全球半相合移植“北京方案”发源地）。换组合不是推倒重来，而是顶级专家根据细胞脾气为你切换全新机制的精准武器：
+                从 2026 年 5 月确诊 ETP-LBL/ALL 至今，你已稳健完成浙一前 6 疗程与北人第 7 疗程！<strong>12月23日 PET/CT 显示头颈部完全清除、纵隔 3A 区降至 1.7 达标、肠系膜核心残灶缩至 0.8×0.5 cm（SUVmax 9.0→5.3）</strong>。目前正稳步进行<strong>第二阶段巩固治疗</strong>，为进一步清零残灶、平稳衔接异基因造血干细胞移植打下最坚实基础：
               </p>
               <div class="journey-steps">
                 <div class="journey-step">
                   <span class="chip chip-safe">已稳稳扛过</span>
-                  <h4>4 疗程 Hyper-CVAD</h4>
-                  <p>完成了高强度 A/B 交替经典强化洗礼，积累了宝贵的耐受与病灶反应资料。</p>
+                  <h4>前期浙一 6 疗程（含 Hyper-CVAD）</h4>
+                  <p>05-26 至 11-09 纵隔 SUVmax 从 43.6 降至 5.2，头颈从 41.1 降至 2.4；因肠系膜残灶（9.0）转入北人。</p>
                 </div>
                 <div class="journey-step">
-                  <span class="chip chip-safe">已稳稳扛过</span>
-                  <h4>浙大特色 ETP 方案</h4>
-                  <p>针对 ETP-ALL 独特的髓系/凋亡特征完成精准探路与持续压制。</p>
+                  <span class="chip chip-safe">第7疗显著缩瘤</span>
+                  <h4>北人新方案首轮（11-20 ~ 12-15）</h4>
+                  <p>索托克拉 + PD-1 + MTX + 阿糖胞苷强化，住院 25 天未输红细胞；12-23 PET 头颈清零、纵隔 1.7 达标！</p>
                 </div>
                 <div class="journey-step current">
-                  <span class="chip chip-primary">当前核心阵地</span>
-                  <h4>北大人民医院：奈拉滨 + 克拉屈滨 + 索托克拉 + PD-1</h4>
-                  <p>T 细胞专攻核苷类 + 静止期细胞清扫 + 新一代 BCL-2 口服靶向 + 解除免疫刹车四路精准协同！</p>
+                  <span class="chip chip-primary">正在进行中</span>
+                  <h4>第二阶段治疗 & 移植进仓衔接</h4>
+                  <p>乘胜巩固压低肠系膜微量残灶，同步衔接双中心排仓与女儿郭一凡亲属半相合移植准备！</p>
                 </div>
               </div>
 
               <div class="divider"></div>
-              <h3>当前方案最贴身的 4 个日常观察重点</h3>
+              <h3>当前休整与等仓期最贴身的 4 个护理重点</h3>
               <ul class="clean-list">
-                <li><strong>① 口服索托克拉（百悦达®）黄金铁律：</strong>每天固定时间<strong>随餐整片温水吞服</strong>（绝不掰开嚼碎）；<strong>严禁吃西柚、柚子、杨桃、苦橙酱</strong>；漏服 ≤8 小时可随餐补服、&gt;8 小时跳过不吃双倍、吐了不补服；<strong>若同时用伏立康唑/泊沙康唑等抗真菌药，必须确认医生已下调索托克拉剂量</strong>；起始/加量期多喝温水防肿瘤溶解！</li>
-                <li><strong>② 奈拉滨（Nelarabine）神经信号早报告：</strong>用药期及停药后 2 周内，留意是否出现明显嗜睡、手脚麻木突然加重、走路发飘或视物模糊，一有苗头立刻告诉管床医生。</li>
-                <li><strong>③ PD-1 单抗免疫信号（irAEs）早识别：</strong>PD-1 松开免疫刹车后，如出现<strong>新发干咳/气短、腹泻次数明显增多、大片皮疹瘙痒或不明原因乏力水肿</strong>，及时反馈医生（早期处理非常可控）。</li>
-                <li><strong>④ 克拉屈滨 + 强化期防感染与病毒预防：</strong>中性粒细胞和淋巴细胞恢复较慢，严格遵医嘱吃齐防病毒（阿昔洛韦等）、防肺孢子菌（复方新诺明）与抗真菌药，并守好体温红线。</li>
+                <li><strong>① 口服索托克拉（百悦达®）黄金铁律：</strong>固定时间<strong>随餐整片温水吞服</strong>（不掰不嚼）；<strong>严禁西柚/柚子/杨桃/苦橙酱</strong>；漏服 ≤8 小时随餐补服、&gt;8 小时跳过不吃双倍、吐了不补服；合用伏立康唑/泊沙康唑等抗真菌药务必核对减量。</li>
+                <li><strong>② 皮肤轻微毛囊炎/痤疮护理：</strong>考虑阿糖胞苷反应及闷汗所致，坚持<strong>碘伏局部涂抹消毒、保持透气干爽、绝不抓挠挤压</strong>防破溃感染。</li>
+                <li><strong>③ 轻度高凝 & 右上臂 PICC 防血栓：</strong>12-22 凝血示 FIB 464.23↑、D-二聚体 696.53↑，每天喝足温水，坚持右上臂 PICC 侧温柔握球操，观察上肢无肿胀酸痛。</li>
+                <li><strong>④ 淋巴细胞偏低（0.36↓）+ 阑尾粪石/肛瘘史防感染：</strong>虽中性粒细胞已达标（2.29），但细胞免疫仍偏弱，守好防病毒/PCP 预防用药、软便通畅与肛周温水清洗；同时留意 PD-1 免疫信号（干咳气短/腹泻/皮疹）。</li>
               </ul>
+              <div style="margin-top: 14px;">
+                <button class="btn btn-primary quick-jump" data-jump="tracker" type="button">展开完整 5 次影像对比、检验动态与双中心移植决策表 →</button>
+              </div>
             </article>
 
             <!-- Understanding ETP-ALL Clearly & Gently -->
@@ -1444,8 +1634,9 @@ details.faq-item .faq-body {
             <div class="card card-safe">
               <h3>快速导航：现在最想查什么？</h3>
               <div class="filter-pills" style="margin-top: 10px;">
+                <button class="pill-btn quick-jump" data-jump="tracker" type="button">📋 病情追踪与移植决策</button>
                 <button class="pill-btn quick-jump" data-jump="infection" type="button">测血象安全灯</button>
-                <button class="pill-btn quick-jump" data-jump="drugs" type="button">查索托克拉 / 奈拉滨 / PD-1</button>
+                <button class="pill-btn quick-jump" data-jump="drugs" type="button">查索托克拉 / PD-1 / MTX</button>
                 <button class="pill-btn quick-jump" data-jump="research" type="button">看今日最新科研与临床</button>
                 <button class="pill-btn quick-jump" data-jump="diet" type="button">索托克拉忌口与食谱</button>
                 <button class="pill-btn quick-jump" data-jump="support" type="button">记血象与问诊备忘</button>
@@ -1455,7 +1646,166 @@ details.faq-item .faq-body {
         </div>
       </section>
 
-      <!-- ==================== TAB 2: INFECTION PREVENTION ==================== -->
+      <!-- ==================== TAB 2: CLINICAL TRACKER & TRANSPLANT DECISION ==================== -->
+      <section id="panel-tracker" class="panel hidden">
+        <div class="section-intro">
+          <h2>📋 郭福森 · 病情纵向追踪与双中心移植决策中心（更新至 2026-12-31 · 第二阶段治疗中）</h2>
+          <p>完整整合前 6 疗程历史基线、北人第 7 疗程（索托克拉+PD-1+MTX+阿糖胞苷）最新疗效、当前第二阶段治疗动态、5 次影像纵向对比、12月检验动态及北人 vs 北航双中心移植比选。</p>
+        </div>
+
+        <!-- 1. Patient Baseline & Cycle 7 / Stage 2 Overview -->
+        <div class="card" style="margin-bottom: 18px;">
+          <div class="card-head">
+            <h2>一、患者基线、第 7 疗程概况与当前第二阶段治疗</h2>
+            <div class="chip-wrap">
+              <span class="chip chip-primary">ETP-LBL/ALL · 2026年5月确诊</span>
+              <span class="chip chip-safe">目前第二阶段治疗进行中</span>
+            </div>
+          </div>
+          <div id="tracker-patient-meta" class="profile-meta-grid"></div>
+          <div class="grid-2" style="margin-top: 14px;">
+            <div class="meta-tile">
+              <span class="meta-k">前期历史轨迹（完整保留 · 浙一 1–6 疗程）</span>
+              <p id="tracker-prior-six" style="margin: 4px 0 0; font-size: 0.87rem; color: var(--ink-secondary);"></p>
+            </div>
+            <div class="meta-tile" style="background: var(--primary-soft); border-color: var(--primary);">
+              <span class="meta-k" style="color: var(--primary); font-weight: 700;">第 7 疗程（北人首轮）→ 当前第二阶段巩固治疗（进行中）</span>
+              <div id="tracker-cycle7" style="margin-top: 4px; font-size: 0.87rem; color: var(--ink-secondary);"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Longitudinal Imaging & SUVmax Trend -->
+        <div class="card" style="margin-bottom: 18px;">
+          <div class="card-head">
+            <h2>二、影像学纵向对比（05-26 基线 → 12-23 第 7 疗后 PET/CT）</h2>
+            <div class="chip-wrap">
+              <span class="chip chip-safe">综合评效：PR（Deauville 4–5 分）</span>
+              <span class="chip chip-info">12-23 肝本底 2.6 / 纵隔血池 1.4</span>
+            </div>
+          </div>
+          <p class="muted">从 5 月治疗前基线到 12 月 23 日第 7 疗后复查：头颈完全清除（41.1 → 阴性），纵隔 3A 区代谢降至 1.7（低于肝本底达标），腹盆肠系膜核心残灶进一步缩至 0.8×0.5 cm（SUVmax 9.0 → 5.3）。</p>
+
+          <div class="chart-wrap">
+            <div id="suvmax-svg-container"></div>
+            <div id="suvmax-legend" class="chart-legend"></div>
+          </div>
+
+          <div class="data-table-wrap">
+            <table class="data-table" aria-label="影像学5节点纵向对比表">
+              <thead>
+                <tr>
+                  <th style="width: 118px;">时间与检查</th>
+                  <th style="width: 18%;">头颈部</th>
+                  <th style="width: 22%;">胸部 / 纵隔</th>
+                  <th style="width: 26%;">腹盆腔（肠系膜核心灶）</th>
+                  <th style="width: 16%;">骨骼 / 颅脑 & 评效</th>
+                </tr>
+              </thead>
+              <tbody id="imaging-table-body"></tbody>
+            </table>
+          </div>
+
+          <div class="divider"></div>
+          <h3>⚠️ 12-23 PET/CT 提示的进仓前伴随发现（重点关注）</h3>
+          <div id="pre-transplant-findings" class="grid-3" style="margin-top: 10px;"></div>
+        </div>
+
+        <!-- 3. Recent Labs & Bone Marrow Dynamics -->
+        <div class="card" style="margin-bottom: 18px;">
+          <div class="card-head">
+            <h2>三、近期检验与骨穿指标动态（2026-12-14 至 2026-12-24）</h2>
+            <span class="chip chip-safe">血象稳健达标 · 营养合成显著回升</span>
+          </div>
+          <div class="grid-2" style="margin-top: 10px;">
+            <div class="stack">
+              <div class="meta-tile">
+                <div class="card-head" style="margin-bottom: 6px;">
+                  <h3 style="margin: 0;">1. 生化与营养恢复（12-14 住院 vs 12-22 门诊 · 清河医院）</h3>
+                  <span class="chip chip-safe">显著好转</span>
+                </div>
+                <div class="muted" style="font-size: 0.8rem; margin-bottom: 6px;">营养与肝脏合成指标</div>
+                <div id="lab-biochem-nutrition" class="lab-grid-list"></div>
+                <div class="muted" style="font-size: 0.8rem; margin: 10px 0 6px;">肝肾功能与电解质</div>
+                <div id="lab-biochem-organ" class="lab-grid-list"></div>
+                <div class="muted" style="font-size: 0.8rem; margin: 10px 0 6px;">重点监测指标（未打升白针）</div>
+                <div id="lab-biochem-watch" class="lab-grid-list"></div>
+                <p id="lab-biochem-note" class="drug-caution" style="margin: 10px 0 0;"></p>
+              </div>
+            </div>
+
+            <div class="stack">
+              <div class="meta-tile">
+                <div class="card-head" style="margin-bottom: 6px;">
+                  <h3 style="margin: 0;">2. 血常规与超敏 CRP（12-22 清河 → 12-24 北人）</h3>
+                  <span class="chip chip-safe">NE# / PLT 稳定达标</span>
+                </div>
+                <div id="lab-cbc-list" class="lab-grid-list"></div>
+              </div>
+
+              <div class="meta-tile">
+                <div class="card-head" style="margin-bottom: 6px;">
+                  <h3 style="margin: 0;">3. 凝血功能（12-22 清河医院）</h3>
+                  <span class="chip chip-warn">轻度高凝倾向</span>
+                </div>
+                <div id="lab-coag-list" class="lab-grid-list"></div>
+                <p id="lab-coag-note" class="drug-caution" style="margin: 10px 0 0;"></p>
+              </div>
+
+              <div class="pending-box">
+                <div class="card-head" style="margin-bottom: 6px;">
+                  <h3 style="margin: 0;">4. 骨髓穿刺 + 基因检测（2026-12-24 北人八楼采样）</h3>
+                  <span class="chip chip-warn" id="bm-status-badge">[待回填结果]</span>
+                </div>
+                <p id="bm-desc" style="margin: 0 0 10px; font-size: 0.86rem; color: var(--ink-secondary);"></p>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                  <input id="bm-mrd-input" class="input" type="text" style="flex: 1 1 200px;" placeholder="出报告后可直接在此回填：如 骨髓流式 MRD 阴性 / 基因结果…" />
+                  <button id="bm-save-btn" class="btn btn-primary btn-sm" type="button">本机回填保存</button>
+                </div>
+                <div id="bm-saved-view" class="muted" style="margin-top: 8px; font-size: 0.84rem;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Dual-Center Transplant Decision Comparison -->
+        <div class="card" style="margin-bottom: 18px;">
+          <div class="card-head">
+            <h2>四、双中心专家问诊意见与移植方案比选（北人 vs 北航）</h2>
+            <span class="chip chip-primary">12.28 北航 & 12.30 北人核心拍板</span>
+          </div>
+          <div id="transplant-centers-grid" class="grid-2" style="margin-top: 10px; margin-bottom: 16px;"></div>
+
+          <h3 style="margin-bottom: 8px;">横向决策速览对照表</h3>
+          <div class="data-table-wrap">
+            <table class="data-table" aria-label="北人与北航移植决策横向对照表">
+              <thead>
+                <tr>
+                  <th style="width: 170px;">关键决策维度</th>
+                  <th>北京大学人民医院（北人）</th>
+                  <th>北京航天中心医院（北航 / 721 医院）</th>
+                </tr>
+              </thead>
+              <tbody id="decision-matrix-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 5. Action Timeline Checklist -->
+        <div class="card card-warm">
+          <div class="card-head">
+            <h2>五、近期关键行动时间轴（12.26 – 12.30 待办 Checklist）</h2>
+            <span id="action-progress-badge" class="chip chip-safe">0 / 4 已完成</span>
+          </div>
+          <p class="muted">勾选状态自动保存在本机手机/浏览器中，方便全家随时核对每一项关键推进节点。</p>
+          <div class="progress-track">
+            <div id="action-progress-bar" class="progress-fill" style="width: 0%;"></div>
+          </div>
+          <div id="action-timeline-list" class="checklist"></div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 3: INFECTION PREVENTION ==================== -->
       <section id="panel-infection" class="panel hidden">
         <div class="section-intro">
           <h2>🛡️ 化疗与免疫联合期防感染全指南：守住最核心的生命防线</h2>
@@ -1658,7 +2008,7 @@ details.faq-item .faq-body {
           <div class="filter-row" style="justify-content: space-between;">
             <div id="drug-filter-pills" class="filter-pills">
               <button class="pill-btn active" data-drug-cat="all" type="button">全部药物 (17)</button>
-              <button class="pill-btn" data-drug-cat="current" type="button">★ 当前北大人民方案 (4)</button>
+              <button class="pill-btn" data-drug-cat="current" type="button">★ 当前北大人民方案 (5)</button>
               <button class="pill-btn" data-drug-cat="chemo" type="button">经典化疗与 Hyper-CVAD</button>
               <button class="pill-btn" data-drug-cat="targeted" type="button">浙大 HHT / 靶向表观</button>
               <button class="pill-btn" data-drug-cat="immune" type="button">免疫 / CAR-T / 移植</button>
@@ -1883,10 +2233,150 @@ details.faq-item .faq-body {
 
   <script>
 window.ETP_DAILY_FALLBACK = {
-  "updatedAtBeijing": "2026-12-09 01:57",
+  "updatedAtBeijing": "2026-12-31 11:39",
   "scheduleNote": "每天北京时间 07:05 自动同步 PubMed 与 ClinicalTrials.gov",
   "sourceStatus": "live",
   "papers": [
+    {
+      "pmid": "43252062",
+      "title": "An Unusual Cytogenetic Landscape in Early T-Cell Precursor Acute Lymphoblastic Leukemia/Lymphoma (ETP-ALL).",
+      "journal": "Case Rep Hematol",
+      "pubDate": "2026",
+      "authors": "Song SG, Gomez AS, Akhtar Z et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252062/",
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Early T-cell precursor acute lymphoblastic leukemia/lymphoma (ETP-ALL) is a high-risk leukemia subtype characterized by distinct immunophenotypic features and a high level of heterogeneous genomic mutational complexity. We report the case of a 26-year-old Hispanic male who presented with profound pancytopenia. Bone mar…"
+    },
+    {
+      "pmid": "43247924",
+      "title": "Preclinical evaluation of combination chemo-cellular therapy using ex vivo expanded gamma delta T cells with azacitidine and venetoclax for T-cell acute lymphoblastic leukemia.",
+      "journal": "Front Immunol",
+      "pubDate": "2026",
+      "authors": "Schiaffino Bustamante AY, Branella GM, Skafida M et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43247924/",
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        },
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Relapsed/refractory (R/R) T-cell acute lymphoblastic leukemia (T-ALL) is associated with poor clinical outcomes, with many patients unable to achieve remission prior to hematopoietic stem cell transplantation (HSCT). Allogeneic gamma delta (γδ) T cells represent a promising cellular immunotherapy platform due to their …"
+    },
+    {
+      "pmid": "43241330",
+      "title": "Treating a Young Adult Jehovah's Witness With Early T-Cell Precursor Acute Lymphoblastic Leukemia.",
+      "journal": "J Pediatr Hematol Oncol",
+      "pubDate": "2026-Dec-25",
+      "authors": "Ho CY, Hou MH, Yu TY et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241330/",
+      "topics": [
+        {
+          "key": "general",
+          "label": "ETP-ALL 前沿研究"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Acute lymphoblastic leukemia (ALL) treatment often requires blood transfusion, posing clinical challenges for Jehovah's Witness (JW) patients due to religious beliefs. A 19-year-old JW with early T-cell precursor ALL successfully completed pediatric-type chemotherapy without transfusions via hematopoietic growth factor…"
+    },
+    {
+      "pmid": "43206511",
+      "title": "Decitabine-induced CD38 upregulation augments daratumumab activity in xenograft T-cell acute lymphoblastic leukemia.",
+      "journal": "Leukemia",
+      "pubDate": "2026-Dec-17",
+      "authors": "Heymann J, Wurm AA, Thömke MP et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206511/",
+      "topics": [
+        {
+          "key": "immune",
+          "label": "PD-1 / 单抗免疫"
+        },
+        {
+          "key": "pathway",
+          "label": "表观与通路靶向"
+        }
+      ],
+      "cnSummary": "评估 CD38 单抗达雷妥尤单抗联合治疗的增效价值。点击标题可直达官方原文详情。",
+      "abstractSnippet": ""
+    },
+    {
+      "pmid": "43171257",
+      "title": "Acute lymphoblastic leukemia in adolescents and young adults: improving outcomes beyond the use of pediatric regimens.",
+      "journal": "Hematology Am Soc Hematol Educ Program",
+      "pubDate": "2026-Dec-11",
+      "authors": "Valtis YK, Luskin MR, Park JH et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171257/",
+      "topics": [
+        {
+          "key": "bcl2",
+          "label": "BCL-2 靶向联合"
+        },
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        },
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Acute lymphoblastic leukemia (ALL) is a leading cause of cancer mortality and morbidity among adolescents and young adults (AYAs). In the last decade, the treatment of AYAs with pediatric ALL regimens, which incorporate high doses of steroids and asparaginase, has contributed to significant improvements in cure rates. …"
+    },
+    {
+      "pmid": "43171184",
+      "title": "CD7 CAR-T therapy in T-cell acute leukemia/lymphoma: past, present and future.",
+      "journal": "Hematology Am Soc Hematol Educ Program",
+      "pubDate": "2026-Dec-11",
+      "authors": "Lu P",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171184/",
+      "topics": [
+        {
+          "key": "cart",
+          "label": "CD7 / CD5 CAR-T"
+        },
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "abstractSnippet": "CD7-targeted chimeric antigen receptor (CAR) T-cell therapy has demonstrated promising activity in relapsed or refractory T-cell acute lymphoblastic leukemia/lymphoma (T-ALL/LBL), an aggressive disease with poor outcomes. CD7 is expressed in more than 95% of cases, making it an attractive target; however, its expressio…"
+    },
+    {
+      "pmid": "43157865",
+      "title": "Nelarabine-Based Therapy in Relapsed/Refractory T-cell Lymphoblastic Malignancies: A Single-Center Case Series From Eastern India.",
+      "journal": "Cureus",
+      "pubDate": "2026-Dec",
+      "authors": "Kumar A, Bhattacharjee S, Bagchi B et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157865/",
+      "topics": [
+        {
+          "key": "nucleoside",
+          "label": "奈拉滨与核苷类"
+        },
+        {
+          "key": "transplant",
+          "label": "移植与 MRD 管理"
+        }
+      ],
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型；涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
+      "abstractSnippet": "Relapsed or refractory T-cell acute lymphoblastic leukemia/lymphoblastic lymphoma (T-ALL/LBL) is associated with poor outcomes and limited salvage options. Nelarabine-based combination regimens such as NECTAR (nelarabine, cyclophosphamide, and etoposide) have demonstrated clinical activity in this setting, including th…"
+    },
     {
       "pmid": "43091774",
       "title": "Targeting DNA Ligase III Addiction in T-Cell Acute Lymphoblastic Leukemia by the Natural Flavonoid Rhamnetin.",
@@ -1900,24 +2390,8 @@ window.ETP_DAILY_FALLBACK = {
           "label": "奈拉滨与核苷类"
         }
       ],
-      "cnSummary": "涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化。点击标题可直达官方原文详情。",
       "abstractSnippet": "T-cell acute lymphoblastic leukemia (T-ALL) is an aggressive malignancy with dismal outcomes in relapsed/refractory settings, where nelarabine remains the sole approved agent with limited frontline efficacy. Genomic instability in T-ALL is sustained by a rewired DNA repair network, yet the functional reliance on DNA Li…"
-    },
-    {
-      "pmid": "43086400",
-      "title": "Advancing chemogenomic strategies for functional precision medicine in relapsed-refractory T-ALL and ETP-ALL: the GIMEMA ALL2720 trial.",
-      "journal": "NPJ Precis Oncol",
-      "pubDate": "2026-Aug-12",
-      "authors": "Pagliaro L, Rosati R, Giaimo M et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43086400/",
-      "topics": [
-        {
-          "key": "transplant",
-          "label": "移植与 MRD 管理"
-        }
-      ],
-      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型；关注异基因造血干细胞移植时机与长期无病生存获益。点击原文可查看完整英文摘要与入组数据。",
-      "abstractSnippet": "Despite the vast amount of cancer genomic data, linking mutations to drug efficacy remains challenging. National efforts integrating ex vivo drug response profiling (DRP) with clinical genomics are rare. To address this gap, we designed the GIMEMA ALL2720 trial (NCT04582487), a multicenter study evaluating a chemogenom…"
     },
     {
       "pmid": "43042690",
@@ -1932,7 +2406,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "CD7 / CD5 CAR-T"
         }
       ],
-      "cnSummary": "围绕「CD7 / CD5 CAR-T」方向报告最新临床或分子机制进展。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "围绕「CD7 / CD5 CAR-T」方向报告最新临床或分子机制进展。点击标题可直达官方原文详情。",
       "abstractSnippet": "A key concern with the use of antibody-drug conjugates (ADCs) is the presence of tumor-associated antigens (TAAs) on non-diseased tissue. While ADCs leverage the upregulation of TAAs on diseased cells to create the therapeutic window, basal expression on healthy cells underlies on-target, off-tumor side effects. Engine…"
     },
     {
@@ -1948,116 +2422,8 @@ window.ETP_DAILY_FALLBACK = {
           "label": "ETP-ALL 前沿研究"
         }
       ],
-      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击标题可直达官方原文详情。",
       "abstractSnippet": ""
-    },
-    {
-      "pmid": "42974506",
-      "title": "Distinct cellular dynamics following CD19 and CD7 CAR-T therapies revealed by high-dimensional CyTOF analysis and impact on clinical outcomes.",
-      "journal": "J Transl Int Med",
-      "pubDate": "2026-Oct",
-      "authors": "Zhou Z, Ding Y, Liu Z et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42974506/",
-      "topics": [
-        {
-          "key": "cart",
-          "label": "CD7 / CD5 CAR-T"
-        }
-      ],
-      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击原文可查看完整英文摘要与入组数据。",
-      "abstractSnippet": "CD7 and CD19 chimeric antigen receptor T-cell (CAR-T) therapies induce high remission in T-cell acute lymphoblastic leukemia; however, clinical outcomes of CD7 CAR-T therapy are less favorable compared with those of CD19 CAR-T therapy due to profound immune dysfunction, elevated infection, and non-relapse mortality (NR…"
-    },
-    {
-      "pmid": "42960313",
-      "title": "Chronic Myeloid Leukemia Progressing to Early T-Cell Precursor Lymphoblastic Blast Phase Following Treatment Default: An Integrated Morphologic, Immunophenotypic, Cytogenetic, and Molecular Case Report.",
-      "journal": "Cureus",
-      "pubDate": "2026-Sep",
-      "authors": "Cherukuru S, Prakashrao S, J S et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42960313/",
-      "topics": [
-        {
-          "key": "cart",
-          "label": "CD7 / CD5 CAR-T"
-        },
-        {
-          "key": "pathway",
-          "label": "表观与通路靶向"
-        }
-      ],
-      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击原文可查看完整英文摘要与入组数据。",
-      "abstractSnippet": "Chronic myeloid leukemia (CML) is a BCR::ABL1-positive myeloid neoplasm characterized by the Philadelphia chromosome resulting from t(9;22)(q34;q11.2). Although tyrosine kinase inhibitors (TKIs) have substantially improved outcomes in chronic-phase CML, progression to blast phase remains an important feature of advance…"
-    },
-    {
-      "pmid": "42942121",
-      "title": "Copy-Number Alterations and Copy-Neutral Loss of Heterozygosity in Adult T-ALL: A Descriptive Study in Relation to Day +70 MRD.",
-      "journal": "Int J Mol Sci",
-      "pubDate": "2026-Oct-21",
-      "authors": "Risinskaya N, Starchenko S, Abdulpatakhov A et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42942121/",
-      "topics": [
-        {
-          "key": "transplant",
-          "label": "移植与 MRD 管理"
-        }
-      ],
-      "cnSummary": "围绕「移植与 MRD 管理」方向报告最新临床或分子机制进展。点击原文可查看完整英文摘要与入组数据。",
-      "abstractSnippet": "Chromosomal microarray analysis (CMA) detects copy-number alterations and copy-neutral loss of heterozygosity (cnLOH), but the CMA landscape of adult T-ALL has been described in few cohorts. Day +70 measurable residual disease (MRD) is a surrogate marker of early treatment response, available only after induction. Thir…"
-    },
-    {
-      "pmid": "42908440",
-      "title": "In vivo efficacy of the novel anti-microtubule inhibitor E7130 in preclinical models of early T-cell precursor acute lymphoblastic leukemia.",
-      "journal": "Haematologica",
-      "pubDate": "2026-Oct-22",
-      "authors": "Smith CM, Cofini D, Toscan CE et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42908440/",
-      "topics": [
-        {
-          "key": "general",
-          "label": "ETP-ALL 前沿研究"
-        }
-      ],
-      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型。点击原文可查看完整英文摘要与入组数据。",
-      "abstractSnippet": "Not available."
-    },
-    {
-      "pmid": "42862428",
-      "title": "Understanding and clinical approach to early T-cell precursor acute lymphoblastic leukemia.",
-      "journal": "Blood Res",
-      "pubDate": "2026-Oct-12",
-      "authors": "Ju HY",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42862428/",
-      "topics": [
-        {
-          "key": "bcl2",
-          "label": "BCL-2 靶向联合"
-        },
-        {
-          "key": "cart",
-          "label": "CD7 / CD5 CAR-T"
-        },
-        {
-          "key": "immune",
-          "label": "PD-1 / 单抗免疫"
-        }
-      ],
-      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型；涉及 BCL-2 抑制剂维奈克拉精准联合策略；评估 CD38 单抗达雷妥尤单抗联合化疗的增效价值。点击原文可查看完整英文摘要与入组数据。",
-      "abstractSnippet": "Early T-cell precursor acute lymphoblastic leukemia (ETP-ALL) is a distinct biological subtype of T-cell acute lymphoblastic leukemia (T-ALL) that was first described in 2009 based on a gene expression profile resembling that of early T-cell precursors in the thymus. ETP-ALL is characterized by an immature immunophenot…"
-    },
-    {
-      "pmid": "42845580",
-      "title": "Off-Target MAP2K7 Inhibition Drives the Antileukemic Activity of the PD-1/PD-L1 inhibitor ACS-69 in Pediatric T-ALL.",
-      "journal": "Res Sq",
-      "pubDate": "2026-Aug-14",
-      "authors": "Malmberg EJ, Bridges CS, Shai S et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42845580/",
-      "topics": [
-        {
-          "key": "immune",
-          "label": "PD-1 / 单抗免疫"
-        }
-      ],
-      "cnSummary": "探索 PD-1/PD-L1 免疫检查点抑制剂联合增效与安全性管理。点击原文可查看完整英文摘要与入组数据。",
-      "abstractSnippet": "T-cell acute lymphoblastic leukemia (T-ALL) remains a high-risk pediatric malignancy characterized by aggressive disease behavior and poor outcomes after relapse, underscoring the need for novel targeted therapies. Our group reported that aberrant activation of the MAP2K7-JNK signaling axis is implicated in T-ALL patho…"
     }
   ],
   "trials": [
@@ -2085,7 +2451,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "CD7 / CD5 CAR-T"
         }
       ],
-      "cnSummary": "围绕「CD7 / CD5 CAR-T」方向报告最新临床或分子机制进展。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT06874946"
     },
     {
@@ -2119,7 +2485,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "表观与通路靶向"
         }
       ],
-      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型；涉及 BCL-2 抑制剂维奈克拉精准联合策略。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "直接聚焦早期T前体淋巴母（ETP-ALL）亚型；涉及 BCL-2 抑制剂维奈克拉精准联合策略。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT07159620"
     },
     {
@@ -2146,7 +2512,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "CD7 / CD5 CAR-T"
         }
       ],
-      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT06420076"
     },
     {
@@ -2177,7 +2543,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "PD-1 / 单抗免疫"
         }
       ],
-      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略；探索 PD-1/PD-L1 免疫检查点抑制剂联合增效与安全性管理。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略；探索 PD-1/PD-L1 免疫检查点抑制剂联合增效与安全性管理。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT07541755"
     },
     {
@@ -2204,7 +2570,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "CD7 / CD5 CAR-T"
         }
       ],
-      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT07623681"
     },
     {
@@ -2231,7 +2597,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "CD7 / CD5 CAR-T"
         }
       ],
-      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT05995028"
     },
     {
@@ -2258,7 +2624,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "CD7 / CD5 CAR-T"
         }
       ],
-      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT04033302"
     },
     {
@@ -2283,7 +2649,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "CD7 / CD5 CAR-T"
         }
       ],
-      "cnSummary": "推进 CD7 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植；关注异基因造血干细胞移植时机与长期无病生存获益。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "推进 CD7/CD5 CAR-T 细胞免疫疗法深度清除微小残留（MRD）及桥接移植；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT07220993"
     },
     {
@@ -2308,7 +2674,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "PD-1 / 单抗免疫"
         }
       ],
-      "cnSummary": "评估 CD38 单抗达雷妥尤单抗联合化疗的增效价值；关注异基因造血干细胞移植时机与长期无病生存获益。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "评估 CD38 单抗达雷妥尤单抗联合治疗的增效价值；关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT04972942"
     },
     {
@@ -2339,7 +2705,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "表观与通路靶向"
         }
       ],
-      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "涉及 BCL-2 抑制剂维奈克拉精准联合策略。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT06561074"
     },
     {
@@ -2367,7 +2733,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "奈拉滨与核苷类"
         }
       ],
-      "cnSummary": "涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "涵盖 T-ALL 专属药物奈拉滨（Nelarabine）的临床应用或联合优化。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT00501826"
     },
     {
@@ -2399,7 +2765,7 @@ window.ETP_DAILY_FALLBACK = {
           "label": "移植与 MRD 管理"
         }
       ],
-      "cnSummary": "关注异基因造血干细胞移植时机与长期无病生存获益。点击原文可查看完整英文摘要与入组数据。",
+      "cnSummary": "关注异基因造血干细胞移植时机与长期无病生存获益。点击标题可直达官方原文详情。",
       "url": "https://clinicaltrials.gov/study/NCT07356245"
     }
   ]
@@ -2407,10 +2773,18 @@ window.ETP_DAILY_FALLBACK = {
   </script>
   <script>
 window.ETP_DATA = {
-  updatedAt: "2026年12月",
+  updatedAt: "2026年12月31日",
   encouragements: [
     {
-      quote: "你已经稳稳扛过了 4 个疗程的 Hyper-CVAD 和浙大方案，现在来到了全国最顶尖的北大人民医院血液科。每一步都没有白走，每一关都在帮我们更接近终点。",
+      quote: "跨年之际正在稳步进行第二阶段巩固治疗，前面 7 个疗程已经把纵隔打到达标、头颈完全清零、肠系膜残灶缩到不足 1 厘米！这一程乘胜追击，把最后的残留压得更低、更干净，2027 年咱们稳稳迎接进仓与新生！",
+      note: "给郭福森（姐夫）· 2026年最后一天，致敬一路硬核闯关的你，新年一定迎来彻底晴光！"
+    },
+    {
+      quote: "12月23日 PET/CT 传来大好消息：头颈部完全清除，纵隔 3A 区降至 1.7 彻底达标，肠系膜核心残灶也缩小到不足 1 厘米！住院 25 天没输过一袋红细胞、稳稳扛过第 7 疗——你的身体比想象中更有战斗力！",
+      note: "给郭福森（姐夫）· 从 SUVmax 43.6 一路打到 1.7，这 7 个疗程的每一步都在稳稳照亮进仓康复的路。"
+    },
+    {
+      quote: "你已经稳稳扛过了浙一 6 个疗程（含 4 程 Hyper-CVAD 等）和北人第 7 疗新方案，现在手握北人与北航双中心顶级移植资源与女儿半相合供者。每一步都没有白走，每一关都在帮我们更接近终点。",
       note: "给姐夫 · 换阵地、用新组合，正是顶级专家为你量身定制的破局节奏。"
     },
     {
@@ -2804,14 +3178,14 @@ window.ETP_DATA = {
       careTips: "定期复查心电图与心超；输液时若局部刺痛立刻呼唤护士防外渗。"
     },
     {
-      name: "阿糖胞苷 / 大剂量甲氨蝶呤（HD-MTX）",
-      en: "Cytarabine (Ara-C) / High-Dose Methotrexate",
-      category: "chemo",
-      categoryLabel: "经典化疗基石",
-      role: "巩固强化与中枢防护主力抗代谢药，深度清扫残留病灶。",
-      metaphor: "【通俗原理】“以假乱真的伪装砖块”——白血病细胞把它们当成真原料砌进 DNA，结果整栋楼直接塌方。",
-      sideEffects: "骨髓抑制、口腔溃疡、结膜炎（大剂量 Ara-C 需滴激素眼药水预防）、肝肾功能波动。",
-      careTips: "HD-MTX 严格配合水化碱化、测血药浓度与亚叶酸钙解救；加强饭后漱口防溃疡。"
+      name: "甲氨蝶呤（MTX）+ 阿糖胞苷（Ara-C）★第7疗联合核心",
+      en: "Methotrexate (MTX) + Cytarabine (Ara-C)",
+      category: "current",
+      categoryLabel: "当前第7疗北人方案",
+      role: "北人王婧主任组第 7 疗程（与索托克拉 + PD-1 联合）的穿透强化主力，对纵隔及肠系膜深部残灶穿透力强，并兼顾中枢防护。",
+      metaphor: "【通俗原理】“以假乱真的伪装砖块”——白血病细胞把它们当成真原料砌进 DNA，结果整栋楼直接塌方；第 7 疗已实证头颈完全清除、纵隔 3A 降至 1.7 达标、肠系膜大幅缩小！",
+      sideEffects: "骨髓抑制、口腔溃疡、结膜炎（大剂量 Ara-C 需滴激素眼药水预防）、轻微皮肤毛囊炎/痤疮（阿糖胞苷反应及闷汗）、肝肾功能波动。",
+      careTips: "HD-MTX 严格配合水化碱化与亚叶酸钙解救；加强饭后漱口防溃疡；出现轻微皮肤毛囊炎/痤疮时予<strong>碘伏局部涂抹消毒、保持透气干爽，切勿抓挠挤压防感染</strong>。"
     },
     {
       name: "腰椎穿刺与鞘内注射（三联鞘注）",
@@ -3221,8 +3595,262 @@ window.ETP_DATA = {
       q: "网页上的“每日早上 7 点更新”是怎么工作的？需要我们每天手动操作吗？",
       a: "完全不需要手动操作！一旦发布到你的 GitHub 仓库并开启 GitHub Pages（选择 GitHub Actions 来源），内置的定时任务会在每天北京时间 07:05 自动连接美国国立医学图书馆 PubMed 和 ClinicalTrials.gov 官方数据库，自动拉取最新的 ETP-ALL/T-ALL 科研论文与临床试验（优先置顶中国中心招募项目）并自动更新网页上线。"
     }
-  ]
+  ],
+
+  clinicalRecord: {
+    asOf: "2026-12-31",
+    patient: {
+      name: "郭福森",
+      gender: "男",
+      age: "35岁",
+      heightCm: 177,
+      weightKg: 69,
+      bmi: "22.0",
+      catheter: "右上臂 PICC 置管",
+      pastHistory: "既往肛瘘术后 3 年；左上肢骨折术后 20 余年",
+      diagnosis: "T 淋巴母细胞白血病/淋巴瘤（早期前体 T 细胞亚型，ETP-LBL/ALL）",
+      diagnosedDate: "2026年5月确诊"
+    },
+    cycleHistory: {
+      priorSix: "前期于浙江大学医学院附属第一医院（浙一）完成 6 疗程传统/特色联合化疗（含前 4 疗程 Hyper-CVAD 及浙一 ETP 方案）。头颈、纵隔及原肠道病灶大幅退缩，但 6 疗后（11-09 PET/CT）仍有肠系膜新发/残留灶（1.8×1.0 cm，SUVmax 9.0）及纵隔 3A 区轻度高代谢（SUVmax 5.2），遂转入北京大学人民医院（王婧主任组）。",
+      cycle7: {
+        title: "第 7 疗程（北人新方案首轮）→ 当前进行第二阶段治疗（2026-12-31 更新）",
+        hospital: "北京大学人民医院（王婧主任组）",
+        dates: "第 7 疗：2026-11-20 入院 — 2026-12-15 出院（住院 25 天）｜当前：2026年12月底已启动第二阶段巩固治疗（进行中）",
+        regimen: "第 7 疗：索托克拉（新型 BCL-2 抑制剂）+ PD-1 抑制剂 + 甲氨蝶呤（MTX）+ 阿糖胞苷（Ara-C）联合强化｜第二阶段具体用药及 PD-1 调整细节可随病程补充",
+        tolerance: "第 7 疗整体耐受极佳，骨髓抑制期未输注红细胞、仅输注血小板 2 次；12-23 PET/CT 头颈清除、纵隔 3A 降至 1.7 达标、肠系膜缩至 0.8×0.5 cm（PR）。当前第二阶段重点守好骨髓抑制期防感染、口服索托克拉规范与血小板保护！",
+        skinNote: "皮肤轻微毛囊炎/痤疮（阿糖胞苷反应及闷汗所致）继续予碘伏局部涂抹消毒、保持透气干爽，切勿抓挠挤压；合并阑尾粪石及肛瘘史，第二阶段极期务必做好软便通畅与肛周温水清洗。"
+      }
+    },
+    suvmaxChart: {
+      labels: ["05-26 基线", "09-04 4疗后", "11-09 6疗后", "12-23 7疗后"],
+      series: [
+        {
+          name: "纵隔核心灶（4R→3A）",
+          color: "#0f766e",
+          points: [
+            { x: 0, y: 43.6, label: "43.6" },
+            { x: 1, y: 12.4, label: "12.4" },
+            { x: 2, y: 5.2, label: "5.2" },
+            { x: 3, y: 1.7, label: "1.7 (达标)" }
+          ]
+        },
+        {
+          name: "腹盆/肠系膜核心灶",
+          color: "#c2410c",
+          points: [
+            { x: 0, y: 25.2, label: "25.2" },
+            { x: 1, y: 17.4, label: "17.4 (新发)" },
+            { x: 2, y: 9.0, label: "9.0" },
+            { x: 3, y: 5.3, label: "5.3 (残灶)" }
+          ]
+        },
+        {
+          name: "头颈部最大灶",
+          color: "#2563eb",
+          points: [
+            { x: 0, y: 41.1, label: "41.1" },
+            { x: 2, y: 2.4, label: "2.4" },
+            { x: 3, y: 0.0, label: "清除" }
+          ]
+        }
+      ],
+      liverRefLatest: 2.6,
+      liverRefLabel: "12-23 肝脏本底 SUVmax 2.6"
+    },
+    imagingTimeline: [
+      {
+        date: "2026-05-26",
+        type: "PET/CT（治疗前基线）",
+        refPool: "基线初诊",
+        statusChip: "基线高负荷",
+        statusClass: "chip-danger",
+        headNeck: "双叶甲状腺及峡部软组织影（SUVmax 31.8）；颈部及锁骨区多发肿大淋巴结，右颈鞘旁最大 5.4×3.3 cm（SUVmax 41.1）",
+        chest: "右侧胸膜增厚（SUVmax 3.44）；双侧腋下、纵隔多区及双肺门多发肿大淋巴结，纵隔 4R 区最大 6.6×5.5 cm（SUVmax 43.6）",
+        abdomen: "结肠及部分小肠管壁增厚（SUVmax 25.2）；肝门区、胰周、腹膜后、肠系膜、腰大肌旁多发增大淋巴结，右腰大肌旁最大 1.9×1.6 cm（SUVmax 24.1）",
+        boneBrain: "颅脑无异常；骨髓腔代谢稍增高（SUVmax 2.9）",
+        summary: "全身多发高代谢病灶，纵隔 4R 最大 6.6×5.5 cm（SUVmax 43.6），右颈鞘旁 5.4×3.3 cm（SUVmax 41.1）。"
+      },
+      {
+        date: "2026-09-04",
+        type: "PET/CT（4 疗后）",
+        refPool: "前期浙一评估",
+        statusChip: "显著退缩 / 肠系膜新发",
+        statusClass: "chip-warn",
+        headNeck: "双侧胸锁乳突肌深面、右颈根部、双侧锁骨区多发增大淋巴结",
+        chest: "纵隔（2R/L、3A、4R、5、7 区）及右腋窝多发增大淋巴结，最大 1.3×0.7 cm（SUVmax 12.4）",
+        abdomen: "原肠道病灶未显现；肠系膜区新增散在软组织伴高代谢，较大截面 1.7×1.2 cm（SUVmax 17.4）",
+        boneBrain: "骨髓腔弥漫轻度增高（SUVmax 4.3，考虑治疗后继发改变）",
+        summary: "原肠道及胸颈大包块大幅退缩，但肠系膜区新发散在高代谢灶（SUVmax 17.4）。"
+      },
+      {
+        date: "2026-11-09",
+        type: "PET/CT（6 疗后）",
+        refPool: "纵隔血池 2.1 / 肝本底 3.5",
+        statusChip: "6疗残留 · 转北人",
+        statusClass: "chip-warn",
+        headNeck: "双颈及锁骨区多发细小淋巴结，最大 0.6×0.5 cm（SUVmax 2.4）",
+        chest: "纵隔多发小及稍大淋巴结，纵隔 3A 区较前稍增大至 1.4×1.4 cm（SUVmax 5.2）",
+        abdomen: "肠系膜间隙多发结节影，较大者 1.8×1.0 cm（SUVmax 9.0）",
+        boneBrain: "骨髓腔弥漫轻度增高（SUVmax 3.9，考虑继发改变）",
+        summary: "肠系膜结节 SUVmax 由 17.4 降至 9.0、纵隔 3A 区 SUVmax 5.2，仍有残留活性遂转北人换用新方案。"
+      },
+      {
+        date: "2026-11-18",
+        type: "胸部 CT + 腹部超声（院内复查）",
+        refPool: "第 7 疗前基线对照",
+        statusChip: "入组前影像基线",
+        statusClass: "chip-info",
+        headNeck: "未行颈部 CT",
+        chest: "前上纵隔 3A 区约 16 mm 结节影，右下侧条片状软组织影（最大前后径 49 mm、左右径 8 mm）；纵隔 2R、4R、7 区长径 8–14 mm 淋巴结",
+        abdomen: "腹部超声未见明显异常",
+        boneBrain: "—",
+        summary: "第 7 疗（北人索托克拉+PD-1+MTX+Ara-C）前院内形态学基线定位。"
+      },
+      {
+        date: "2026-12-23",
+        type: "PET/CT（7 疗后，北京康瑞）",
+        refPool: "纵隔血池 1.4 / 肝本底 2.6",
+        statusChip: "PR（Deauville 4–5分）· 显著获益",
+        statusClass: "chip-safe",
+        highlight: true,
+        headNeck: "双颈及锁骨区未见明显增大及高代谢淋巴结（完全清除！）",
+        chest: "纵隔 3A 区缩小至 1.0×0.8 cm，SUVmax 降至 1.7（低于肝本底 2.6，达标！）；其余纵隔各区及右腋窝阴性",
+        abdomen: "【核心残灶】肠系膜多发类结节进一步缩小至最大 0.8×0.5 cm，SUVmax 从 9.0 降至 5.3（仍约为肝本底 2 倍，提示局部活性残留）；肝门区 0.7 cm 小淋巴结（SUVmax 2.5，略低于肝本底）；脾大（>7 个肋单元，代谢正常）",
+        boneBrain: "全身骨髓无异常高代谢灶，颅脑无异常",
+        summary: "综合评效：部分缓解（PR），Deauville 评分 4–5 分。头颈清零、纵隔 3A 彻底达标，仅肠系膜残留 0.8×0.5 cm 局灶代谢（SUVmax 5.3）。"
+      }
+    ],
+    preTransplantFindings: [
+      {
+        badge: "进仓前必查心超",
+        badgeClass: "chip-danger",
+        title: "心包少量积液",
+        detail: "12-23 PET/CT 提示心包少量积液，移植进仓前须完善心脏超声（心超）全面评估左室射血分数与心功能。"
+      },
+      {
+        badge: "极期防感染重点",
+        badgeClass: "chip-warn",
+        title: "阑尾粪石 + 既往肛瘘术后 3 年",
+        detail: "合并阑尾粪石及肛瘘手术史，后续骨髓抑制极期及移植进仓期间，须高度重视肠道清洁、软便通畅与肛周温水护理，严防阑尾炎及肛周脓肿。"
+      },
+      {
+        badge: "良性伴随随访",
+        badgeClass: "chip-info",
+        title: "左下肺微小结节 & 钙化灶 / 副脾",
+        detail: "左下肺微小结节（<0.5 cm 部分钙化，考虑良性）、副脾、前列腺及盆腔钙化灶，常规记录随访即可。"
+      }
+    ],
+    labs: {
+      biochemTitle: "生化与营养恢复对比（12-14 住院 vs 12-22 门诊 · 北京清河医院）",
+      biochemNutrition: [
+        { name: "前白蛋白 (PA)", val: "233 → 381 mg/L", ref: "参考 200–430", flag: "flag-ok" },
+        { name: "白蛋白 (ALB)", val: "33↓ → 38↓ g/L", ref: "参考 40–55（明显回升）", flag: "flag-down" },
+        { name: "总蛋白 (TP)", val: "53↓ → 58↓ g/L", ref: "持续回升", flag: "flag-down" },
+        { name: "胆碱酯酶 (CHE)", val: "5776 → 7685 U/L", ref: "肝脏合成显著改善", flag: "flag-ok" }
+      ],
+      biochemOrgan: [
+        { name: "尿素 (UREA)", val: "10.81↑ → 6.6 mmol/L", ref: "恢复正常", flag: "flag-ok" },
+        { name: "总胆汁酸 (TBA)", val: "12↑ → 2 μmol/L", ref: "恢复正常", flag: "flag-ok" },
+        { name: "ALT / AST", val: "24→42 / 12↓→25 U/L", ref: "全部正常", flag: "flag-ok" },
+        { name: "总胆红素 / 肌酐", val: "6.0→12.6 / 47↓→46↓ μmol/L", ref: "胆红素正常，肌酐偏低无碍", flag: "flag-ok" },
+        { name: "电解质 / 空腹血糖 / 尿酸", val: "K/Na/Cl/Ca/P/Mg正常 · Glu 5.6 · UA 269", ref: "全部达标", flag: "flag-ok" }
+      ],
+      biochemWatch: [
+        { name: "乳酸脱氢酶 (LDH)", val: "229 → 328↑ U/L", ref: "参考 120–250（未打升白针下升高）", flag: "flag-up" },
+        { name: "α-羟丁酸脱氢酶 (HBDH)", val: "174 → 292↑ U/L", ref: "参考 72–182（重点动态随访）", flag: "flag-up" }
+      ],
+      biochemWatchNote: "未打升白针情况下 LDH 与 HBDH 同步轻度升高，需结合骨髓活跃造血恢复及肠系膜微量残灶（SUVmax 5.3）动态复查追踪。",
+      cbcRows: [
+        { name: "白细胞 WBC", val: "3.30↓ (12-22) → 3.3 (12-24) ×10⁹/L", ref: "整体平稳", flag: "flag-down" },
+        { name: "中性粒细胞绝对值 NE#", val: "2.34 [71.0%] → 2.29 ×10⁹/L", ref: "安全达标！", flag: "flag-ok" },
+        { name: "血小板 PLT", val: "129 (12-22) → 117 (12-24) ×10⁹/L", ref: "稳定达标！", flag: "flag-ok" },
+        { name: "血红蛋白 HGB", val: "103↓ g/L (12-22)", ref: "轻度贫血", flag: "flag-down" },
+        { name: "淋巴细胞绝对值 LY#", val: "0.36↓ ×10⁹/L [11.0%]", ref: "化疗后细胞免疫偏弱，严防病毒/PCP", flag: "flag-down" },
+        { name: "单核比例 / RDW", val: "MONO 17.8%↑ · RDW-SD 58.5↑ / CV 16.7%↑", ref: "骨髓造血恢复期常见表现", flag: "flag-up" },
+        { name: "超敏 CRP (12-22)", val: "2.34 mg/L", ref: "正常，无明显活动性感染", flag: "flag-ok" }
+      ],
+      coagRows: [
+        { name: "PT / INR / FDP", val: "10.47 s / 0.89 / 2.22 μg/ml", ref: "均正常", flag: "flag-ok" },
+        { name: "活化部分凝血活酶时间 APTT", val: "20.54 s ↓", ref: "偏短", flag: "flag-down" },
+        { name: "纤维蛋白原 FIB", val: "464.23 mg/dl ↑", ref: "参考 200–400", flag: "flag-up" },
+        { name: "D-二聚体 (D-Dimer)", val: "696.53 ng/ml ↑", ref: "参考 0–550", flag: "flag-up" }
+      ],
+      coagNote: "提示轻度高凝倾向，务必保证每日足量温水饮入，并坚持右上臂 PICC 置管侧温柔握球操与肢体观察，预防导管相关血栓。",
+      boneMarrow: {
+        date: "2026-12-24",
+        location: "北京大学人民医院八楼采样",
+        items: "骨髓穿刺（流式细胞术 MRD）+ 基因检测",
+        status: "待回填结果",
+        focus: "重点跟进骨髓流式 MRD 是否阴性及基因检测结果，在 12-29 前拿到报告供 12-30 莫晓冬主任面诊拍板。"
+      }
+    },
+    transplantCenters: [
+      {
+        id: "pkuph",
+        cls: "center-pkuph",
+        hospital: "北京大学人民医院（北人）",
+        badge: "12月24日 王婧主任面诊",
+        badgeClass: "chip-primary",
+        leadDoctor: "血液科 王婧主任 · 移植科 莫晓冬主任 · 13楼 李苗医生",
+        efficacyView: "第 7 疗（索托克拉 + PD-1 + MTX + 阿糖胞苷）穿透力强、缩瘤显著、患者耐受极佳。",
+        strategyTradeoff: "当前处于 PR（肠系膜残灶 0.8×0.5 cm，SUVmax 5.3）。直接移植可避开后续耐药变数；若排仓尚需等待，用第 7 疗原方案“乘胜追击”再巩固 1 疗，既有望进一步压低残灶冲击 CR（文献提示 T-LBL 移植前 Deauville 1–3 分对比 4–5 分，术后 2 年复发率约 10%–15% vs 42%），又能填补等仓空窗期防止肿瘤反弹。",
+        queueAndSchedule: "目前北人已排仓约 40 天，仓位偏紧。已退 12月29日（周二）王婧主任候补号；定于 12月30日（周三）面诊移植科莫晓冬主任拍板进仓标准与排仓周期。若确定再打第 8 疗，直接由 13 楼李苗医生转告王婧主任安排元旦前后床位。",
+        criticalReminder: "【核心沟通点】因第 7 疗含 PD-1 抑制剂，12-30 面诊移植科时务必明确确认：下一疗或进仓前是否停用 PD-1 及洗脱间隔，以防范移植后早期急性 GVHD！"
+      },
+      {
+        id: "aerospace",
+        cls: "center-aerospace",
+        hospital: "北京航天中心医院（北航 / 721 医院）",
+        badge: "12月25日 汪文静医生电话沟通",
+        badgeClass: "chip-warn",
+        leadDoctor: "移植科 王静波教授 · 汪文静医生",
+        efficacyView: "非血缘骨髓库无理想供者（40 多岁女性供者条件欠佳），已明确锁定患者女儿（郭一凡）作为亲属半相合供者。",
+        strategyTradeoff: "需复核女儿郭一凡既往查体报告、补齐过期项并评估年龄体重采干计划；同时安排患者本人做移植前全面查体（含心超、感染灶评估等）排除进仓禁忌症。12月28日（周一）待王静波教授出差返院后请示拍板“继续化疗还是直接移植”。",
+        queueAndSchedule: "因前期建档早，可排入当前仓内患者的下一顺位，预计最快约 4 周（视上一位患者血象植活出仓快慢浮动）。目前普通病房暂无空床，待有床位即通知来院查体。",
+        criticalReminder: "【空窗期过渡策略】若查体合格但暂时无法立刻进仓，北航可考虑提前输注部分预处理相关化疗药进行空窗期过渡，防止残灶等待期反弹。"
+      }
+    ],
+    decisionMatrix: [
+      { dim: "核心决策专家 & 节点", pkuph: "12月30日（周三）面诊移植科莫晓冬主任", aerospace: "12月28日（周一）汪文静医生请示王静波教授" },
+      { dim: "排仓等待预期", pkuph: "约 40 天（仓位偏紧）", aerospace: "前期建档早，下一顺位，预计最快约 4 周（浮动）" },
+      { dim: "供者方案", pkuph: "半相合“北京方案”权威中心（同步核对亲属半相合）", aerospace: "已锁定女儿郭一凡（亲属半相合），需复核查体与采干计划" },
+      { dim: "PR 等仓空窗策略", pkuph: "可由 13 楼李苗医生衔接王婧主任元旦前后打第 8 疗原方案冲 CR（需确认 PD-1 去留）", aerospace: "普通病房待床查体；若合格未立进仓，可考虑提前予部分预处理相关化疗过渡" },
+      { dim: "PR vs CR 移植参考", pkuph: "文献参考：T-LBL 移植前 Deauville 1–3 分 vs 4–5 分，2 年复发率约 10%–15% vs 42%", aerospace: "结合 12-24 骨穿 MRD 与 12-23 PET 综合权衡直上移植 vs 巩固一疗" }
+    ],
+    actionTimeline: [
+      {
+        id: "act-weekend-1226",
+        dateLabel: "本周末（12.26–12.27）",
+        badgeClass: "chip-danger",
+        title: "向北航补齐资料 + 退北人周二候补号",
+        detail: "向北航汪文静医生补齐：女儿郭一凡既往查体报告、12.23 PET/CT 及四次纵向对比表、北人第 7 疗出院用药小结（重点注明含索托克拉与 PD-1）；退掉 12月29日（周二）北人王婧主任候补号。"
+      },
+      {
+        id: "act-mon-1228",
+        dateLabel: "12月28日（周一）",
+        badgeClass: "chip-warn",
+        title: "跟进北航王静波教授最终拍板意见",
+        detail: "联系北航汪文静医生，获取王静波教授出差返院后的明确批示：直上移植 vs 再打一疗、来院全面查体的普通病房床位时间、以及等仓空窗期过渡方案。"
+      },
+      {
+        id: "act-tue-1229",
+        dateLabel: "12月29日前",
+        badgeClass: "chip-info",
+        title: "获取北人 12月24日骨穿（MRD）及基因检测报告",
+        detail: "持续追踪 12-24 北人八楼采样的骨髓穿刺流式 MRD 与基因报告，第一时间保存纸质/电子版并同步回填至本页，供 12-30 移植科面诊核心参考。"
+      },
+      {
+        id: "act-wed-1230",
+        dateLabel: "12月30日（周三 · 核心拍板日）",
+        badgeClass: "chip-primary",
+        title: "面诊北人移植科莫晓冬主任 & 横向定案",
+        detail: "明确北人进仓达标标准、实际排仓等待时长、PR 状态移植获益/复发风险评估，以及第 8 疗/进仓前是否停用 PD-1 防急性 GVHD；横向对比北人与北航排期敲定最终方案（若需在北人再打第 8 疗，当天立即联系 13 楼李苗医生预约元旦前后床位）。"
+      }
+    ]
+  }
 };
+
 
   </script>
   <script>
@@ -4019,7 +4647,264 @@ window.ETP_DATA = {
       showToast("复制失败，请手动选中记录复制");
     }
   });
+
+  /* ==================== Clinical Tracker & Transplant Decision ==================== */
+  const CR = DATA.clinicalRecord;
+  if (CR && $("#panel-tracker")) {
+    // 1. Patient Baseline & Cycle 7
+    const p = CR.patient;
+    $("#tracker-patient-meta").innerHTML = [
+      { k: "患者信息", v: `${p.name} · ${p.gender} · ${p.age}` },
+      { k: "体格指标", v: `${p.heightCm} cm / ${p.weightKg} kg（BMI ${p.bmi}）` },
+      { k: "静脉通路", v: p.catheter },
+      { k: "既往手术史", v: p.pastHistory }
+    ].map((m) => `
+      <div class="meta-tile">
+        <span class="meta-k">${escapeHtml(m.k)}</span>
+        <span class="meta-v">${escapeHtml(m.v)}</span>
+      </div>
+    `).join("");
+
+    $("#tracker-prior-six").textContent = CR.cycleHistory.priorSix;
+
+    const c7 = CR.cycleHistory.cycle7;
+    $("#tracker-cycle7").innerHTML = `
+      <p style="margin: 0 0 6px;"><strong>时间：</strong>${escapeHtml(c7.dates)}</p>
+      <p style="margin: 0 0 6px;"><strong>方案：</strong>${escapeHtml(c7.regimen)}</p>
+      <p style="margin: 0 0 6px;"><strong>耐受：</strong>${escapeHtml(c7.tolerance)}</p>
+      <p style="margin: 0;"><strong>皮肤护理：</strong>${escapeHtml(c7.skinNote)}</p>
+    `;
+
+    // 2. Native SVG SUVmax Longitudinal Trend Chart
+    function renderSuvmaxChart() {
+      const cfg = CR.suvmaxChart;
+      const W = 760, H = 285;
+      const padL = 48, padR = 112, padT = 30, padB = 42;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+      const maxY = 48;
+      const xPos = (idx) => padL + (idx / (cfg.labels.length - 1)) * plotW;
+      const yPos = (val) => padT + plotH - (val / maxY) * plotH;
+
+      const gridTicks = [0, 10, 20, 30, 40];
+      const gridLines = gridTicks.map((t) => {
+        const y = yPos(t).toFixed(1);
+        return `
+          <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="currentColor" stroke-opacity="0.12" stroke-width="1" />
+          <text x="${padL - 8}" y="${Number(y) + 4}" text-anchor="end" font-size="11" fill="currentColor" opacity="0.6">${t}</text>
+        `;
+      }).join("");
+
+      const xLabels = cfg.labels.map((lb, idx) => `
+        <text x="${xPos(idx).toFixed(1)}" y="${H - 14}" text-anchor="middle" font-size="11.5" font-weight="600" fill="currentColor" opacity="0.82">${escapeHtml(lb)}</text>
+      `).join("");
+
+      const liverY = yPos(cfg.liverRefLatest).toFixed(1);
+      const liverLine = `
+        <line x1="${padL}" y1="${liverY}" x2="${W - padR}" y2="${liverY}" stroke="#16a34a" stroke-dasharray="5 4" stroke-width="1.5" opacity="0.85" />
+        <text x="${padL + 8}" y="${Number(liverY) - 7}" text-anchor="start" font-size="10.5" font-weight="700" fill="#15803d" paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin="round">${escapeHtml(cfg.liverRefLabel)}</text>
+      `;
+
+      // Exact non-overlapping label placement per (seriesIdx, xIdx)
+      const labelPos = {
+        "0-0": { dx: 8, dy: -8, anchor: "start" },    // 43.6
+        "2-0": { dx: 8, dy: 14, anchor: "start" },    // 41.1
+        "1-0": { dx: 8, dy: -8, anchor: "start" },    // 25.2
+        "1-1": { dx: -10, dy: 4, anchor: "end" },     // 17.4 (新发)
+        "0-1": { dx: 0, dy: 18, anchor: "middle" },   // 12.4
+        "1-2": { dx: 0, dy: -11, anchor: "middle" },  // 9.0
+        "0-2": { dx: 10, dy: 3, anchor: "start" },    // 5.2
+        "2-2": { dx: 0, dy: 17, anchor: "middle" },   // 2.4
+        "1-3": { dx: 10, dy: -4, anchor: "start" },   // 5.3 (残灶)
+        "0-3": { dx: 10, dy: 3, anchor: "start" },    // 1.7 (达标)
+        "2-3": { dx: 10, dy: 13, anchor: "start" }    // 清除
+      };
+
+      const seriesSvg = cfg.series.map((s, sIdx) => {
+        const pathD = s.points.map((pt, i) => `${i === 0 ? "M" : "L"}${xPos(pt.x).toFixed(1)},${yPos(pt.y).toFixed(1)}`).join(" ");
+        const dots = s.points.map((pt) => {
+          const cx = xPos(pt.x);
+          const cy = yPos(pt.y);
+          const pos = labelPos[`${sIdx}-${pt.x}`] || { dx: 0, dy: -10, anchor: "middle" };
+          return `
+            <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="4.8" fill="${s.color}" stroke="var(--surface)" stroke-width="1.8" />
+            <text x="${(cx + pos.dx).toFixed(1)}" y="${(cy + pos.dy).toFixed(1)}" text-anchor="${pos.anchor}" font-size="11.2" font-weight="700" fill="${s.color}" paint-order="stroke" stroke="var(--bg)" stroke-width="4" stroke-linejoin="round">${escapeHtml(pt.label)}</text>
+          `;
+        }).join("");
+        return `<path d="${pathD}" fill="none" stroke="${s.color}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />${dots}`;
+      }).join("");
+
+      $("#suvmax-svg-container").innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="4次PET/CT核心病灶SUVmax纵向下降趋势图">
+          <text x="${padL}" y="16" font-size="11.5" font-weight="700" fill="currentColor" opacity="0.72">SUVmax 代谢活性纵向下降趋势（越低越好）</text>
+          ${gridLines}
+          ${liverLine}
+          ${seriesSvg}
+          ${xLabels}
+        </svg>
+      `;
+
+      $("#suvmax-legend").innerHTML = cfg.series.map((s) => `
+        <span class="legend-item">
+          <span class="legend-swatch" style="background:${s.color};"></span>
+          <span>${escapeHtml(s.name)}</span>
+        </span>
+      `).join("") + `
+        <span class="legend-item">
+          <span class="legend-swatch" style="background:#16a34a; border-top: 2px dashed #16a34a; height:0;"></span>
+          <span>12-23 肝脏本底参考线（2.6）</span>
+        </span>
+      `;
+    }
+    renderSuvmaxChart();
+
+    // 5-Node Imaging Table
+    $("#imaging-table-body").innerHTML = CR.imagingTimeline.map((row) => `
+      <tr class="${row.highlight ? "highlight-row" : ""}">
+        <td>
+          <strong>${escapeHtml(row.date)}</strong>
+          <div class="muted" style="font-size:0.78rem; margin:2px 0 4px;">${escapeHtml(row.type)}</div>
+          <span class="chip ${row.statusClass}" style="font-size:0.72rem;">${escapeHtml(row.statusChip)}</span>
+          <div class="muted" style="font-size:0.74rem; margin-top:4px;">${escapeHtml(row.refPool)}</div>
+        </td>
+        <td>${escapeHtml(row.headNeck)}</td>
+        <td>${escapeHtml(row.chest)}</td>
+        <td>${escapeHtml(row.abdomen)}</td>
+        <td>
+          <div>${escapeHtml(row.boneBrain)}</div>
+          <div style="margin-top:6px; font-weight:600; color:var(--ink); font-size:0.82rem;">${escapeHtml(row.summary)}</div>
+        </td>
+      </tr>
+    `).join("");
+
+    // Pre-transplant Incidental Findings
+    $("#pre-transplant-findings").innerHTML = CR.preTransplantFindings.map((f) => `
+      <div class="meta-tile">
+        <span class="chip ${f.badgeClass}" style="margin-bottom:6px;">${escapeHtml(f.badge)}</span>
+        <h4 style="margin:0 0 4px; font-size:0.93rem;">${escapeHtml(f.title)}</h4>
+        <p style="margin:0; font-size:0.84rem; color:var(--ink-secondary);">${escapeHtml(f.detail)}</p>
+      </div>
+    `).join("");
+
+    // 3. Labs Rendering
+    const renderLabRows = (elId, rows) => {
+      const el = $(elId);
+      if (!el) return;
+      el.innerHTML = rows.map((r) => `
+        <div class="lab-row">
+          <div>
+            <div class="lab-name">${escapeHtml(r.name)}</div>
+            <div class="muted" style="font-size:0.76rem;">${escapeHtml(r.ref)}</div>
+          </div>
+          <div class="lab-val ${r.flag || ""}">${escapeHtml(r.val)}</div>
+        </div>
+      `).join("");
+    };
+
+    renderLabRows("#lab-biochem-nutrition", CR.labs.biochemNutrition);
+    renderLabRows("#lab-biochem-organ", CR.labs.biochemOrgan);
+    renderLabRows("#lab-biochem-watch", CR.labs.biochemWatch);
+    $("#lab-biochem-note").textContent = `重点解读：${CR.labs.biochemWatchNote}`;
+
+    renderLabRows("#lab-cbc-list", CR.labs.cbcRows);
+    renderLabRows("#lab-coag-list", CR.labs.coagRows);
+    $("#lab-coag-note").textContent = `护理提示：${CR.labs.coagNote}`;
+
+    // Pending Bone Marrow + NGS Local Fill-In
+    const bm = CR.labs.boneMarrow;
+    $("#bm-desc").textContent = `${bm.date} · ${bm.location} · ${bm.items}。${bm.focus}`;
+    const bmKey = "etp_bm_1224_result";
+    function renderBmSaved() {
+      const saved = localStorage.getItem(bmKey) || "";
+      const view = $("#bm-saved-view");
+      const badge = $("#bm-status-badge");
+      if (saved) {
+        badge.textContent = "已本机回填";
+        badge.className = "chip chip-safe";
+        view.innerHTML = `<strong>已回填结果：</strong>${escapeHtml(saved)}`;
+        $("#bm-mrd-input").value = saved;
+      } else {
+        badge.textContent = "[待回填结果]";
+        badge.className = "chip chip-warn";
+        view.textContent = "尚未回填（出报告后输入并点击“本机回填保存”即可记录在手机上）。";
+      }
+    }
+    renderBmSaved();
+    $("#bm-save-btn")?.addEventListener("click", () => {
+      const val = $("#bm-mrd-input").value.trim();
+      if (!val) {
+        localStorage.removeItem(bmKey);
+        renderBmSaved();
+        showToast("已恢复为[待回填结果]状态");
+        return;
+      }
+      localStorage.setItem(bmKey, val);
+      renderBmSaved();
+      showToast("12-24 骨穿/基因结果已保存到本机 ✅");
+    });
+
+    // 4. Dual-Center Transplant Comparison
+    $("#transplant-centers-grid").innerHTML = CR.transplantCenters.map((c) => `
+      <article class="center-card ${c.cls}">
+        <div class="card-head" style="margin-bottom:0;">
+          <h3 style="margin:0; font-size:1.05rem;">${escapeHtml(c.hospital)}</h3>
+          <span class="chip ${c.badgeClass}">${escapeHtml(c.badge)}</span>
+        </div>
+        <div class="muted" style="font-size:0.82rem;">核心团队：${escapeHtml(c.leadDoctor)}</div>
+        <p style="margin:0; font-size:0.88rem;"><strong>疗效/供者评估：</strong>${escapeHtml(c.efficacyView)}</p>
+        <p style="margin:0; font-size:0.88rem;"><strong>策略权衡：</strong>${escapeHtml(c.strategyTradeoff)}</p>
+        <p style="margin:0; font-size:0.88rem;"><strong>排仓与衔接：</strong>${escapeHtml(c.queueAndSchedule)}</p>
+        <div class="drug-caution">${escapeHtml(c.criticalReminder)}</div>
+      </article>
+    `).join("");
+
+    $("#decision-matrix-body").innerHTML = CR.decisionMatrix.map((row) => `
+      <tr>
+        <td><strong>${escapeHtml(row.dim)}</strong></td>
+        <td>${escapeHtml(row.pkuph)}</td>
+        <td>${escapeHtml(row.aerospace)}</td>
+      </tr>
+    `).join("");
+
+    // 5. Action Timeline Checklist (Persistent in localStorage)
+    const actionKey = "etp_action_timeline_202612";
+    let doneActions = JSON.parse(localStorage.getItem(actionKey) || "[]");
+
+    function renderActions() {
+      const list = $("#action-timeline-list");
+      list.innerHTML = "";
+      CR.actionTimeline.forEach((item) => {
+        const done = doneActions.includes(item.id);
+        const label = document.createElement("label");
+        label.className = `check-item${done ? " done" : ""}`;
+        label.innerHTML = `
+          <input type="checkbox" ${done ? "checked" : ""} />
+          <span>
+            <span class="action-date-badge ${item.badgeClass}">${escapeHtml(item.dateLabel)}</span>
+            <span class="check-title">${escapeHtml(item.title)}</span>
+            <span class="check-sub">${escapeHtml(item.detail)}</span>
+          </span>
+        `;
+        label.querySelector("input").addEventListener("change", (e) => {
+          if (e.target.checked) {
+            if (!doneActions.includes(item.id)) doneActions.push(item.id);
+          } else {
+            doneActions = doneActions.filter((x) => x !== item.id);
+          }
+          localStorage.setItem(actionKey, JSON.stringify(doneActions));
+          renderActions();
+        });
+        list.appendChild(label);
+      });
+      const total = CR.actionTimeline.length;
+      const cnt = doneActions.length;
+      $("#action-progress-badge").textContent = `${cnt} / ${total} 已完成`;
+      $("#action-progress-bar").style.width = `${Math.round((cnt / total) * 100)}%`;
+    }
+    renderActions();
+  }
 })();
+
 
   </script>
 </body>
